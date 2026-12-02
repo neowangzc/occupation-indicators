@@ -1,0 +1,1507 @@
+soc2018,occupation,indicator,series_id,estimate_code,reported,kind,point_pct,bound_pct,se_reported,estimate_footnote,se_footnote,series_footnote
+11-1021,General and operations managers,ors_pause_control_pct,ORUC1000002O00001176,01176,95.7,point,95.7,,1.8,7,,P
+11-1021,General and operations managers,ors_schedule_varies_pct,ORUC1000002O00001287,01287,34.1,point,34.1,,2.4,,,P
+11-1021,General and operations managers,ors_self_paced_pct,ORUC1000002O00001167,01167,87.7,point,87.7,,2.0,7,,P
+11-1021,General and operations managers,ors_sit_stand_choice_pct,ORUP1000002O00000139,00139,89.8,point,89.8,,1.0,7,,"10,P"
+11-1021,General and operations managers,ors_supervises_others_pct,ORUC1000002O00001150,01150,98.4,point,98.4,,0.7,7,,P
+11-1021,General and operations managers,ors_supervisor_present_pct,ORUC1000002O00001160,01160,25.2,point,25.2,,2.4,,,P
+11-1021,General and operations managers,ors_telework_allowed_pct,ORUC1000002O00001205,01205,26.5,point,26.5,,3.0,,,P
+11-2021,Marketing managers,ors_pause_control_pct,ORUC1000002Q00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-2021,Marketing managers,ors_schedule_varies_pct,ORUC1000002Q00001287,01287,23.6,point,23.6,,13.8,,,P
+11-2021,Marketing managers,ors_self_paced_pct,ORUC1000002Q00001167,01167,99.2,point,99.2,,0.7,7,,P
+11-2021,Marketing managers,ors_sit_stand_choice_pct,ORUP1000002Q00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+11-2021,Marketing managers,ors_supervises_others_pct,ORUC1000002Q00001150,01150,82.8,point,82.8,,13.4,7,,P
+11-2021,Marketing managers,ors_telework_allowed_pct,ORUC1000002Q00001205,01205,88.7,point,88.7,,3.0,7,,P
+11-2022,Sales managers,ors_pause_control_pct,ORUC1000002S00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-2022,Sales managers,ors_schedule_varies_pct,ORUC1000002S00001287,01287,29.4,point,29.4,,13.5,,,P
+11-2022,Sales managers,ors_self_paced_pct,ORUC1000002S00001167,01167,96.4,point,96.4,,1.2,7,,P
+11-2022,Sales managers,ors_sit_stand_choice_pct,ORUP1000002S00000139,00139,98.2,point,98.2,,1.3,7,,"10,P"
+11-2022,Sales managers,ors_supervises_others_pct,ORUC1000002S00001150,01150,94.7,point,94.7,,2.7,7,,P
+11-2022,Sales managers,ors_supervisor_present_pct,ORUC1000002S00001160,01160,21.0,point,21.0,,12.2,,,P
+11-2022,Sales managers,ors_telework_allowed_pct,ORUC1000002S00001205,01205,68.9,point,68.9,,11.6,7,,P
+11-3012,Administrative services managers,ors_pause_control_pct,ORUC1000002W00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3012,Administrative services managers,ors_schedule_varies_pct,ORUC1000002W00001287,01287,7.0,point,7.0,,2.8,,,P
+11-3012,Administrative services managers,ors_self_paced_pct,ORUC1000002W00001167,01167,96.8,point,96.8,,2.5,7,,P
+11-3012,Administrative services managers,ors_sit_stand_choice_pct,ORUP1000002W00000139,00139,>90,lower_exclusive,,90,-,"34,7",15,"10,P"
+11-3012,Administrative services managers,ors_supervises_others_pct,ORUC1000002W00001150,01150,>95,lower_exclusive,,95,-,"35,7",15,P
+11-3012,Administrative services managers,ors_supervisor_present_pct,ORUC1000002W00001160,01160,39.8,point,39.8,,8.4,,,P
+11-3012,Administrative services managers,ors_telework_allowed_pct,ORUC1000002W00001205,01205,38.1,point,38.1,,6.5,,,P
+11-3013,Facilities managers,ors_pause_control_pct,ORUC1000002X00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+11-3013,Facilities managers,ors_schedule_varies_pct,ORUC1000002X00001287,01287,22.7,point,22.7,,7.1,,,P
+11-3013,Facilities managers,ors_self_paced_pct,ORUC1000002X00001167,01167,87.1,point,87.1,,5.9,7,,P
+11-3013,Facilities managers,ors_sit_stand_choice_pct,ORUP1000002X00000139,00139,71.7,point,71.7,,7.1,7,,"10,P"
+11-3013,Facilities managers,ors_supervises_others_pct,ORUC1000002X00001150,01150,93.5,point,93.5,,4.8,7,,P
+11-3013,Facilities managers,ors_supervisor_present_pct,ORUC1000002X00001160,01160,22.1,point,22.1,,7.6,,,P
+11-3013,Facilities managers,ors_telework_allowed_pct,ORUC1000002X00001205,01205,7.5,point,7.5,,3.2,,,P
+11-3021,Computer and information systems managers,ors_pause_control_pct,ORUC1000002Y00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3021,Computer and information systems managers,ors_schedule_varies_pct,ORUC1000002Y00001287,01287,33.1,point,33.1,,11.5,,,P
+11-3021,Computer and information systems managers,ors_self_paced_pct,ORUC1000002Y00001167,01167,96.1,point,96.1,,2.7,7,,P
+11-3021,Computer and information systems managers,ors_sit_stand_choice_pct,ORUP1000002Y00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+11-3021,Computer and information systems managers,ors_supervises_others_pct,ORUC1000002Y00001150,01150,89.7,point,89.7,,7.2,7,,P
+11-3021,Computer and information systems managers,ors_supervisor_present_pct,ORUC1000002Y00001160,01160,47.0,point,47.0,,11.9,,,P
+11-3031,Financial managers,ors_pause_control_pct,ORUC1000000J00001176,01176,98.8,point,98.8,,0.8,7,,P
+11-3031,Financial managers,ors_schedule_varies_pct,ORUC1000000J00001287,01287,22.7,point,22.7,,5.5,,,P
+11-3031,Financial managers,ors_self_paced_pct,ORUC1000000J00001167,01167,87.4,point,87.4,,4.8,7,,P
+11-3031,Financial managers,ors_sit_stand_choice_pct,ORUP1000000J00000139,00139,94.6,point,94.6,,3.9,7,,"10,P"
+11-3031,Financial managers,ors_supervises_others_pct,ORUC1000000J00001150,01150,96.9,point,96.9,,1.1,7,,P
+11-3031,Financial managers,ors_supervisor_present_pct,ORUC1000000J00001160,01160,25.7,point,25.7,,3.3,,,P
+11-3031,Financial managers,ors_telework_allowed_pct,ORUC1000000J00001205,01205,41.1,point,41.1,,4.4,,,P
+11-3051,Industrial production managers,ors_pause_control_pct,ORUC1000000K00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3051,Industrial production managers,ors_schedule_varies_pct,ORUC1000000K00001287,01287,36.2,point,36.2,,6.0,,,P
+11-3051,Industrial production managers,ors_self_paced_pct,ORUC1000000K00001167,01167,97.0,point,97.0,,1.4,7,,P
+11-3051,Industrial production managers,ors_sit_stand_choice_pct,ORUP1000000K00000139,00139,87.5,point,87.5,,4.5,7,,"10,P"
+11-3051,Industrial production managers,ors_supervises_others_pct,ORUC1000000K00001150,01150,>85,lower_exclusive,,85,-,"33,7",15,P
+11-3051,Industrial production managers,ors_supervisor_present_pct,ORUC1000000K00001160,01160,42.5,point,42.5,,6.0,,,P
+11-3051,Industrial production managers,ors_telework_allowed_pct,ORUC1000000K00001205,01205,4.6,point,4.6,,2.6,,,P
+11-3061,Purchasing managers,ors_pause_control_pct,ORUC1000002Z00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3061,Purchasing managers,ors_schedule_varies_pct,ORUC1000002Z00001287,01287,11.5,point,11.5,,8.3,,,P
+11-3061,Purchasing managers,ors_self_paced_pct,ORUC1000002Z00001167,01167,80.1,point,80.1,,15.3,7,,P
+11-3061,Purchasing managers,ors_sit_stand_choice_pct,ORUP1000002Z00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+11-3061,Purchasing managers,ors_supervises_others_pct,ORUC1000002Z00001150,01150,76.1,point,76.1,,14.9,7,,P
+11-3061,Purchasing managers,ors_supervisor_present_pct,ORUC1000002Z00001160,01160,29.3,point,29.3,,11.5,,,P
+11-3061,Purchasing managers,ors_telework_allowed_pct,ORUC1000002Z00001205,01205,26.4,point,26.4,,8.4,,,P
+11-3071,"Transportation, storage, and distribution managers",ors_pause_control_pct,ORUC1000000M00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+11-3071,"Transportation, storage, and distribution managers",ors_schedule_varies_pct,ORUC1000000M00001287,01287,32.9,point,32.9,,11.9,,,P
+11-3071,"Transportation, storage, and distribution managers",ors_self_paced_pct,ORUC1000000M00001167,01167,91.9,point,91.9,,5.1,7,,P
+11-3071,"Transportation, storage, and distribution managers",ors_sit_stand_choice_pct,ORUP1000000M00000139,00139,95.2,point,95.2,,1.1,7,,"10,P"
+11-3071,"Transportation, storage, and distribution managers",ors_supervises_others_pct,ORUC1000000M00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3071,"Transportation, storage, and distribution managers",ors_supervisor_present_pct,ORUC1000000M00001160,01160,18.8,point,18.8,,9.2,,,P
+11-3071,"Transportation, storage, and distribution managers",ors_telework_allowed_pct,ORUC1000000M00001205,01205,14.4,point,14.4,,7.1,,,P
+11-3121,Human resources managers,ors_pause_control_pct,ORUC1000003E00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-3121,Human resources managers,ors_schedule_varies_pct,ORUC1000003E00001287,01287,7.8,point,7.8,,1.9,,,P
+11-3121,Human resources managers,ors_self_paced_pct,ORUC1000003E00001167,01167,91.0,point,91.0,,2.9,7,,P
+11-3121,Human resources managers,ors_sit_stand_choice_pct,ORUP1000003E00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+11-3121,Human resources managers,ors_supervises_others_pct,ORUC1000003E00001150,01150,90.4,point,90.4,,4.4,7,,P
+11-3121,Human resources managers,ors_supervisor_present_pct,ORUC1000003E00001160,01160,42.7,point,42.7,,5.7,,,P
+11-3121,Human resources managers,ors_telework_allowed_pct,ORUC1000003E00001205,01205,54.0,point,54.0,,6.6,7,,P
+11-9021,Construction managers,ors_pause_control_pct,ORUC1000003H00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-9021,Construction managers,ors_schedule_varies_pct,ORUC1000003H00001287,01287,35.6,point,35.6,,9.8,,,P
+11-9021,Construction managers,ors_self_paced_pct,ORUC1000003H00001167,01167,70.7,point,70.7,,10.1,7,,P
+11-9021,Construction managers,ors_sit_stand_choice_pct,ORUP1000003H00000139,00139,66.4,point,66.4,,7.0,7,,"10,P"
+11-9021,Construction managers,ors_supervises_others_pct,ORUC1000003H00001150,01150,98.3,point,98.3,,1.2,7,,P
+11-9021,Construction managers,ors_supervisor_present_pct,ORUC1000003H00001160,01160,36.3,point,36.3,,8.3,,,P
+11-9021,Construction managers,ors_telework_allowed_pct,ORUC1000003H00001205,01205,4.3,point,4.3,,2.3,,,P
+11-9031,"Education and childcare administrators, preschool and daycare",ors_pause_control_pct,ORUC1000003I00001176,01176,95.6,point,95.6,,3.6,7,,P
+11-9031,"Education and childcare administrators, preschool and daycare",ors_schedule_varies_pct,ORUC1000003I00001287,01287,32.5,point,32.5,,13.1,,,P
+11-9031,"Education and childcare administrators, preschool and daycare",ors_self_paced_pct,ORUC1000003I00001167,01167,96.2,point,96.2,,3.7,7,,P
+11-9031,"Education and childcare administrators, preschool and daycare",ors_sit_stand_choice_pct,ORUP1000003I00000139,00139,83.9,point,83.9,,8.7,7,,"10,P"
+11-9031,"Education and childcare administrators, preschool and daycare",ors_supervises_others_pct,ORUC1000003I00001150,01150,>80,lower_exclusive,,80,-,"32,7",15,P
+11-9031,"Education and childcare administrators, preschool and daycare",ors_telework_allowed_pct,ORUC1000003I00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+11-9032,"Education administrators, kindergarten through secondary",ors_pause_control_pct,ORUC1000003J00001176,01176,92.1,point,92.1,,2.7,7,,P
+11-9032,"Education administrators, kindergarten through secondary",ors_schedule_varies_pct,ORUC1000003J00001287,01287,34.9,point,34.9,,3.6,,,P
+11-9032,"Education administrators, kindergarten through secondary",ors_self_paced_pct,ORUC1000003J00001167,01167,83.1,point,83.1,,2.8,7,,P
+11-9032,"Education administrators, kindergarten through secondary",ors_sit_stand_choice_pct,ORUP1000003J00000139,00139,88.6,point,88.6,,2.4,7,,"10,P"
+11-9032,"Education administrators, kindergarten through secondary",ors_supervises_others_pct,ORUC1000003J00001150,01150,93.3,point,93.3,,2.3,7,,P
+11-9032,"Education administrators, kindergarten through secondary",ors_supervisor_present_pct,ORUC1000003J00001160,01160,34.8,point,34.8,,3.4,,,P
+11-9032,"Education administrators, kindergarten through secondary",ors_telework_allowed_pct,ORUC1000003J00001205,01205,4.5,point,4.5,,1.9,,,P
+11-9033,"Education administrators, postsecondary",ors_pause_control_pct,ORUC1000003L00001176,01176,>90,lower_exclusive,,90,-,"34,7",15,P
+11-9033,"Education administrators, postsecondary",ors_schedule_varies_pct,ORUC1000003L00001287,01287,17.7,point,17.7,,5.6,,,P
+11-9033,"Education administrators, postsecondary",ors_self_paced_pct,ORUC1000003L00001167,01167,95.6,point,95.6,,3.0,7,,P
+11-9033,"Education administrators, postsecondary",ors_sit_stand_choice_pct,ORUP1000003L00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+11-9033,"Education administrators, postsecondary",ors_supervises_others_pct,ORUC1000003L00001150,01150,92.7,point,92.7,,3.8,7,,P
+11-9033,"Education administrators, postsecondary",ors_supervisor_present_pct,ORUC1000003L00001160,01160,22.5,point,22.5,,7.7,,,P
+11-9033,"Education administrators, postsecondary",ors_telework_allowed_pct,ORUC1000003L00001205,01205,32.2,point,32.2,,5.7,,,P
+11-9041,Architectural and engineering managers,ors_pause_control_pct,ORUC1000000W00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+11-9041,Architectural and engineering managers,ors_schedule_varies_pct,ORUC1000000W00001287,01287,11.4,point,11.4,,5.8,,,P
+11-9041,Architectural and engineering managers,ors_self_paced_pct,ORUC1000000W00001167,01167,97.8,point,97.8,,1.5,7,,P
+11-9041,Architectural and engineering managers,ors_sit_stand_choice_pct,ORUP1000000W00000139,00139,91.4,point,91.4,,7.2,7,,"10,P"
+11-9041,Architectural and engineering managers,ors_supervises_others_pct,ORUC1000000W00001150,01150,>80,lower_exclusive,,80,-,"32,7",15,P
+11-9041,Architectural and engineering managers,ors_supervisor_present_pct,ORUC1000000W00001160,01160,18.4,point,18.4,,9.4,,,P
+11-9041,Architectural and engineering managers,ors_telework_allowed_pct,ORUC1000000W00001205,01205,53.0,point,53.0,,8.1,7,,P
+11-9051,Food service managers,ors_pause_control_pct,ORUC1000003M00001176,01176,78.6,point,78.6,,7.0,7,,P
+11-9051,Food service managers,ors_schedule_varies_pct,ORUC1000003M00001287,01287,57.6,point,57.6,,5.2,7,,P
+11-9051,Food service managers,ors_self_paced_pct,ORUC1000003M00001167,01167,66.0,point,66.0,,5.7,7,,P
+11-9051,Food service managers,ors_sit_stand_choice_pct,ORUP1000003M00000139,00139,60.3,point,60.3,,8.4,7,,"10,P"
+11-9051,Food service managers,ors_supervises_others_pct,ORUC1000003M00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+11-9051,Food service managers,ors_supervisor_present_pct,ORUC1000003M00001160,01160,19.5,point,19.5,,5.2,,,P
+11-9051,Food service managers,ors_telework_allowed_pct,ORUC1000003M00001205,01205,<15,upper_exclusive,,15,-,18,15,P
+11-9081,Lodging managers,ors_pause_control_pct,ORUC1000003P00001176,01176,97.7,point,97.7,,2.2,7,,P
+11-9081,Lodging managers,ors_schedule_varies_pct,ORUC1000003P00001287,01287,40.4,point,40.4,,12.4,,,P
+11-9081,Lodging managers,ors_self_paced_pct,ORUC1000003P00001167,01167,92.9,point,92.9,,3.5,7,,P
+11-9081,Lodging managers,ors_sit_stand_choice_pct,ORUP1000003P00000139,00139,84.7,point,84.7,,9.4,7,,"10,P"
+11-9081,Lodging managers,ors_supervises_others_pct,ORUC1000003P00001150,01150,>90,lower_exclusive,,90,-,"34,7",15,P
+11-9081,Lodging managers,ors_supervisor_present_pct,ORUC1000003P00001160,01160,<35,upper_exclusive,,35,-,22,15,P
+11-9081,Lodging managers,ors_telework_allowed_pct,ORUC1000003P00001205,01205,24.6,point,24.6,,11.6,,,P
+11-9111,Medical and health services managers,ors_pause_control_pct,ORUC1000003R00001176,01176,93.0,point,93.0,,3.8,7,,P
+11-9111,Medical and health services managers,ors_schedule_varies_pct,ORUC1000003R00001287,01287,15.8,point,15.8,,5.5,,,P
+11-9111,Medical and health services managers,ors_self_paced_pct,ORUC1000003R00001167,01167,79.7,point,79.7,,7.5,7,,P
+11-9111,Medical and health services managers,ors_sit_stand_choice_pct,ORUP1000003R00000139,00139,93.5,point,93.5,,3.0,7,,"10,P"
+11-9111,Medical and health services managers,ors_supervises_others_pct,ORUC1000003R00001150,01150,98.7,point,98.7,,0.7,7,,P
+11-9111,Medical and health services managers,ors_supervisor_present_pct,ORUC1000003R00001160,01160,26.6,point,26.6,,12.0,,,P
+11-9111,Medical and health services managers,ors_telework_allowed_pct,ORUC1000003R00001205,01205,23.9,point,23.9,,6.6,,,P
+11-9141,"Property, real estate, and community association managers",ors_pause_control_pct,ORUC1000003T00001176,01176,>70,lower_exclusive,,70,-,"30,7",15,P
+11-9141,"Property, real estate, and community association managers",ors_schedule_varies_pct,ORUC1000003T00001287,01287,22.5,point,22.5,,7.8,,,P
+11-9141,"Property, real estate, and community association managers",ors_self_paced_pct,ORUC1000003T00001167,01167,76.9,point,76.9,,11.8,7,,P
+11-9141,"Property, real estate, and community association managers",ors_sit_stand_choice_pct,ORUP1000003T00000139,00139,>75,lower_exclusive,,75,-,"31,7",15,"10,P"
+11-9141,"Property, real estate, and community association managers",ors_supervises_others_pct,ORUC1000003T00001150,01150,71.0,point,71.0,,13.2,7,,P
+11-9141,"Property, real estate, and community association managers",ors_supervisor_present_pct,ORUC1000003T00001160,01160,16.3,point,16.3,,11.6,,,P
+11-9141,"Property, real estate, and community association managers",ors_telework_allowed_pct,ORUC1000003T00001205,01205,20.1,point,20.1,,6.0,,,P
+11-9151,Social and community service managers,ors_pause_control_pct,ORUC1000003U00001176,01176,97.3,point,97.3,,1.7,7,,P
+11-9151,Social and community service managers,ors_schedule_varies_pct,ORUC1000003U00001287,01287,33.9,point,33.9,,12.5,,,P
+11-9151,Social and community service managers,ors_self_paced_pct,ORUC1000003U00001167,01167,84.1,point,84.1,,9.0,7,,P
+11-9151,Social and community service managers,ors_sit_stand_choice_pct,ORUP1000003U00000139,00139,97.9,point,97.9,,1.3,7,,"10,P"
+11-9151,Social and community service managers,ors_supervises_others_pct,ORUC1000003U00001150,01150,96.8,point,96.8,,2.0,7,,P
+11-9151,Social and community service managers,ors_supervisor_present_pct,ORUC1000003U00001160,01160,16.4,point,16.4,,6.6,,,P
+11-9151,Social and community service managers,ors_telework_allowed_pct,ORUC1000003U00001205,01205,28.9,point,28.9,,11.7,,,P
+11-9199,"Managers, all other",ors_pause_control_pct,ORUC1000001J00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+11-9199,"Managers, all other",ors_schedule_varies_pct,ORUC1000001J00001287,01287,41.1,point,41.1,,13.1,,,P
+11-9199,"Managers, all other",ors_self_paced_pct,ORUC1000001J00001167,01167,90.4,point,90.4,,4.2,7,,P
+11-9199,"Managers, all other",ors_sit_stand_choice_pct,ORUP1000001J00000139,00139,71.1,point,71.1,,10.4,7,,"10,P"
+11-9199,"Managers, all other",ors_supervises_others_pct,ORUC1000001J00001150,01150,93.8,point,93.8,,3.8,7,,P
+11-9199,"Managers, all other",ors_supervisor_present_pct,ORUC1000001J00001160,01160,24.8,point,24.8,,12.2,,,P
+11-9199,"Managers, all other",ors_telework_allowed_pct,ORUC1000001J00001205,01205,34.8,point,34.8,,9.4,,,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_pause_control_pct,ORUC1000004N00001176,01176,>80,lower_exclusive,,80,-,"32,7",15,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_schedule_varies_pct,ORUC1000004N00001287,01287,16.2,point,16.2,,8.4,,,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_self_paced_pct,ORUC1000004N00001167,01167,61.1,point,61.1,,13.4,7,,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_sit_stand_choice_pct,ORUP1000004N00000139,00139,>85,lower_exclusive,,85,-,"33,7",15,"10,P"
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_supervises_others_pct,ORUC1000004N00001150,01150,16.6,point,16.6,,7.0,,,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_supervisor_present_pct,ORUC1000004N00001160,01160,58.1,point,58.1,,11.6,7,,P
+13-1023,"Purchasing agents, except wholesale, retail, and farm products",ors_telework_allowed_pct,ORUC1000004N00001205,01205,38.0,point,38.0,,10.9,,,P
+13-1041,Compliance officers,ors_pause_control_pct,ORUC1000001Q00001176,01176,97.8,point,97.8,,1.7,7,,P
+13-1041,Compliance officers,ors_schedule_varies_pct,ORUC1000001Q00001287,01287,10.4,point,10.4,,3.9,,,P
+13-1041,Compliance officers,ors_self_paced_pct,ORUC1000001Q00001167,01167,57.5,point,57.5,,6.8,7,,P
+13-1041,Compliance officers,ors_sit_stand_choice_pct,ORUP1000001Q00000139,00139,85.5,point,85.5,,4.9,7,,"10,P"
+13-1041,Compliance officers,ors_supervises_others_pct,ORUC1000001Q00001150,01150,26.3,point,26.3,,5.7,,,P
+13-1041,Compliance officers,ors_supervisor_present_pct,ORUC1000001Q00001160,01160,42.5,point,42.5,,6.3,,,P
+13-1041,Compliance officers,ors_telework_allowed_pct,ORUC1000001Q00001205,01205,64.4,point,64.4,,6.8,7,,P
+13-1051,Cost estimators,ors_pause_control_pct,ORUC1000004P00001176,01176,>85,lower_exclusive,,85,-,"33,7",15,P
+13-1051,Cost estimators,ors_schedule_varies_pct,ORUC1000004P00001287,01287,30.5,point,30.5,,13.8,,,P
+13-1051,Cost estimators,ors_self_paced_pct,ORUC1000004P00001167,01167,42.0,point,42.0,,9.9,,,P
+13-1051,Cost estimators,ors_sit_stand_choice_pct,ORUP1000004P00000139,00139,69.1,point,69.1,,13.5,7,,"10,P"
+13-1051,Cost estimators,ors_supervises_others_pct,ORUC1000004P00001150,01150,8.2,point,8.2,,3.8,,,P
+13-1051,Cost estimators,ors_supervisor_present_pct,ORUC1000004P00001160,01160,54.5,point,54.5,,11.9,7,,P
+13-1051,Cost estimators,ors_telework_allowed_pct,ORUC1000004P00001205,01205,35.6,point,35.6,,11.4,,,P
+13-1071,Human resources specialists,ors_pause_control_pct,ORUC1000004Q00001176,01176,99.1,point,99.1,,-,7,6,P
+13-1071,Human resources specialists,ors_schedule_varies_pct,ORUC1000004Q00001287,01287,24.8,point,24.8,,5.5,,,P
+13-1071,Human resources specialists,ors_self_paced_pct,ORUC1000004Q00001167,01167,52.4,point,52.4,,5.3,7,,P
+13-1071,Human resources specialists,ors_sit_stand_choice_pct,ORUP1000004Q00000139,00139,87.6,point,87.6,,5.2,7,,"10,P"
+13-1071,Human resources specialists,ors_supervises_others_pct,ORUC1000004Q00001150,01150,13.5,point,13.5,,3.5,,,P
+13-1071,Human resources specialists,ors_supervisor_present_pct,ORUC1000004Q00001160,01160,62.1,point,62.1,,5.6,7,,P
+13-1071,Human resources specialists,ors_telework_allowed_pct,ORUC1000004Q00001205,01205,50.1,point,50.1,,5.9,7,,P
+13-1082,Project management specialists,ors_pause_control_pct,ORUC1000004Y00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+13-1082,Project management specialists,ors_schedule_varies_pct,ORUC1000004Y00001287,01287,21.6,point,21.6,,7.6,,,P
+13-1082,Project management specialists,ors_self_paced_pct,ORUC1000004Y00001167,01167,69.1,point,69.1,,7.6,7,,P
+13-1082,Project management specialists,ors_sit_stand_choice_pct,ORUP1000004Y00000139,00139,89.1,point,89.1,,4.7,7,,"10,P"
+13-1082,Project management specialists,ors_supervises_others_pct,ORUC1000004Y00001150,01150,62.7,point,62.7,,9.4,7,,P
+13-1082,Project management specialists,ors_supervisor_present_pct,ORUC1000004Y00001160,01160,33.5,point,33.5,,5.4,,,P
+13-1082,Project management specialists,ors_telework_allowed_pct,ORUC1000004Y00001205,01205,53.9,point,53.9,,7.3,7,,P
+13-1111,Management analysts,ors_pause_control_pct,ORUC1000004Z00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-1111,Management analysts,ors_schedule_varies_pct,ORUC1000004Z00001287,01287,8.3,point,8.3,,2.5,,,P
+13-1111,Management analysts,ors_self_paced_pct,ORUC1000004Z00001167,01167,87.5,point,87.5,,4.8,7,,P
+13-1111,Management analysts,ors_sit_stand_choice_pct,ORUP1000004Z00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+13-1111,Management analysts,ors_supervises_others_pct,ORUC1000004Z00001150,01150,25.8,point,25.8,,7.1,,,P
+13-1111,Management analysts,ors_supervisor_present_pct,ORUC1000004Z00001160,01160,31.3,point,31.3,,7.6,,,P
+13-1111,Management analysts,ors_telework_allowed_pct,ORUC1000004Z00001205,01205,74.6,point,74.6,,7.4,7,,P
+13-1121,"Meeting, convention, and event planners",ors_pause_control_pct,ORUC1000005C00001176,01176,91.5,point,91.5,,7.1,7,,P
+13-1121,"Meeting, convention, and event planners",ors_self_paced_pct,ORUC1000005C00001167,01167,60.8,point,60.8,,13.9,7,,P
+13-1121,"Meeting, convention, and event planners",ors_sit_stand_choice_pct,ORUP1000005C00000139,00139,71.3,point,71.3,,12.9,7,,"10,P"
+13-1121,"Meeting, convention, and event planners",ors_supervises_others_pct,ORUC1000005C00001150,01150,19.0,point,19.0,,9.3,,,P
+13-1131,Fundraisers,ors_pause_control_pct,ORUC1000005E00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-1131,Fundraisers,ors_self_paced_pct,ORUC1000005E00001167,01167,87.7,point,87.7,,7.8,7,,P
+13-1131,Fundraisers,ors_sit_stand_choice_pct,ORUP1000005E00000139,00139,92.5,point,92.5,,5.4,7,,"10,P"
+13-1131,Fundraisers,ors_supervisor_present_pct,ORUC1000005E00001160,01160,62.3,point,62.3,,13.6,7,,P
+13-1131,Fundraisers,ors_telework_allowed_pct,ORUC1000005E00001205,01205,65.5,point,65.5,,12.9,7,,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_pause_control_pct,ORUC1000005F00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_schedule_varies_pct,ORUC1000005F00001287,01287,22.6,point,22.6,,12.1,,,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_self_paced_pct,ORUC1000005F00001167,01167,43.5,point,43.5,,13.0,,,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_sit_stand_choice_pct,ORUP1000005F00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+13-1141,"Compensation, benefits, and job analysis specialists",ors_supervises_others_pct,ORUC1000005F00001150,01150,3.7,point,3.7,,1.6,,,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_supervisor_present_pct,ORUC1000005F00001160,01160,48.3,point,48.3,,13.5,,,P
+13-1141,"Compensation, benefits, and job analysis specialists",ors_telework_allowed_pct,ORUC1000005F00001205,01205,49.9,point,49.9,,12.9,,,P
+13-1151,Training and development specialists,ors_pause_control_pct,ORUC1000005G00001176,01176,94.1,point,94.1,,4.1,7,,P
+13-1151,Training and development specialists,ors_schedule_varies_pct,ORUC1000005G00001287,01287,15.7,point,15.7,,8.3,,,P
+13-1151,Training and development specialists,ors_self_paced_pct,ORUC1000005G00001167,01167,48.8,point,48.8,,12.4,,,P
+13-1151,Training and development specialists,ors_sit_stand_choice_pct,ORUP1000005G00000139,00139,86.8,point,86.8,,7.8,7,,"10,P"
+13-1151,Training and development specialists,ors_supervises_others_pct,ORUC1000005G00001150,01150,9.0,point,9.0,,4.3,,,P
+13-1151,Training and development specialists,ors_supervisor_present_pct,ORUC1000005G00001160,01160,36.5,point,36.5,,12.2,,,P
+13-1151,Training and development specialists,ors_telework_allowed_pct,ORUC1000005G00001205,01205,69.8,point,69.8,,8.6,7,,P
+13-1161,Market research analysts and marketing specialists,ors_pause_control_pct,ORUC1000005J00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-1161,Market research analysts and marketing specialists,ors_schedule_varies_pct,ORUC1000005J00001287,01287,38.4,point,38.4,,10.5,,,P
+13-1161,Market research analysts and marketing specialists,ors_self_paced_pct,ORUC1000005J00001167,01167,77.2,point,77.2,,6.0,7,,P
+13-1161,Market research analysts and marketing specialists,ors_sit_stand_choice_pct,ORUP1000005J00000139,00139,>75,lower_exclusive,,75,-,"31,7",15,"10,P"
+13-1161,Market research analysts and marketing specialists,ors_supervises_others_pct,ORUC1000005J00001150,01150,9.5,point,9.5,,3.5,,,P
+13-1161,Market research analysts and marketing specialists,ors_supervisor_present_pct,ORUC1000005J00001160,01160,60.4,point,60.4,,9.8,7,,P
+13-1161,Market research analysts and marketing specialists,ors_telework_allowed_pct,ORUC1000005J00001205,01205,36.1,point,36.1,,8.1,,,P
+13-1199,"Business operations specialists, all other",ors_pause_control_pct,ORUC1000002E00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-1199,"Business operations specialists, all other",ors_schedule_varies_pct,ORUC1000002E00001287,01287,5.1,point,5.1,,4.5,,,P
+13-1199,"Business operations specialists, all other",ors_self_paced_pct,ORUC1000002E00001167,01167,59.3,point,59.3,,11.9,7,,P
+13-1199,"Business operations specialists, all other",ors_sit_stand_choice_pct,ORUP1000002E00000139,00139,>90,lower_exclusive,,90,-,"34,7",15,"10,P"
+13-1199,"Business operations specialists, all other",ors_supervises_others_pct,ORUC1000002E00001150,01150,20.0,point,20.0,,7.2,,,P
+13-1199,"Business operations specialists, all other",ors_supervisor_present_pct,ORUC1000002E00001160,01160,58.2,point,58.2,,13.8,7,,P
+13-2011,Accountants and auditors,ors_pause_control_pct,ORUC1000002F00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-2011,Accountants and auditors,ors_schedule_varies_pct,ORUC1000002F00001287,01287,34.9,point,34.9,,5.9,,,P
+13-2011,Accountants and auditors,ors_self_paced_pct,ORUC1000002F00001167,01167,73.5,point,73.5,,9.0,7,,P
+13-2011,Accountants and auditors,ors_sit_stand_choice_pct,ORUP1000002F00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+13-2011,Accountants and auditors,ors_supervises_others_pct,ORUC1000002F00001150,01150,21.3,point,21.3,,5.7,,,P
+13-2011,Accountants and auditors,ors_supervisor_present_pct,ORUC1000002F00001160,01160,50.2,point,50.2,,5.4,7,,P
+13-2011,Accountants and auditors,ors_telework_allowed_pct,ORUC1000002F00001205,01205,68.4,point,68.4,,7.4,7,,P
+13-2051,Financial and investment analysts,ors_pause_control_pct,ORUC1000005O00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+13-2051,Financial and investment analysts,ors_schedule_varies_pct,ORUC1000005O00001287,01287,<25,upper_exclusive,,25,-,20,15,P
+13-2051,Financial and investment analysts,ors_self_paced_pct,ORUC1000005O00001167,01167,62.0,point,62.0,,13.4,7,,P
+13-2051,Financial and investment analysts,ors_sit_stand_choice_pct,ORUP1000005O00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+13-2051,Financial and investment analysts,ors_supervises_others_pct,ORUC1000005O00001150,01150,12.4,point,12.4,,6.4,,,P
+13-2051,Financial and investment analysts,ors_supervisor_present_pct,ORUC1000005O00001160,01160,76.5,point,76.5,,8.3,7,,P
+13-2051,Financial and investment analysts,ors_telework_allowed_pct,ORUC1000005O00001205,01205,78.3,point,78.3,,13.4,7,,P
+13-2072,Loan officers,ors_pause_control_pct,ORUC1000005U00001176,01176,96.0,point,96.0,,2.7,7,,P
+13-2072,Loan officers,ors_schedule_varies_pct,ORUC1000005U00001287,01287,30.6,point,30.6,,7.6,,,P
+13-2072,Loan officers,ors_self_paced_pct,ORUC1000005U00001167,01167,43.7,point,43.7,,10.1,,,P
+13-2072,Loan officers,ors_sit_stand_choice_pct,ORUP1000005U00000139,00139,89.0,point,89.0,,4.0,7,,"10,P"
+13-2072,Loan officers,ors_supervises_others_pct,ORUC1000005U00001150,01150,16.5,point,16.5,,5.3,,,P
+13-2072,Loan officers,ors_supervisor_present_pct,ORUC1000005U00001160,01160,54.3,point,54.3,,7.5,7,,P
+13-2072,Loan officers,ors_telework_allowed_pct,ORUC1000005U00001205,01205,46.2,point,46.2,,9.8,,,P
+15-1211,Computer systems analysts,ors_pause_control_pct,ORUC1000006D00001176,01176,>90,lower_exclusive,,90,-,"34,7",15,P
+15-1211,Computer systems analysts,ors_schedule_varies_pct,ORUC1000006D00001287,01287,7.1,point,7.1,,4.5,,,P
+15-1211,Computer systems analysts,ors_self_paced_pct,ORUC1000006D00001167,01167,60.1,point,60.1,,15.4,7,,P
+15-1211,Computer systems analysts,ors_sit_stand_choice_pct,ORUP1000006D00000139,00139,96.8,point,96.8,,1.5,7,,"10,P"
+15-1211,Computer systems analysts,ors_supervises_others_pct,ORUC1000006D00001150,01150,6.6,point,6.6,,2.9,,,P
+15-1211,Computer systems analysts,ors_supervisor_present_pct,ORUC1000006D00001160,01160,34.7,point,34.7,,12.9,,,P
+15-1211,Computer systems analysts,ors_telework_allowed_pct,ORUC1000006D00001205,01205,86.1,point,86.1,,6.1,7,,P
+15-1231,Computer network support specialists,ors_pause_control_pct,ORUC1000006H00001176,01176,75.2,point,75.2,,9.4,7,,P
+15-1231,Computer network support specialists,ors_schedule_varies_pct,ORUC1000006H00001287,01287,31.9,point,31.9,,7.8,,,P
+15-1231,Computer network support specialists,ors_self_paced_pct,ORUC1000006H00001167,01167,28.2,point,28.2,,6.6,,,P
+15-1231,Computer network support specialists,ors_sit_stand_choice_pct,ORUP1000006H00000139,00139,67.0,point,67.0,,10.9,7,,"10,P"
+15-1231,Computer network support specialists,ors_supervises_others_pct,ORUC1000006H00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+15-1231,Computer network support specialists,ors_supervisor_present_pct,ORUC1000006H00001160,01160,55.7,point,55.7,,10.4,7,,P
+15-1231,Computer network support specialists,ors_telework_allowed_pct,ORUC1000006H00001205,01205,33.5,point,33.5,,12.7,,,P
+15-1232,Computer user support specialists,ors_pause_control_pct,ORUC1000006I00001176,01176,86.7,point,86.7,,4.7,7,,P
+15-1232,Computer user support specialists,ors_schedule_varies_pct,ORUC1000006I00001287,01287,30.6,point,30.6,,7.4,,,P
+15-1232,Computer user support specialists,ors_self_paced_pct,ORUC1000006I00001167,01167,3.8,point,3.8,,2.2,,,P
+15-1232,Computer user support specialists,ors_sit_stand_choice_pct,ORUP1000006I00000139,00139,75.6,point,75.6,,5.8,7,,"10,P"
+15-1232,Computer user support specialists,ors_supervises_others_pct,ORUC1000006I00001150,01150,1.3,point,1.3,,0.5,,,P
+15-1232,Computer user support specialists,ors_supervisor_present_pct,ORUC1000006I00001160,01160,39.2,point,39.2,,5.3,,,P
+15-1232,Computer user support specialists,ors_telework_allowed_pct,ORUC1000006I00001205,01205,52.4,point,52.4,,6.0,7,,P
+15-1244,Network and computer systems administrators,ors_pause_control_pct,ORUC1000006R00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+15-1244,Network and computer systems administrators,ors_schedule_varies_pct,ORUC1000006R00001287,01287,27.7,point,27.7,,10.0,,,P
+15-1244,Network and computer systems administrators,ors_self_paced_pct,ORUC1000006R00001167,01167,44.5,point,44.5,,10.9,,,P
+15-1244,Network and computer systems administrators,ors_sit_stand_choice_pct,ORUP1000006R00000139,00139,85.9,point,85.9,,7.1,7,,"10,P"
+15-1244,Network and computer systems administrators,ors_supervises_others_pct,ORUC1000006R00001150,01150,14.1,point,14.1,,8.2,,,P
+15-1244,Network and computer systems administrators,ors_supervisor_present_pct,ORUC1000006R00001160,01160,44.0,point,44.0,,8.1,,,P
+15-1244,Network and computer systems administrators,ors_telework_allowed_pct,ORUC1000006R00001205,01205,52.2,point,52.2,,8.9,7,,P
+15-1252,Software developers,ors_pause_control_pct,ORUC1000006U00001176,01176,>95,lower_exclusive,,95,-,"35,7",15,P
+15-1252,Software developers,ors_schedule_varies_pct,ORUC1000006U00001287,01287,23.2,point,23.2,,4.9,,,P
+15-1252,Software developers,ors_self_paced_pct,ORUC1000006U00001167,01167,65.8,point,65.8,,15.6,7,,P
+15-1252,Software developers,ors_sit_stand_choice_pct,ORUP1000006U00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+15-1252,Software developers,ors_supervises_others_pct,ORUC1000006U00001150,01150,19.6,point,19.6,,7.1,,,P
+15-1252,Software developers,ors_supervisor_present_pct,ORUC1000006U00001160,01160,34.0,point,34.0,,10.2,,,P
+15-1252,Software developers,ors_telework_allowed_pct,ORUC1000006U00001205,01205,77.2,point,77.2,,10.2,7,,P
+17-2051,Civil engineers,ors_pause_control_pct,ORUC1000003V00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+17-2051,Civil engineers,ors_schedule_varies_pct,ORUC1000003V00001287,01287,25.0,point,25.0,,12.3,,,P
+17-2051,Civil engineers,ors_self_paced_pct,ORUC1000003V00001167,01167,46.0,point,46.0,,14.8,,,P
+17-2051,Civil engineers,ors_sit_stand_choice_pct,ORUP1000003V00000139,00139,>50,lower_exclusive,,50,-,"26,7",15,"10,P"
+17-2112,Industrial engineers,ors_pause_control_pct,ORUC1000004D00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+17-2112,Industrial engineers,ors_schedule_varies_pct,ORUC1000004D00001287,01287,9.2,point,9.2,,2.5,,,P
+17-2112,Industrial engineers,ors_self_paced_pct,ORUC1000004D00001167,01167,91.9,point,91.9,,6.7,7,,P
+17-2112,Industrial engineers,ors_sit_stand_choice_pct,ORUP1000004D00000139,00139,87.4,point,87.4,,2.7,7,,"10,P"
+17-2112,Industrial engineers,ors_supervises_others_pct,ORUC1000004D00001150,01150,5.6,point,5.6,,2.4,,,P
+17-2112,Industrial engineers,ors_telework_allowed_pct,ORUC1000004D00001205,01205,6.6,point,6.6,,3.0,,,P
+17-2141,Mechanical engineers,ors_pause_control_pct,ORUC1000004G00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+17-2141,Mechanical engineers,ors_supervises_others_pct,ORUC1000004G00001150,01150,16.2,point,16.2,,7.0,,,P
+17-2141,Mechanical engineers,ors_supervisor_present_pct,ORUC1000004G00001160,01160,25.8,point,25.8,,7.1,,,P
+17-2141,Mechanical engineers,ors_telework_allowed_pct,ORUC1000004G00001205,01205,39.9,point,39.9,,11.7,,,P
+17-3013,Mechanical drafters,ors_pause_control_pct,ORUC1000007T00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+17-3013,Mechanical drafters,ors_schedule_varies_pct,ORUC1000007T00001287,01287,17.8,point,17.8,,4.0,,,P
+17-3013,Mechanical drafters,ors_self_paced_pct,ORUC1000007T00001167,01167,26.8,point,26.8,,10.1,,,P
+17-3013,Mechanical drafters,ors_sit_stand_choice_pct,ORUP1000007T00000139,00139,>90,lower_exclusive,,90,-,"34,7",15,"10,P"
+17-3013,Mechanical drafters,ors_supervises_others_pct,ORUC1000007T00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+17-3013,Mechanical drafters,ors_supervisor_present_pct,ORUC1000007T00001160,01160,81.6,point,81.6,,6.4,7,,P
+17-3013,Mechanical drafters,ors_telework_allowed_pct,ORUC1000007T00001205,01205,20.5,point,20.5,,4.8,,,P
+19-5011,Occupational health and safety specialists,ors_pause_control_pct,ORUC1000009N00001176,01176,>65,lower_exclusive,,65,-,"29,7",15,P
+19-5011,Occupational health and safety specialists,ors_schedule_varies_pct,ORUC1000009N00001287,01287,37.7,point,37.7,,9.6,,,P
+19-5011,Occupational health and safety specialists,ors_self_paced_pct,ORUC1000009N00001167,01167,58.6,point,58.6,,6.7,7,,P
+19-5011,Occupational health and safety specialists,ors_sit_stand_choice_pct,ORUP1000009N00000139,00139,76.5,point,76.5,,10.3,7,,"10,P"
+19-5011,Occupational health and safety specialists,ors_supervises_others_pct,ORUC1000009N00001150,01150,39.9,point,39.9,,8.2,,,P
+19-5011,Occupational health and safety specialists,ors_telework_allowed_pct,ORUC1000009N00001205,01205,10.0,point,10.0,,4.3,,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_pause_control_pct,ORUC1000009Q00001176,01176,85.8,point,85.8,,2.6,7,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_schedule_varies_pct,ORUC1000009Q00001287,01287,22.7,point,22.7,,3.8,,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_self_paced_pct,ORUC1000009Q00001167,01167,26.0,point,26.0,,3.9,,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_sit_stand_choice_pct,ORUP1000009Q00000139,00139,88.6,point,88.6,,3.4,7,,"10,P"
+21-1012,"Educational, guidance, and career counselors and advisors",ors_supervises_others_pct,ORUC1000009Q00001150,01150,6.0,point,6.0,,1.5,,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_supervisor_present_pct,ORUC1000009Q00001160,01160,54.0,point,54.0,,6.0,7,,P
+21-1012,"Educational, guidance, and career counselors and advisors",ors_telework_allowed_pct,ORUC1000009Q00001205,01205,15.5,point,15.5,,3.1,,,P
+21-1014,Mental health counselors,ors_pause_control_pct,ORUC1000009S00001176,01176,62.8,point,62.8,,14.5,7,,P
+21-1014,Mental health counselors,ors_schedule_varies_pct,ORUC1000009S00001287,01287,5.6,point,5.6,,2.8,,,P
+21-1014,Mental health counselors,ors_self_paced_pct,ORUC1000009S00001167,01167,18.6,point,18.6,,12.3,,,P
+21-1014,Mental health counselors,ors_sit_stand_choice_pct,ORUP1000009S00000139,00139,79.1,point,79.1,,13.3,7,,"10,P"
+21-1014,Mental health counselors,ors_supervises_others_pct,ORUC1000009S00001150,01150,11.2,point,11.2,,7.8,,,P
+21-1014,Mental health counselors,ors_telework_allowed_pct,ORUC1000009S00001205,01205,24.5,point,24.5,,7.6,,,P
+21-1021,"Child, family, and school social workers",ors_pause_control_pct,ORUC1000009V00001176,01176,67.2,point,67.2,,10.6,7,,P
+21-1021,"Child, family, and school social workers",ors_schedule_varies_pct,ORUC1000009V00001287,01287,50.5,point,50.5,,7.2,7,,P
+21-1021,"Child, family, and school social workers",ors_self_paced_pct,ORUC1000009V00001167,01167,23.8,point,23.8,,8.0,,,P
+21-1021,"Child, family, and school social workers",ors_sit_stand_choice_pct,ORUP1000009V00000139,00139,80.9,point,80.9,,7.6,7,,"10,P"
+21-1021,"Child, family, and school social workers",ors_supervises_others_pct,ORUC1000009V00001150,01150,11.0,point,11.0,,6.8,,,P
+21-1021,"Child, family, and school social workers",ors_supervisor_present_pct,ORUC1000009V00001160,01160,19.7,point,19.7,,7.5,,,P
+21-1021,"Child, family, and school social workers",ors_telework_allowed_pct,ORUC1000009V00001205,01205,52.0,point,52.0,,12.8,7,,P
+21-1022,Healthcare social workers,ors_pause_control_pct,ORUC1000009W00001176,01176,83.3,point,83.3,,7.6,7,,P
+21-1022,Healthcare social workers,ors_schedule_varies_pct,ORUC1000009W00001287,01287,23.5,point,23.5,,8.7,,,P
+21-1022,Healthcare social workers,ors_self_paced_pct,ORUC1000009W00001167,01167,41.6,point,41.6,,12.1,,,P
+21-1022,Healthcare social workers,ors_sit_stand_choice_pct,ORUP1000009W00000139,00139,83.0,point,83.0,,6.4,7,,"10,P"
+21-1022,Healthcare social workers,ors_supervises_others_pct,ORUC1000009W00001150,01150,7.4,point,7.4,,4.0,,,P
+21-1022,Healthcare social workers,ors_supervisor_present_pct,ORUC1000009W00001160,01160,16.0,point,16.0,,9.9,,,P
+21-1022,Healthcare social workers,ors_telework_allowed_pct,ORUC1000009W00001205,01205,44.1,point,44.1,,13.4,,,P
+21-1092,Probation officers and correctional treatment specialists,ors_pause_control_pct,ORUC1000010E00001176,01176,56.7,point,56.7,,6.5,7,,P
+21-1092,Probation officers and correctional treatment specialists,ors_schedule_varies_pct,ORUC1000010E00001287,01287,49.8,point,49.8,,8.1,,,P
+21-1092,Probation officers and correctional treatment specialists,ors_self_paced_pct,ORUC1000010E00001167,01167,16.2,point,16.2,,5.9,,,P
+21-1092,Probation officers and correctional treatment specialists,ors_sit_stand_choice_pct,ORUP1000010E00000139,00139,56.4,point,56.4,,8.7,7,,"10,P"
+21-1092,Probation officers and correctional treatment specialists,ors_supervises_others_pct,ORUC1000010E00001150,01150,19.7,point,19.7,,3.7,,,P
+21-1092,Probation officers and correctional treatment specialists,ors_telework_allowed_pct,ORUC1000010E00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+21-1093,Social and human service assistants,ors_pause_control_pct,ORUC1000010F00001176,01176,78.9,point,78.9,,6.6,7,,P
+21-1093,Social and human service assistants,ors_schedule_varies_pct,ORUC1000010F00001287,01287,28.5,point,28.5,,10.5,,,P
+21-1093,Social and human service assistants,ors_self_paced_pct,ORUC1000010F00001167,01167,8.1,point,8.1,,5.6,,,P
+21-1093,Social and human service assistants,ors_sit_stand_choice_pct,ORUP1000010F00000139,00139,78.6,point,78.6,,8.7,7,,"10,P"
+21-1093,Social and human service assistants,ors_supervises_others_pct,ORUC1000010F00001150,01150,<15,upper_exclusive,,15,-,18,15,P
+21-1093,Social and human service assistants,ors_supervisor_present_pct,ORUC1000010F00001160,01160,47.9,point,47.9,,12.7,,,P
+21-1093,Social and human service assistants,ors_telework_allowed_pct,ORUC1000010F00001205,01205,30.1,point,30.1,,12.1,,,P
+21-1094,Community health workers,ors_pause_control_pct,ORUC1000010G00001176,01176,88.8,point,88.8,,5.5,7,,P
+21-1094,Community health workers,ors_schedule_varies_pct,ORUC1000010G00001287,01287,46.5,point,46.5,,14.4,,,P
+21-1094,Community health workers,ors_self_paced_pct,ORUC1000010G00001167,01167,20.3,point,20.3,,8.4,,,P
+21-1094,Community health workers,ors_sit_stand_choice_pct,ORUP1000010G00000139,00139,52.5,point,52.5,,11.6,7,,"10,P"
+21-1094,Community health workers,ors_supervises_others_pct,ORUC1000010G00001150,01150,6.1,point,6.1,,3.1,,,P
+21-1094,Community health workers,ors_supervisor_present_pct,ORUC1000010G00001160,01160,38.8,point,38.8,,13.7,,,P
+21-1094,Community health workers,ors_telework_allowed_pct,ORUC1000010G00001205,01205,45.9,point,45.9,,13.5,,,P
+23-1011,Lawyers,ors_pause_control_pct,ORUC1000010M00001176,01176,91.9,point,91.9,,4.3,7,,P
+23-1011,Lawyers,ors_schedule_varies_pct,ORUC1000010M00001287,01287,47.8,point,47.8,,12.3,,,P
+23-1011,Lawyers,ors_self_paced_pct,ORUC1000010M00001167,01167,70.0,point,70.0,,6.0,7,,P
+23-1011,Lawyers,ors_sit_stand_choice_pct,ORUP1000010M00000139,00139,91.2,point,91.2,,5.1,7,,"10,P"
+23-1011,Lawyers,ors_supervises_others_pct,ORUC1000010M00001150,01150,22.7,point,22.7,,5.6,,,P
+23-1011,Lawyers,ors_supervisor_present_pct,ORUC1000010M00001160,01160,46.0,point,46.0,,14.4,,,P
+23-1011,Lawyers,ors_telework_allowed_pct,ORUC1000010M00001205,01205,68.6,point,68.6,,10.1,7,,P
+23-2011,Paralegals and legal assistants,ors_pause_control_pct,ORUC1000010R00001176,01176,97.1,point,97.1,,1.8,7,,P
+23-2011,Paralegals and legal assistants,ors_schedule_varies_pct,ORUC1000010R00001287,01287,33.7,point,33.7,,12.0,,,P
+23-2011,Paralegals and legal assistants,ors_self_paced_pct,ORUC1000010R00001167,01167,15.5,point,15.5,,5.4,,,P
+23-2011,Paralegals and legal assistants,ors_sit_stand_choice_pct,ORUP1000010R00000139,00139,84.7,point,84.7,,8.1,7,,"10,P"
+23-2011,Paralegals and legal assistants,ors_supervises_others_pct,ORUC1000010R00001150,01150,2.1,point,2.1,,1.2,,,P
+23-2011,Paralegals and legal assistants,ors_supervisor_present_pct,ORUC1000010R00001160,01160,72.3,point,72.3,,9.7,7,,P
+23-2011,Paralegals and legal assistants,ors_telework_allowed_pct,ORUC1000010R00001205,01205,46.5,point,46.5,,7.7,,,P
+25-2011,"Preschool teachers, except special education",ors_pause_control_pct,ORUC1000012N00001176,01176,10.3,point,10.3,,2.5,,,P
+25-2011,"Preschool teachers, except special education",ors_schedule_varies_pct,ORUC1000012N00001287,01287,37.4,point,37.4,,10.3,,,P
+25-2011,"Preschool teachers, except special education",ors_sit_stand_choice_pct,ORUP1000012N00000139,00139,28.5,point,28.5,,6.5,,,"10,P"
+25-2011,"Preschool teachers, except special education",ors_supervises_others_pct,ORUC1000012N00001150,01150,8.9,point,8.9,,5.0,,,P
+25-2011,"Preschool teachers, except special education",ors_supervisor_present_pct,ORUC1000012N00001160,01160,40.6,point,40.6,,8.0,,,P
+25-2011,"Preschool teachers, except special education",ors_telework_allowed_pct,ORUC1000012N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2012,"Kindergarten teachers, except special education",ors_pause_control_pct,ORUC1000012O00001176,01176,14.3,point,14.3,,4.4,,,P
+25-2012,"Kindergarten teachers, except special education",ors_schedule_varies_pct,ORUC1000012O00001287,01287,32.1,point,32.1,,7.1,,,P
+25-2012,"Kindergarten teachers, except special education",ors_self_paced_pct,ORUC1000012O00001167,01167,23.8,point,23.8,,14.2,,,P
+25-2012,"Kindergarten teachers, except special education",ors_sit_stand_choice_pct,ORUP1000012O00000139,00139,58.6,point,58.6,,9.9,7,,"10,P"
+25-2012,"Kindergarten teachers, except special education",ors_supervises_others_pct,ORUC1000012O00001150,01150,17.2,point,17.2,,6.7,,,P
+25-2012,"Kindergarten teachers, except special education",ors_supervisor_present_pct,ORUC1000012O00001160,01160,31.6,point,31.6,,13.1,,,P
+25-2012,"Kindergarten teachers, except special education",ors_telework_allowed_pct,ORUC1000012O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2021,"Elementary school teachers, except special education",ors_pause_control_pct,ORUC1000012P00001176,01176,13.1,point,13.1,,1.5,,,P
+25-2021,"Elementary school teachers, except special education",ors_schedule_varies_pct,ORUC1000012P00001287,01287,27.5,point,27.5,,2.1,,,P
+25-2021,"Elementary school teachers, except special education",ors_self_paced_pct,ORUC1000012P00001167,01167,15.5,point,15.5,,1.3,,,P
+25-2021,"Elementary school teachers, except special education",ors_sit_stand_choice_pct,ORUP1000012P00000139,00139,47.8,point,47.8,,2.6,,,"10,P"
+25-2021,"Elementary school teachers, except special education",ors_supervises_others_pct,ORUC1000012P00001150,01150,16.3,point,16.3,,1.5,,,P
+25-2021,"Elementary school teachers, except special education",ors_supervisor_present_pct,ORUC1000012P00001160,01160,15.0,point,15.0,,1.5,,,P
+25-2021,"Elementary school teachers, except special education",ors_telework_allowed_pct,ORUC1000012P00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_pause_control_pct,ORUC1000012Q00001176,01176,23.1,point,23.1,,3.7,,,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_schedule_varies_pct,ORUC1000012Q00001287,01287,24.7,point,24.7,,3.4,,,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_self_paced_pct,ORUC1000012Q00001167,01167,14.7,point,14.7,,3.3,,,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_sit_stand_choice_pct,ORUP1000012Q00000139,00139,51.4,point,51.4,,5.6,7,,"10,P"
+25-2022,"Middle school teachers, except special and career/technical education",ors_supervises_others_pct,ORUC1000012Q00001150,01150,12.4,point,12.4,,1.2,,,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_supervisor_present_pct,ORUC1000012Q00001160,01160,11.7,point,11.7,,1.6,,,P
+25-2022,"Middle school teachers, except special and career/technical education",ors_telework_allowed_pct,ORUC1000012Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_pause_control_pct,ORUC1000012S00001176,01176,35.8,point,35.8,,2.9,,,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_schedule_varies_pct,ORUC1000012S00001287,01287,28.7,point,28.7,,4.4,,,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_self_paced_pct,ORUC1000012S00001167,01167,27.1,point,27.1,,1.5,,,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_sit_stand_choice_pct,ORUP1000012S00000139,00139,60.0,point,60.0,,3.0,7,,"10,P"
+25-2031,"Secondary school teachers, except special and career/technical education",ors_supervises_others_pct,ORUC1000012S00001150,01150,12.7,point,12.7,,1.5,,,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_supervisor_present_pct,ORUC1000012S00001160,01160,12.7,point,12.7,,1.4,,,P
+25-2031,"Secondary school teachers, except special and career/technical education",ors_telework_allowed_pct,ORUC1000012S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2056,"Special education teachers, elementary school",ors_pause_control_pct,ORUC1000012W00001176,01176,9.1,point,9.1,,3.4,,,P
+25-2056,"Special education teachers, elementary school",ors_schedule_varies_pct,ORUC1000012W00001287,01287,32.8,point,32.8,,8.5,,,P
+25-2056,"Special education teachers, elementary school",ors_self_paced_pct,ORUC1000012W00001167,01167,9.9,point,9.9,,4.3,,,P
+25-2056,"Special education teachers, elementary school",ors_sit_stand_choice_pct,ORUP1000012W00000139,00139,32.0,point,32.0,,8.0,,,"10,P"
+25-2056,"Special education teachers, elementary school",ors_supervises_others_pct,ORUC1000012W00001150,01150,22.2,point,22.2,,2.9,,,P
+25-2056,"Special education teachers, elementary school",ors_supervisor_present_pct,ORUC1000012W00001160,01160,29.4,point,29.4,,7.0,,,P
+25-2056,"Special education teachers, elementary school",ors_telework_allowed_pct,ORUC1000012W00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2057,"Special education teachers, middle school",ors_pause_control_pct,ORUC1000012Z00001176,01176,4.2,point,4.2,,1.5,,,P
+25-2057,"Special education teachers, middle school",ors_schedule_varies_pct,ORUC1000012Z00001287,01287,26.5,point,26.5,,7.8,,,P
+25-2057,"Special education teachers, middle school",ors_sit_stand_choice_pct,ORUP1000012Z00000139,00139,64.1,point,64.1,,11.5,7,,"10,P"
+25-2057,"Special education teachers, middle school",ors_supervises_others_pct,ORUC1000012Z00001150,01150,26.0,point,26.0,,6.2,,,P
+25-2057,"Special education teachers, middle school",ors_supervisor_present_pct,ORUC1000012Z00001160,01160,23.5,point,23.5,,4.3,,,P
+25-2057,"Special education teachers, middle school",ors_telework_allowed_pct,ORUC1000012Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-2058,"Special education teachers, secondary school",ors_pause_control_pct,ORUC1000013C00001176,01176,22.3,point,22.3,,7.4,,,P
+25-2058,"Special education teachers, secondary school",ors_self_paced_pct,ORUC1000013C00001167,01167,7.8,point,7.8,,4.1,,,P
+25-2058,"Special education teachers, secondary school",ors_sit_stand_choice_pct,ORUP1000013C00000139,00139,21.9,point,21.9,,8.0,,,"10,P"
+25-2058,"Special education teachers, secondary school",ors_supervises_others_pct,ORUC1000013C00001150,01150,17.7,point,17.7,,6.8,,,P
+25-2058,"Special education teachers, secondary school",ors_supervisor_present_pct,ORUC1000013C00001160,01160,<5,upper_exclusive,,5,-,16,15,P
+25-2058,"Special education teachers, secondary school",ors_telework_allowed_pct,ORUC1000013C00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-3031,"Substitute teachers, short-term",ors_pause_control_pct,ORUC1000013G00001176,01176,8.5,point,8.5,,5.3,,,P
+25-3031,"Substitute teachers, short-term",ors_schedule_varies_pct,ORUC1000013G00001287,01287,86.0,point,86.0,,6.2,7,,P
+25-3031,"Substitute teachers, short-term",ors_self_paced_pct,ORUC1000013G00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-3031,"Substitute teachers, short-term",ors_sit_stand_choice_pct,ORUP1000013G00000139,00139,34.3,point,34.3,,14.0,,,"10,P"
+25-3031,"Substitute teachers, short-term",ors_supervises_others_pct,ORUC1000013G00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+25-3031,"Substitute teachers, short-term",ors_supervisor_present_pct,ORUC1000013G00001160,01160,6.6,point,6.6,,3.6,,,P
+25-3031,"Substitute teachers, short-term",ors_telework_allowed_pct,ORUC1000013G00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+25-4022,Librarians and media collections specialists,ors_schedule_varies_pct,ORUC1000013M00001287,01287,21.3,point,21.3,,7.7,,,P
+25-4022,Librarians and media collections specialists,ors_self_paced_pct,ORUC1000013M00001167,01167,29.7,point,29.7,,10.3,,,P
+25-4022,Librarians and media collections specialists,ors_supervisor_present_pct,ORUC1000013M00001160,01160,54.7,point,54.7,,15.0,7,,P
+25-4022,Librarians and media collections specialists,ors_telework_allowed_pct,ORUC1000013M00001205,01205,7.6,point,7.6,,6.2,,,P
+25-4031,Library technicians,ors_pause_control_pct,ORUC1000013N00001176,01176,68.0,point,68.0,,9.2,7,,P
+25-4031,Library technicians,ors_schedule_varies_pct,ORUC1000013N00001287,01287,21.5,point,21.5,,6.1,,,P
+25-4031,Library technicians,ors_self_paced_pct,ORUC1000013N00001167,01167,9.1,point,9.1,,6.0,,,P
+25-4031,Library technicians,ors_sit_stand_choice_pct,ORUP1000013N00000139,00139,53.4,point,53.4,,8.1,7,,"10,P"
+25-4031,Library technicians,ors_supervises_others_pct,ORUC1000013N00001150,01150,31.9,point,31.9,,5.6,,,P
+25-4031,Library technicians,ors_supervisor_present_pct,ORUC1000013N00001160,01160,86.5,point,86.5,,8.0,7,,P
+25-4031,Library technicians,ors_telework_allowed_pct,ORUC1000013N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9031,Instructional coordinators,ors_pause_control_pct,ORUC1000010L00001176,01176,92.8,point,92.8,,4.1,7,,P
+25-9031,Instructional coordinators,ors_schedule_varies_pct,ORUC1000010L00001287,01287,29.4,point,29.4,,10.3,,,P
+25-9031,Instructional coordinators,ors_self_paced_pct,ORUC1000010L00001167,01167,43.7,point,43.7,,10.4,,,P
+25-9031,Instructional coordinators,ors_sit_stand_choice_pct,ORUP1000010L00000139,00139,93.1,point,93.1,,2.7,7,,"10,P"
+25-9031,Instructional coordinators,ors_supervises_others_pct,ORUC1000010L00001150,01150,29.5,point,29.5,,9.7,,,P
+25-9031,Instructional coordinators,ors_supervisor_present_pct,ORUC1000010L00001160,01160,27.8,point,27.8,,9.4,,,P
+25-9031,Instructional coordinators,ors_telework_allowed_pct,ORUC1000010L00001205,01205,38.8,point,38.8,,11.0,,,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_pause_control_pct,ORUC1000013R00001176,01176,12.0,point,12.0,,3.0,,,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_schedule_varies_pct,ORUC1000013R00001287,01287,22.2,point,22.2,,4.5,,,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_self_paced_pct,ORUC1000013R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_sit_stand_choice_pct,ORUP1000013R00000139,00139,26.8,point,26.8,,3.4,,,"10,P"
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_supervises_others_pct,ORUC1000013R00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_supervisor_present_pct,ORUC1000013R00001160,01160,82.7,point,82.7,,4.4,7,,P
+25-9042,"Teaching assistants, preschool, elementary, middle, and secondary school, except special education",ors_telework_allowed_pct,ORUC1000013R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9043,"Teaching assistants, special education",ors_pause_control_pct,ORUC1000013S00001176,01176,14.5,point,14.5,,1.8,,,P
+25-9043,"Teaching assistants, special education",ors_schedule_varies_pct,ORUC1000013S00001287,01287,13.0,point,13.0,,3.1,,,P
+25-9043,"Teaching assistants, special education",ors_self_paced_pct,ORUC1000013S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9043,"Teaching assistants, special education",ors_sit_stand_choice_pct,ORUP1000013S00000139,00139,20.9,point,20.9,,3.8,,,"10,P"
+25-9043,"Teaching assistants, special education",ors_supervises_others_pct,ORUC1000013S00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+25-9043,"Teaching assistants, special education",ors_supervisor_present_pct,ORUC1000013S00001160,01160,71.3,point,71.3,,5.5,7,,P
+25-9043,"Teaching assistants, special education",ors_telework_allowed_pct,ORUC1000013S00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+27-1024,Graphic designers,ors_pause_control_pct,ORUC1000014F00001176,01176,>70,lower_exclusive,,70,-,"30,7",15,P
+27-1024,Graphic designers,ors_schedule_varies_pct,ORUC1000014F00001287,01287,5.3,point,5.3,,1.8,,,P
+27-1024,Graphic designers,ors_self_paced_pct,ORUC1000014F00001167,01167,45.6,point,45.6,,11.8,,,P
+27-1024,Graphic designers,ors_sit_stand_choice_pct,ORUP1000014F00000139,00139,>99.5,lower_exclusive,,99.5,-,"36,7",15,"10,P"
+27-1024,Graphic designers,ors_supervises_others_pct,ORUC1000014F00001150,01150,5.0,point,5.0,,4.5,,,P
+27-1026,Merchandise displayers and window trimmers,ors_pause_control_pct,ORUC1000014H00001176,01176,60.7,point,60.7,,8.9,7,,P
+27-1026,Merchandise displayers and window trimmers,ors_schedule_varies_pct,ORUC1000014H00001287,01287,77.5,point,77.5,,11.2,7,,P
+27-1026,Merchandise displayers and window trimmers,ors_self_paced_pct,ORUC1000014H00001167,01167,7.1,point,7.1,,4.7,,,P
+27-1026,Merchandise displayers and window trimmers,ors_sit_stand_choice_pct,ORUP1000014H00000139,00139,3.7,point,3.7,,2.2,,,"10,P"
+27-1026,Merchandise displayers and window trimmers,ors_supervises_others_pct,ORUC1000014H00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+27-1026,Merchandise displayers and window trimmers,ors_supervisor_present_pct,ORUC1000014H00001160,01160,9.4,point,9.4,,2.8,,,P
+27-1026,Merchandise displayers and window trimmers,ors_telework_allowed_pct,ORUC1000014H00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+27-2022,Coaches and scouts,ors_pause_control_pct,ORUC1000014N00001176,01176,18.1,point,18.1,,9.7,,,P
+27-2022,Coaches and scouts,ors_schedule_varies_pct,ORUC1000014N00001287,01287,78.2,point,78.2,,13.4,7,,P
+27-2022,Coaches and scouts,ors_self_paced_pct,ORUC1000014N00001167,01167,15.1,point,15.1,,10.6,,,P
+27-2022,Coaches and scouts,ors_sit_stand_choice_pct,ORUP1000014N00000139,00139,7.8,point,7.8,,4.3,,,"10,P"
+27-2022,Coaches and scouts,ors_telework_allowed_pct,ORUC1000014N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+27-3031,Public relations specialists,ors_pause_control_pct,ORUC1000014W00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+27-3031,Public relations specialists,ors_schedule_varies_pct,ORUC1000014W00001287,01287,31.8,point,31.8,,10.7,,,P
+27-3031,Public relations specialists,ors_self_paced_pct,ORUC1000014W00001167,01167,79.9,point,79.9,,12.6,7,,P
+27-3031,Public relations specialists,ors_sit_stand_choice_pct,ORUP1000014W00000139,00139,94.8,point,94.8,,3.0,7,,"10,P"
+27-3031,Public relations specialists,ors_supervises_others_pct,ORUC1000014W00001150,01150,21.6,point,21.6,,14.0,,,P
+27-3031,Public relations specialists,ors_supervisor_present_pct,ORUC1000014W00001160,01160,44.1,point,44.1,,12.0,,,P
+27-4011,Audio and video technicians,ors_pause_control_pct,ORUC1000015D00001176,01176,59.7,point,59.7,,12.8,7,,P
+27-4011,Audio and video technicians,ors_schedule_varies_pct,ORUC1000015D00001287,01287,77.4,point,77.4,,9.6,7,,P
+27-4011,Audio and video technicians,ors_self_paced_pct,ORUC1000015D00001167,01167,3.9,point,3.9,,2.4,,,P
+27-4011,Audio and video technicians,ors_sit_stand_choice_pct,ORUP1000015D00000139,00139,21.7,point,21.7,,10.7,,,"10,P"
+27-4011,Audio and video technicians,ors_supervises_others_pct,ORUC1000015D00001150,01150,22.7,point,22.7,,12.8,,,P
+27-4011,Audio and video technicians,ors_supervisor_present_pct,ORUC1000015D00001160,01160,55.4,point,55.4,,14.5,7,,P
+27-4011,Audio and video technicians,ors_telework_allowed_pct,ORUC1000015D00001205,01205,<40,upper_exclusive,,40,-,23,15,P
+29-1051,Pharmacists,ors_pause_control_pct,ORUC1000015Z00001176,01176,37.1,point,37.1,,12.6,,,P
+29-1051,Pharmacists,ors_schedule_varies_pct,ORUC1000015Z00001287,01287,58.9,point,58.9,,11.6,7,,P
+29-1051,Pharmacists,ors_self_paced_pct,ORUC1000015Z00001167,01167,19.0,point,19.0,,11.9,,,P
+29-1051,Pharmacists,ors_sit_stand_choice_pct,ORUP1000015Z00000139,00139,24.4,point,24.4,,11.3,,,"10,P"
+29-1051,Pharmacists,ors_supervises_others_pct,ORUC1000015Z00001150,01150,87.9,point,87.9,,3.6,7,,P
+29-1051,Pharmacists,ors_supervisor_present_pct,ORUC1000015Z00001160,01160,49.4,point,49.4,,8.9,,,P
+29-1051,Pharmacists,ors_telework_allowed_pct,ORUC1000015Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-1071,Physician assistants,ors_self_paced_pct,ORUC1000012Y00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-1071,Physician assistants,ors_telework_allowed_pct,ORUC1000012Y00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+29-1122,Occupational therapists,ors_pause_control_pct,ORUC1000013B00001176,01176,57.7,point,57.7,,8.4,7,,P
+29-1122,Occupational therapists,ors_schedule_varies_pct,ORUC1000013B00001287,01287,31.5,point,31.5,,9.2,,,P
+29-1122,Occupational therapists,ors_self_paced_pct,ORUC1000013B00001167,01167,10.0,point,10.0,,4.9,,,P
+29-1122,Occupational therapists,ors_sit_stand_choice_pct,ORUP1000013B00000139,00139,25.6,point,25.6,,5.7,,,"10,P"
+29-1122,Occupational therapists,ors_supervises_others_pct,ORUC1000013B00001150,01150,29.4,point,29.4,,11.1,,,P
+29-1122,Occupational therapists,ors_supervisor_present_pct,ORUC1000013B00001160,01160,29.5,point,29.5,,12.0,,,P
+29-1122,Occupational therapists,ors_telework_allowed_pct,ORUC1000013B00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-1123,Physical therapists,ors_pause_control_pct,ORUC1000016C00001176,01176,44.0,point,44.0,,13.8,,,P
+29-1123,Physical therapists,ors_schedule_varies_pct,ORUC1000016C00001287,01287,31.3,point,31.3,,14.4,,,P
+29-1123,Physical therapists,ors_self_paced_pct,ORUC1000016C00001167,01167,7.8,point,7.8,,4.5,,,P
+29-1123,Physical therapists,ors_sit_stand_choice_pct,ORUP1000016C00000139,00139,22.7,point,22.7,,10.7,,,"10,P"
+29-1123,Physical therapists,ors_supervises_others_pct,ORUC1000016C00001150,01150,58.7,point,58.7,,11.7,7,,P
+29-1123,Physical therapists,ors_supervisor_present_pct,ORUC1000016C00001160,01160,54.6,point,54.6,,13.0,7,,P
+29-1123,Physical therapists,ors_telework_allowed_pct,ORUC1000016C00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+29-1127,Speech-language pathologists,ors_pause_control_pct,ORUC1000016F00001176,01176,28.7,point,28.7,,10.1,,,P
+29-1127,Speech-language pathologists,ors_schedule_varies_pct,ORUC1000016F00001287,01287,20.8,point,20.8,,9.1,,,P
+29-1127,Speech-language pathologists,ors_self_paced_pct,ORUC1000016F00001167,01167,9.5,point,9.5,,5.9,,,P
+29-1127,Speech-language pathologists,ors_sit_stand_choice_pct,ORUP1000016F00000139,00139,73.5,point,73.5,,6.4,7,,"10,P"
+29-1127,Speech-language pathologists,ors_supervises_others_pct,ORUC1000016F00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+29-1127,Speech-language pathologists,ors_supervisor_present_pct,ORUC1000016F00001160,01160,19.7,point,19.7,,8.5,,,P
+29-1127,Speech-language pathologists,ors_telework_allowed_pct,ORUC1000016F00001205,01205,4.3,point,4.3,,3.2,,,P
+29-1141,Registered nurses,ors_pause_control_pct,ORUC1000013K00001176,01176,15.0,point,15.0,,5.5,,,P
+29-1141,Registered nurses,ors_self_paced_pct,ORUC1000013K00001167,01167,2.9,point,2.9,,1.0,,,P
+29-1141,Registered nurses,ors_supervises_others_pct,ORUC1000013K00001150,01150,49.6,point,49.6,,9.6,,,P
+29-1141,Registered nurses,ors_telework_allowed_pct,ORUC1000013K00001205,01205,1.1,point,1.1,,0.5,,,P
+29-1171,Nurse practitioners,ors_schedule_varies_pct,ORUC1000016M00001287,01287,64.6,point,64.6,,9.5,7,,P
+29-1171,Nurse practitioners,ors_self_paced_pct,ORUC1000016M00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-1171,Nurse practitioners,ors_sit_stand_choice_pct,ORUP1000016M00000139,00139,25.9,point,25.9,,11.0,,,"10,P"
+29-1171,Nurse practitioners,ors_supervises_others_pct,ORUC1000016M00001150,01150,35.9,point,35.9,,14.0,,,P
+29-1171,Nurse practitioners,ors_telework_allowed_pct,ORUC1000016M00001205,01205,3.3,point,3.3,,2.4,,,P
+29-1292,Dental hygienists,ors_pause_control_pct,ORUC1000017I00001176,01176,24.8,point,24.8,,4.8,,,P
+29-1292,Dental hygienists,ors_schedule_varies_pct,ORUC1000017I00001287,01287,18.4,point,18.4,,6.8,,,P
+29-1292,Dental hygienists,ors_self_paced_pct,ORUC1000017I00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-1292,Dental hygienists,ors_sit_stand_choice_pct,ORUP1000017I00000139,00139,13.1,point,13.1,,6.9,,,"10,P"
+29-1292,Dental hygienists,ors_supervises_others_pct,ORUC1000017I00001150,01150,4.0,point,4.0,,3.1,,,P
+29-1292,Dental hygienists,ors_supervisor_present_pct,ORUC1000017I00001160,01160,87.7,point,87.7,,5.6,7,,P
+29-1292,Dental hygienists,ors_telework_allowed_pct,ORUC1000017I00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2052,Pharmacy technicians,ors_pause_control_pct,ORUC1000017V00001176,01176,24.4,point,24.4,,9.7,,,P
+29-2052,Pharmacy technicians,ors_schedule_varies_pct,ORUC1000017V00001287,01287,77.1,point,77.1,,7.5,7,,P
+29-2052,Pharmacy technicians,ors_self_paced_pct,ORUC1000017V00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2052,Pharmacy technicians,ors_sit_stand_choice_pct,ORUP1000017V00000139,00139,1.6,point,1.6,,1.1,,,"10,P"
+29-2052,Pharmacy technicians,ors_supervises_others_pct,ORUC1000017V00001150,01150,1.2,point,1.2,,0.9,,,P
+29-2052,Pharmacy technicians,ors_supervisor_present_pct,ORUC1000017V00001160,01160,>95,lower_exclusive,,95,-,"35,7",15,P
+29-2052,Pharmacy technicians,ors_telework_allowed_pct,ORUC1000017V00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2056,Veterinary technologists and technicians,ors_pause_control_pct,ORUC1000017Y00001176,01176,21.8,point,21.8,,11.5,,,P
+29-2056,Veterinary technologists and technicians,ors_schedule_varies_pct,ORUC1000017Y00001287,01287,42.8,point,42.8,,12.2,,,P
+29-2056,Veterinary technologists and technicians,ors_self_paced_pct,ORUC1000017Y00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2056,Veterinary technologists and technicians,ors_sit_stand_choice_pct,ORUP1000017Y00000139,00139,<15,upper_exclusive,,15,-,18,15,"10,P"
+29-2056,Veterinary technologists and technicians,ors_supervises_others_pct,ORUC1000017Y00001150,01150,21.1,point,21.1,,11.1,,,P
+29-2056,Veterinary technologists and technicians,ors_supervisor_present_pct,ORUC1000017Y00001160,01160,>75,lower_exclusive,,75,-,"31,7",15,P
+29-2056,Veterinary technologists and technicians,ors_telework_allowed_pct,ORUC1000017Y00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+29-2061,Licensed practical and licensed vocational nurses,ors_pause_control_pct,ORUC1000018B00001176,01176,16.1,point,16.1,,5.1,,,P
+29-2061,Licensed practical and licensed vocational nurses,ors_schedule_varies_pct,ORUC1000018B00001287,01287,51.9,point,51.9,,6.0,7,,P
+29-2061,Licensed practical and licensed vocational nurses,ors_self_paced_pct,ORUC1000018B00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2061,Licensed practical and licensed vocational nurses,ors_sit_stand_choice_pct,ORUP1000018B00000139,00139,2.8,point,2.8,,1.7,,,"10,P"
+29-2061,Licensed practical and licensed vocational nurses,ors_supervises_others_pct,ORUC1000018B00001150,01150,11.7,point,11.7,,2.4,,,P
+29-2061,Licensed practical and licensed vocational nurses,ors_supervisor_present_pct,ORUC1000018B00001160,01160,61.7,point,61.7,,6.8,7,,P
+29-2061,Licensed practical and licensed vocational nurses,ors_telework_allowed_pct,ORUC1000018B00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2072,Medical records specialists,ors_pause_control_pct,ORUC1000018C00001176,01176,95.3,point,95.3,,3.8,7,,P
+29-2072,Medical records specialists,ors_schedule_varies_pct,ORUC1000018C00001287,01287,<5,upper_exclusive,,5,-,16,15,P
+29-2072,Medical records specialists,ors_self_paced_pct,ORUC1000018C00001167,01167,8.6,point,8.6,,4.5,,,P
+29-2072,Medical records specialists,ors_sit_stand_choice_pct,ORUP1000018C00000139,00139,>90,lower_exclusive,,90,-,"34,7",15,"10,P"
+29-2072,Medical records specialists,ors_supervises_others_pct,ORUC1000018C00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+29-2072,Medical records specialists,ors_supervisor_present_pct,ORUC1000018C00001160,01160,74.5,point,74.5,,8.9,7,,P
+29-2072,Medical records specialists,ors_telework_allowed_pct,ORUC1000018C00001205,01205,43.4,point,43.4,,14.0,,,P
+29-2081,"Opticians, dispensing",ors_pause_control_pct,ORUC1000018D00001176,01176,<20,upper_exclusive,,20,-,19,15,P
+29-2081,"Opticians, dispensing",ors_schedule_varies_pct,ORUC1000018D00001287,01287,>80,lower_exclusive,,80,-,"32,7",15,P
+29-2081,"Opticians, dispensing",ors_self_paced_pct,ORUC1000018D00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+29-2081,"Opticians, dispensing",ors_supervises_others_pct,ORUC1000018D00001150,01150,<30,upper_exclusive,,30,-,21,15,P
+29-2081,"Opticians, dispensing",ors_supervisor_present_pct,ORUC1000018D00001160,01160,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+29-2081,"Opticians, dispensing",ors_telework_allowed_pct,ORUC1000018D00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1121,Home health aides,ors_schedule_varies_pct,ORUC1000018K00001287,01287,80.4,point,80.4,,7.5,7,,P
+31-1121,Home health aides,ors_self_paced_pct,ORUC1000018K00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1121,Home health aides,ors_sit_stand_choice_pct,ORUP1000018K00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+31-1121,Home health aides,ors_supervises_others_pct,ORUC1000018K00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1121,Home health aides,ors_supervisor_present_pct,ORUC1000018K00001160,01160,12.2,point,12.2,,5.9,,,P
+31-1121,Home health aides,ors_telework_allowed_pct,ORUC1000018K00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1122,Personal care aides,ors_pause_control_pct,ORUC1000018L00001176,01176,40.0,point,40.0,,6.9,,,P
+31-1122,Personal care aides,ors_schedule_varies_pct,ORUC1000018L00001287,01287,66.9,point,66.9,,5.3,7,,P
+31-1122,Personal care aides,ors_self_paced_pct,ORUC1000018L00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1122,Personal care aides,ors_sit_stand_choice_pct,ORUP1000018L00000139,00139,1.3,point,1.3,,1.0,,,"10,P"
+31-1122,Personal care aides,ors_supervises_others_pct,ORUC1000018L00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1122,Personal care aides,ors_supervisor_present_pct,ORUC1000018L00001160,01160,16.5,point,16.5,,5.1,,,P
+31-1122,Personal care aides,ors_telework_allowed_pct,ORUC1000018L00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1131,Nursing assistants,ors_pause_control_pct,ORUC1000018N00001176,01176,28.6,point,28.6,,7.4,,,P
+31-1131,Nursing assistants,ors_schedule_varies_pct,ORUC1000018N00001287,01287,53.9,point,53.9,,8.4,7,,P
+31-1131,Nursing assistants,ors_self_paced_pct,ORUC1000018N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1131,Nursing assistants,ors_sit_stand_choice_pct,ORUP1000018N00000139,00139,2.2,point,2.2,,1.2,,,"10,P"
+31-1131,Nursing assistants,ors_supervises_others_pct,ORUC1000018N00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1131,Nursing assistants,ors_supervisor_present_pct,ORUC1000018N00001160,01160,81.4,point,81.4,,3.7,7,,P
+31-1131,Nursing assistants,ors_telework_allowed_pct,ORUC1000018N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1132,Orderlies,ors_pause_control_pct,ORUC1000018O00001176,01176,9.5,point,9.5,,4.1,,,P
+31-1132,Orderlies,ors_schedule_varies_pct,ORUC1000018O00001287,01287,67.4,point,67.4,,12.4,7,,P
+31-1132,Orderlies,ors_self_paced_pct,ORUC1000018O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1132,Orderlies,ors_sit_stand_choice_pct,ORUP1000018O00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+31-1132,Orderlies,ors_supervises_others_pct,ORUC1000018O00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-1132,Orderlies,ors_supervisor_present_pct,ORUC1000018O00001160,01160,35.7,point,35.7,,11.6,,,P
+31-1132,Orderlies,ors_telework_allowed_pct,ORUC1000018O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-2021,Physical therapist assistants,ors_pause_control_pct,ORUC1000018S00001176,01176,28.8,point,28.8,,9.6,,,P
+31-2021,Physical therapist assistants,ors_schedule_varies_pct,ORUC1000018S00001287,01287,39.5,point,39.5,,12.3,,,P
+31-2021,Physical therapist assistants,ors_self_paced_pct,ORUC1000018S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-2021,Physical therapist assistants,ors_sit_stand_choice_pct,ORUP1000018S00000139,00139,<10,upper_exclusive,,10,-,17,15,"10,P"
+31-2021,Physical therapist assistants,ors_supervises_others_pct,ORUC1000018S00001150,01150,<20,upper_exclusive,,20,-,19,15,P
+31-2021,Physical therapist assistants,ors_supervisor_present_pct,ORUC1000018S00001160,01160,88.3,point,88.3,,8.0,7,,P
+31-2021,Physical therapist assistants,ors_telework_allowed_pct,ORUC1000018S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-2022,Physical therapist aides,ors_self_paced_pct,ORUC1000018T00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-2022,Physical therapist aides,ors_sit_stand_choice_pct,ORUP1000018T00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+31-2022,Physical therapist aides,ors_supervises_others_pct,ORUC1000018T00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-2022,Physical therapist aides,ors_supervisor_present_pct,ORUC1000018T00001160,01160,>90,lower_exclusive,,90,-,"34,7",15,P
+31-2022,Physical therapist aides,ors_telework_allowed_pct,ORUC1000018T00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9091,Dental assistants,ors_pause_control_pct,ORUC1000018V00001176,01176,21.1,point,21.1,,9.8,,,P
+31-9091,Dental assistants,ors_schedule_varies_pct,ORUC1000018V00001287,01287,40.3,point,40.3,,3.8,,,P
+31-9091,Dental assistants,ors_self_paced_pct,ORUC1000018V00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9091,Dental assistants,ors_sit_stand_choice_pct,ORUP1000018V00000139,00139,6.5,point,6.5,,2.6,,,"10,P"
+31-9091,Dental assistants,ors_supervises_others_pct,ORUC1000018V00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9091,Dental assistants,ors_supervisor_present_pct,ORUC1000018V00001160,01160,98.6,point,98.6,,0.9,7,,P
+31-9091,Dental assistants,ors_telework_allowed_pct,ORUC1000018V00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9092,Medical assistants,ors_pause_control_pct,ORUC1000018W00001176,01176,22.5,point,22.5,,5.4,,,P
+31-9092,Medical assistants,ors_schedule_varies_pct,ORUC1000018W00001287,01287,27.2,point,27.2,,6.7,,,P
+31-9092,Medical assistants,ors_self_paced_pct,ORUC1000018W00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9092,Medical assistants,ors_sit_stand_choice_pct,ORUP1000018W00000139,00139,5.2,point,5.2,,2.3,,,"10,P"
+31-9092,Medical assistants,ors_supervises_others_pct,ORUC1000018W00001150,01150,1.2,point,1.2,,0.5,,,P
+31-9092,Medical assistants,ors_supervisor_present_pct,ORUC1000018W00001160,01160,87.1,point,87.1,,4.1,7,,P
+31-9092,Medical assistants,ors_telework_allowed_pct,ORUC1000018W00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_pause_control_pct,ORUC1000019B00001176,01176,33.7,point,33.7,,8.4,,,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_schedule_varies_pct,ORUC1000019B00001287,01287,52.8,point,52.8,,8.2,7,,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_self_paced_pct,ORUC1000019B00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_sit_stand_choice_pct,ORUP1000019B00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_supervises_others_pct,ORUC1000019B00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_supervisor_present_pct,ORUC1000019B00001160,01160,93.0,point,93.0,,4.6,7,,P
+31-9096,Veterinary assistants and laboratory animal caretakers,ors_telework_allowed_pct,ORUC1000019B00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9097,Phlebotomists,ors_pause_control_pct,ORUC1000019D00001176,01176,21.8,point,21.8,,6.7,,,P
+31-9097,Phlebotomists,ors_schedule_varies_pct,ORUC1000019D00001287,01287,56.1,point,56.1,,6.3,7,,P
+31-9097,Phlebotomists,ors_self_paced_pct,ORUC1000019D00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9097,Phlebotomists,ors_sit_stand_choice_pct,ORUP1000019D00000139,00139,9.0,point,9.0,,5.4,,,"10,P"
+31-9097,Phlebotomists,ors_supervises_others_pct,ORUC1000019D00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+31-9097,Phlebotomists,ors_supervisor_present_pct,ORUC1000019D00001160,01160,72.9,point,72.9,,7.6,7,,P
+31-9097,Phlebotomists,ors_telework_allowed_pct,ORUC1000019D00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-1012,First-line supervisors of police and detectives,ors_pause_control_pct,ORUC1000019H00001176,01176,48.4,point,48.4,,2.6,,,P
+33-1012,First-line supervisors of police and detectives,ors_schedule_varies_pct,ORUC1000019H00001287,01287,79.0,point,79.0,,3.9,7,,P
+33-1012,First-line supervisors of police and detectives,ors_self_paced_pct,ORUC1000019H00001167,01167,31.1,point,31.1,,4.8,,,P
+33-1012,First-line supervisors of police and detectives,ors_sit_stand_choice_pct,ORUP1000019H00000139,00139,34.9,point,34.9,,4.3,,,"10,P"
+33-1012,First-line supervisors of police and detectives,ors_supervises_others_pct,ORUC1000019H00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+33-1012,First-line supervisors of police and detectives,ors_supervisor_present_pct,ORUC1000019H00001160,01160,13.1,point,13.1,,2.1,,,P
+33-1012,First-line supervisors of police and detectives,ors_telework_allowed_pct,ORUC1000019H00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_pause_control_pct,ORUC1000015M00001176,01176,18.3,point,18.3,,3.6,,,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_schedule_varies_pct,ORUC1000015M00001287,01287,83.6,point,83.6,,2.7,7,,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_self_paced_pct,ORUC1000015M00001167,01167,26.0,point,26.0,,7.7,,,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_sit_stand_choice_pct,ORUP1000015M00000139,00139,5.4,point,5.4,,2.7,,,"10,P"
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_supervises_others_pct,ORUC1000015M00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_supervisor_present_pct,ORUC1000015M00001160,01160,22.7,point,22.7,,4.9,,,P
+33-1021,First-line supervisors of fire fighting and prevention workers,ors_telework_allowed_pct,ORUC1000015M00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+33-1091,First-line supervisors of security workers,ors_pause_control_pct,ORUC1000019I00001176,01176,72.9,point,72.9,,13.0,7,,P
+33-1091,First-line supervisors of security workers,ors_self_paced_pct,ORUC1000019I00001167,01167,13.8,point,13.8,,6.5,,,P
+33-1091,First-line supervisors of security workers,ors_sit_stand_choice_pct,ORUP1000019I00000139,00139,21.4,point,21.4,,9.3,,,"10,P"
+33-1091,First-line supervisors of security workers,ors_supervises_others_pct,ORUC1000019I00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+33-1091,First-line supervisors of security workers,ors_supervisor_present_pct,ORUC1000019I00001160,01160,5.3,point,5.3,,3.9,,,P
+33-1091,First-line supervisors of security workers,ors_telework_allowed_pct,ORUC1000019I00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-2011,Firefighters,ors_pause_control_pct,ORUC1000015O00001176,01176,<5,upper_exclusive,,5,-,16,15,P
+33-2011,Firefighters,ors_schedule_varies_pct,ORUC1000015O00001287,01287,92.2,point,92.2,,2.1,7,,P
+33-2011,Firefighters,ors_self_paced_pct,ORUC1000015O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-2011,Firefighters,ors_sit_stand_choice_pct,ORUP1000015O00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+33-2011,Firefighters,ors_supervises_others_pct,ORUC1000015O00001150,01150,10.6,point,10.6,,2.9,,,P
+33-2011,Firefighters,ors_supervisor_present_pct,ORUC1000015O00001160,01160,82.3,point,82.3,,2.8,7,,P
+33-2011,Firefighters,ors_telework_allowed_pct,ORUC1000015O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-3012,Correctional officers and jailers,ors_pause_control_pct,ORUC1000019M00001176,01176,5.9,point,5.9,,5.0,,,P
+33-3012,Correctional officers and jailers,ors_schedule_varies_pct,ORUC1000019M00001287,01287,82.7,point,82.7,,3.3,7,,P
+33-3012,Correctional officers and jailers,ors_self_paced_pct,ORUC1000019M00001167,01167,2.8,point,2.8,,1.5,,,P
+33-3012,Correctional officers and jailers,ors_sit_stand_choice_pct,ORUP1000019M00000139,00139,1.5,point,1.5,,0.5,,,"10,P"
+33-3012,Correctional officers and jailers,ors_supervises_others_pct,ORUC1000019M00001150,01150,13.7,point,13.7,,3.2,,,P
+33-3012,Correctional officers and jailers,ors_supervisor_present_pct,ORUC1000019M00001160,01160,45.5,point,45.5,,4.5,,,P
+33-3012,Correctional officers and jailers,ors_telework_allowed_pct,ORUC1000019M00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-3051,Police and sheriff's patrol officers,ors_pause_control_pct,ORUC1000015W00001176,01176,26.7,point,26.7,,2.5,,,P
+33-3051,Police and sheriff's patrol officers,ors_schedule_varies_pct,ORUC1000015W00001287,01287,83.8,point,83.8,,2.4,7,,P
+33-3051,Police and sheriff's patrol officers,ors_self_paced_pct,ORUC1000015W00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-3051,Police and sheriff's patrol officers,ors_sit_stand_choice_pct,ORUP1000015W00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+33-3051,Police and sheriff's patrol officers,ors_supervises_others_pct,ORUC1000015W00001150,01150,5.4,point,5.4,,1.7,,,P
+33-3051,Police and sheriff's patrol officers,ors_supervisor_present_pct,ORUC1000015W00001160,01160,2.1,point,2.1,,0.8,,,P
+33-3051,Police and sheriff's patrol officers,ors_telework_allowed_pct,ORUC1000015W00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9032,Security guards,ors_pause_control_pct,ORUC1000019T00001176,01176,4.7,point,4.7,,1.6,,,P
+33-9032,Security guards,ors_schedule_varies_pct,ORUC1000019T00001287,01287,27.8,point,27.8,,4.9,,,P
+33-9032,Security guards,ors_self_paced_pct,ORUC1000019T00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9032,Security guards,ors_sit_stand_choice_pct,ORUP1000019T00000139,00139,0.9,point,0.9,,0.6,,,"10,P"
+33-9032,Security guards,ors_supervises_others_pct,ORUC1000019T00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9032,Security guards,ors_supervisor_present_pct,ORUC1000019T00001160,01160,13.9,point,13.9,,5.8,,,P
+33-9032,Security guards,ors_telework_allowed_pct,ORUC1000019T00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9091,Crossing guards and flaggers,ors_pause_control_pct,ORUC1000019V00001176,01176,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9091,Crossing guards and flaggers,ors_schedule_varies_pct,ORUC1000019V00001287,01287,55.6,point,55.6,,12.1,7,,P
+33-9091,Crossing guards and flaggers,ors_self_paced_pct,ORUC1000019V00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9091,Crossing guards and flaggers,ors_sit_stand_choice_pct,ORUP1000019V00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+33-9091,Crossing guards and flaggers,ors_supervises_others_pct,ORUC1000019V00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9091,Crossing guards and flaggers,ors_telework_allowed_pct,ORUC1000019V00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_pause_control_pct,ORUC1000019W00001176,01176,<5,upper_exclusive,,5,-,16,15,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_schedule_varies_pct,ORUC1000019W00001287,01287,88.2,point,88.2,,4.2,7,,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_self_paced_pct,ORUC1000019W00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_sit_stand_choice_pct,ORUP1000019W00000139,00139,19.8,point,19.8,,9.2,,,"10,P"
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_supervises_others_pct,ORUC1000019W00001150,01150,2.6,point,2.6,,1.2,,,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_supervisor_present_pct,ORUC1000019W00001160,01160,66.6,point,66.6,,10.6,7,,P
+33-9092,"Lifeguards, ski patrol, and other recreational protective service workers",ors_telework_allowed_pct,ORUC1000019W00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-1011,Chefs and head cooks,ors_pause_control_pct,ORUC1000019Z00001176,01176,56.8,point,56.8,,8.3,7,,P
+35-1011,Chefs and head cooks,ors_schedule_varies_pct,ORUC1000019Z00001287,01287,56.2,point,56.2,,6.6,7,,P
+35-1011,Chefs and head cooks,ors_self_paced_pct,ORUC1000019Z00001167,01167,21.6,point,21.6,,6.0,,,P
+35-1011,Chefs and head cooks,ors_sit_stand_choice_pct,ORUP1000019Z00000139,00139,15.6,point,15.6,,3.8,,,"10,P"
+35-1011,Chefs and head cooks,ors_supervises_others_pct,ORUC1000019Z00001150,01150,96.3,point,96.3,,2.6,7,,P
+35-1011,Chefs and head cooks,ors_supervisor_present_pct,ORUC1000019Z00001160,01160,37.1,point,37.1,,5.6,,,P
+35-1011,Chefs and head cooks,ors_telework_allowed_pct,ORUC1000019Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_pause_control_pct,ORUC1000020B00001176,01176,66.7,point,66.7,,4.0,7,,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_schedule_varies_pct,ORUC1000020B00001287,01287,57.1,point,57.1,,2.7,7,,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_self_paced_pct,ORUC1000020B00001167,01167,18.9,point,18.9,,1.8,,,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_sit_stand_choice_pct,ORUP1000020B00000139,00139,15.7,point,15.7,,4.5,,,"10,P"
+35-1012,First-line supervisors of food preparation and serving workers,ors_supervises_others_pct,ORUC1000020B00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_supervisor_present_pct,ORUC1000020B00001160,01160,41.2,point,41.2,,3.6,,,P
+35-1012,First-line supervisors of food preparation and serving workers,ors_telework_allowed_pct,ORUC1000020B00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+35-2011,"Cooks, fast food",ors_pause_control_pct,ORUC1000020C00001176,01176,16.1,point,16.1,,8.1,,,P
+35-2011,"Cooks, fast food",ors_schedule_varies_pct,ORUC1000020C00001287,01287,80.0,point,80.0,,9.0,7,,P
+35-2011,"Cooks, fast food",ors_self_paced_pct,ORUC1000020C00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2011,"Cooks, fast food",ors_sit_stand_choice_pct,ORUP1000020C00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-2011,"Cooks, fast food",ors_supervises_others_pct,ORUC1000020C00001150,01150,0.9,point,0.9,,-,,6,P
+35-2011,"Cooks, fast food",ors_supervisor_present_pct,ORUC1000020C00001160,01160,92.0,point,92.0,,4.5,7,,P
+35-2011,"Cooks, fast food",ors_telework_allowed_pct,ORUC1000020C00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2012,"Cooks, institution and cafeteria",ors_pause_control_pct,ORUC1000020D00001176,01176,25.9,point,25.9,,10.7,,,P
+35-2012,"Cooks, institution and cafeteria",ors_schedule_varies_pct,ORUC1000020D00001287,01287,28.0,point,28.0,,6.2,,,P
+35-2012,"Cooks, institution and cafeteria",ors_self_paced_pct,ORUC1000020D00001167,01167,1.1,point,1.1,,1.0,,,P
+35-2012,"Cooks, institution and cafeteria",ors_sit_stand_choice_pct,ORUP1000020D00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-2012,"Cooks, institution and cafeteria",ors_supervises_others_pct,ORUC1000020D00001150,01150,4.2,point,4.2,,1.3,,,P
+35-2012,"Cooks, institution and cafeteria",ors_supervisor_present_pct,ORUC1000020D00001160,01160,93.5,point,93.5,,1.9,7,,P
+35-2012,"Cooks, institution and cafeteria",ors_telework_allowed_pct,ORUC1000020D00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2014,"Cooks, restaurant",ors_pause_control_pct,ORUC1000020I00001176,01176,17.4,point,17.4,,4.6,,,P
+35-2014,"Cooks, restaurant",ors_schedule_varies_pct,ORUC1000020I00001287,01287,76.0,point,76.0,,3.5,7,,P
+35-2014,"Cooks, restaurant",ors_self_paced_pct,ORUC1000020I00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2014,"Cooks, restaurant",ors_sit_stand_choice_pct,ORUP1000020I00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-2014,"Cooks, restaurant",ors_supervises_others_pct,ORUC1000020I00001150,01150,1.0,point,1.0,,0.6,,,P
+35-2014,"Cooks, restaurant",ors_supervisor_present_pct,ORUC1000020I00001160,01160,93.6,point,93.6,,3.9,7,,P
+35-2014,"Cooks, restaurant",ors_telework_allowed_pct,ORUC1000020I00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2015,"Cooks, short order",ors_pause_control_pct,ORUC1000020J00001176,01176,19.0,point,19.0,,8.7,,,P
+35-2015,"Cooks, short order",ors_schedule_varies_pct,ORUC1000020J00001287,01287,79.6,point,79.6,,7.3,7,,P
+35-2015,"Cooks, short order",ors_self_paced_pct,ORUC1000020J00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2015,"Cooks, short order",ors_sit_stand_choice_pct,ORUP1000020J00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-2015,"Cooks, short order",ors_supervises_others_pct,ORUC1000020J00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+35-2015,"Cooks, short order",ors_supervisor_present_pct,ORUC1000020J00001160,01160,94.1,point,94.1,,2.8,7,,P
+35-2015,"Cooks, short order",ors_telework_allowed_pct,ORUC1000020J00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2021,Food preparation workers,ors_pause_control_pct,ORUC1000020L00001176,01176,36.7,point,36.7,,9.7,,,P
+35-2021,Food preparation workers,ors_schedule_varies_pct,ORUC1000020L00001287,01287,62.6,point,62.6,,5.8,7,,P
+35-2021,Food preparation workers,ors_self_paced_pct,ORUC1000020L00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-2021,Food preparation workers,ors_sit_stand_choice_pct,ORUP1000020L00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-2021,Food preparation workers,ors_supervises_others_pct,ORUC1000020L00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+35-2021,Food preparation workers,ors_supervisor_present_pct,ORUC1000020L00001160,01160,98.6,point,98.6,,0.8,7,,P
+35-2021,Food preparation workers,ors_telework_allowed_pct,ORUC1000020L00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3011,Bartenders,ors_pause_control_pct,ORUC1000020M00001176,01176,20.3,point,20.3,,9.3,,,P
+35-3011,Bartenders,ors_schedule_varies_pct,ORUC1000020M00001287,01287,83.2,point,83.2,,4.9,7,,P
+35-3011,Bartenders,ors_self_paced_pct,ORUC1000020M00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3011,Bartenders,ors_sit_stand_choice_pct,ORUP1000020M00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-3011,Bartenders,ors_supervises_others_pct,ORUC1000020M00001150,01150,1.2,point,1.2,,0.6,,,P
+35-3011,Bartenders,ors_supervisor_present_pct,ORUC1000020M00001160,01160,83.6,point,83.6,,5.5,7,,P
+35-3011,Bartenders,ors_telework_allowed_pct,ORUC1000020M00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3023,Fast food and counter workers,ors_pause_control_pct,ORUC1000020N00001176,01176,10.0,point,10.0,,1.5,,,P
+35-3023,Fast food and counter workers,ors_schedule_varies_pct,ORUC1000020N00001287,01287,85.2,point,85.2,,1.2,7,,P
+35-3023,Fast food and counter workers,ors_self_paced_pct,ORUC1000020N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3023,Fast food and counter workers,ors_sit_stand_choice_pct,ORUP1000020N00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-3023,Fast food and counter workers,ors_supervises_others_pct,ORUC1000020N00001150,01150,1.7,point,1.7,,0.6,,,P
+35-3023,Fast food and counter workers,ors_supervisor_present_pct,ORUC1000020N00001160,01160,94.9,point,94.9,,0.7,7,,P
+35-3023,Fast food and counter workers,ors_telework_allowed_pct,ORUC1000020N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3031,Waiters and waitresses,ors_pause_control_pct,ORUC1000020O00001176,01176,18.9,point,18.9,,5.0,,,P
+35-3031,Waiters and waitresses,ors_schedule_varies_pct,ORUC1000020O00001287,01287,90.3,point,90.3,,2.7,7,,P
+35-3031,Waiters and waitresses,ors_self_paced_pct,ORUC1000020O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3031,Waiters and waitresses,ors_sit_stand_choice_pct,ORUP1000020O00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-3031,Waiters and waitresses,ors_supervises_others_pct,ORUC1000020O00001150,01150,1.3,point,1.3,,1.0,,,P
+35-3031,Waiters and waitresses,ors_supervisor_present_pct,ORUC1000020O00001160,01160,96.2,point,96.2,,2.6,7,,P
+35-3031,Waiters and waitresses,ors_telework_allowed_pct,ORUC1000020O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3041,"Food servers, nonrestaurant",ors_pause_control_pct,ORUC1000020P00001176,01176,17.3,point,17.3,,3.0,,,P
+35-3041,"Food servers, nonrestaurant",ors_schedule_varies_pct,ORUC1000020P00001287,01287,64.5,point,64.5,,5.1,7,,P
+35-3041,"Food servers, nonrestaurant",ors_self_paced_pct,ORUC1000020P00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3041,"Food servers, nonrestaurant",ors_sit_stand_choice_pct,ORUP1000020P00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-3041,"Food servers, nonrestaurant",ors_supervises_others_pct,ORUC1000020P00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-3041,"Food servers, nonrestaurant",ors_supervisor_present_pct,ORUC1000020P00001160,01160,75.6,point,75.6,,5.9,7,,P
+35-3041,"Food servers, nonrestaurant",ors_telework_allowed_pct,ORUC1000020P00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_pause_control_pct,ORUC1000020Q00001176,01176,29.4,point,29.4,,9.6,,,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_schedule_varies_pct,ORUC1000020Q00001287,01287,70.6,point,70.6,,5.8,7,,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_self_paced_pct,ORUC1000020Q00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_sit_stand_choice_pct,ORUP1000020Q00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_supervises_others_pct,ORUC1000020Q00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_supervisor_present_pct,ORUC1000020Q00001160,01160,95.3,point,95.3,,1.8,7,,P
+35-9011,Dining room and cafeteria attendants and bartender helpers,ors_telework_allowed_pct,ORUC1000020Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9021,Dishwashers,ors_pause_control_pct,ORUC1000020R00001176,01176,36.7,point,36.7,,5.0,,,P
+35-9021,Dishwashers,ors_schedule_varies_pct,ORUC1000020R00001287,01287,78.9,point,78.9,,4.5,7,,P
+35-9021,Dishwashers,ors_self_paced_pct,ORUC1000020R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9021,Dishwashers,ors_sit_stand_choice_pct,ORUP1000020R00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-9021,Dishwashers,ors_supervises_others_pct,ORUC1000020R00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9021,Dishwashers,ors_supervisor_present_pct,ORUC1000020R00001160,01160,97.1,point,97.1,,1.0,7,,P
+35-9021,Dishwashers,ors_telework_allowed_pct,ORUC1000020R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_pause_control_pct,ORUC1000020S00001176,01176,25.2,point,25.2,,5.7,,,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_schedule_varies_pct,ORUC1000020S00001287,01287,89.1,point,89.1,,6.5,7,,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_self_paced_pct,ORUC1000020S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_sit_stand_choice_pct,ORUP1000020S00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_supervises_others_pct,ORUC1000020S00001150,01150,2.1,point,2.1,,1.4,,,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_supervisor_present_pct,ORUC1000020S00001160,01160,96.2,point,96.2,,1.3,7,,P
+35-9031,"Hosts and hostesses, restaurant, lounge, and coffee shop",ors_telework_allowed_pct,ORUC1000020S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_pause_control_pct,ORUC1000020V00001176,01176,88.4,point,88.4,,7.3,7,,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_schedule_varies_pct,ORUC1000020V00001287,01287,65.7,point,65.7,,7.4,7,,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_self_paced_pct,ORUC1000020V00001167,01167,39.7,point,39.7,,11.5,,,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_sit_stand_choice_pct,ORUP1000020V00000139,00139,22.7,point,22.7,,5.0,,,"10,P"
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_supervises_others_pct,ORUC1000020V00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_supervisor_present_pct,ORUC1000020V00001160,01160,16.8,point,16.8,,7.6,,,P
+37-1011,First-line supervisors of housekeeping and janitorial workers,ors_telework_allowed_pct,ORUC1000020V00001205,01205,<20,upper_exclusive,,20,-,19,15,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_pause_control_pct,ORUC1000020W00001176,01176,82.9,point,82.9,,6.7,7,,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_schedule_varies_pct,ORUC1000020W00001287,01287,57.0,point,57.0,,9.8,7,,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_self_paced_pct,ORUC1000020W00001167,01167,20.0,point,20.0,,3.2,,,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_sit_stand_choice_pct,ORUP1000020W00000139,00139,19.7,point,19.7,,7.4,,,"10,P"
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_supervises_others_pct,ORUC1000020W00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_supervisor_present_pct,ORUC1000020W00001160,01160,5.3,point,5.3,,3.1,,,P
+37-1012,"First-line supervisors of landscaping, lawn service, and groundskeeping workers",ors_telework_allowed_pct,ORUC1000020W00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_pause_control_pct,ORUC1000020X00001176,01176,63.1,point,63.1,,5.2,7,,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_schedule_varies_pct,ORUC1000020X00001287,01287,45.8,point,45.8,,3.1,,,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_self_paced_pct,ORUC1000020X00001167,01167,0.9,point,0.9,,0.5,,,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_sit_stand_choice_pct,ORUP1000020X00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_supervises_others_pct,ORUC1000020X00001150,01150,1.5,point,1.5,,-,,6,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_supervisor_present_pct,ORUC1000020X00001160,01160,22.7,point,22.7,,2.9,,,P
+37-2011,"Janitors and cleaners, except maids and housekeeping cleaners",ors_telework_allowed_pct,ORUC1000020X00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+37-2012,Maids and housekeeping cleaners,ors_pause_control_pct,ORUC1000020Y00001176,01176,72.9,point,72.9,,6.2,7,,P
+37-2012,Maids and housekeeping cleaners,ors_schedule_varies_pct,ORUC1000020Y00001287,01287,42.3,point,42.3,,5.4,,,P
+37-2012,Maids and housekeeping cleaners,ors_self_paced_pct,ORUC1000020Y00001167,01167,<15,upper_exclusive,,15,-,18,15,P
+37-2012,Maids and housekeeping cleaners,ors_sit_stand_choice_pct,ORUP1000020Y00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+37-2012,Maids and housekeeping cleaners,ors_supervises_others_pct,ORUC1000020Y00001150,01150,0.8,point,0.8,,0.5,,,P
+37-2012,Maids and housekeeping cleaners,ors_supervisor_present_pct,ORUC1000020Y00001160,01160,30.6,point,30.6,,6.6,,,P
+37-2012,Maids and housekeeping cleaners,ors_telework_allowed_pct,ORUC1000020Y00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+37-3011,Landscaping and groundskeeping workers,ors_pause_control_pct,ORUC1000021C00001176,01176,57.6,point,57.6,,9.8,7,,P
+37-3011,Landscaping and groundskeeping workers,ors_schedule_varies_pct,ORUC1000021C00001287,01287,58.7,point,58.7,,6.5,7,,P
+37-3011,Landscaping and groundskeeping workers,ors_self_paced_pct,ORUC1000021C00001167,01167,1.3,point,1.3,,0.5,,,P
+37-3011,Landscaping and groundskeeping workers,ors_sit_stand_choice_pct,ORUP1000021C00000139,00139,1.4,point,1.4,,-,,6,"10,P"
+37-3011,Landscaping and groundskeeping workers,ors_supervises_others_pct,ORUC1000021C00001150,01150,2.4,point,2.4,,1.0,,,P
+37-3011,Landscaping and groundskeeping workers,ors_supervisor_present_pct,ORUC1000021C00001160,01160,59.2,point,59.2,,6.0,7,,P
+37-3011,Landscaping and groundskeeping workers,ors_telework_allowed_pct,ORUC1000021C00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_pause_control_pct,ORUC1000021I00001176,01176,78.2,point,78.2,,9.8,7,,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_schedule_varies_pct,ORUC1000021I00001287,01287,60.2,point,60.2,,8.9,7,,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_self_paced_pct,ORUC1000021I00001167,01167,24.9,point,24.9,,7.3,,,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_sit_stand_choice_pct,ORUP1000021I00000139,00139,60.5,point,60.5,,8.2,7,,"10,P"
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_supervises_others_pct,ORUC1000021I00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_supervisor_present_pct,ORUC1000021I00001160,01160,34.7,point,34.7,,9.4,,,P
+39-1014,"First-line supervisors of entertainment and recreation workers, except gambling services",ors_telework_allowed_pct,ORUC1000021I00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+39-1022,First-line supervisors of personal service workers,ors_pause_control_pct,ORUC1000021J00001176,01176,90.8,point,90.8,,7.2,7,,P
+39-1022,First-line supervisors of personal service workers,ors_schedule_varies_pct,ORUC1000021J00001287,01287,50.7,point,50.7,,14.7,7,,P
+39-1022,First-line supervisors of personal service workers,ors_self_paced_pct,ORUC1000021J00001167,01167,52.1,point,52.1,,14.3,7,,P
+39-1022,First-line supervisors of personal service workers,ors_sit_stand_choice_pct,ORUP1000021J00000139,00139,32.9,point,32.9,,11.7,,,"10,P"
+39-1022,First-line supervisors of personal service workers,ors_supervises_others_pct,ORUC1000021J00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+39-1022,First-line supervisors of personal service workers,ors_supervisor_present_pct,ORUC1000021J00001160,01160,19.2,point,19.2,,7.3,,,P
+39-1022,First-line supervisors of personal service workers,ors_telework_allowed_pct,ORUC1000021J00001205,01205,8.1,point,8.1,,4.8,,,P
+39-2021,Animal caretakers,ors_pause_control_pct,ORUC1000021L00001176,01176,48.3,point,48.3,,5.3,,,P
+39-2021,Animal caretakers,ors_schedule_varies_pct,ORUC1000021L00001287,01287,54.5,point,54.5,,7.7,7,,P
+39-2021,Animal caretakers,ors_self_paced_pct,ORUC1000021L00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-2021,Animal caretakers,ors_sit_stand_choice_pct,ORUP1000021L00000139,00139,2.3,point,2.3,,1.6,,,"10,P"
+39-2021,Animal caretakers,ors_supervises_others_pct,ORUC1000021L00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+39-2021,Animal caretakers,ors_supervisor_present_pct,ORUC1000021L00001160,01160,65.2,point,65.2,,3.7,7,,P
+39-2021,Animal caretakers,ors_telework_allowed_pct,ORUC1000021L00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_pause_control_pct,ORUC1000021R00001176,01176,14.3,point,14.3,,10.4,,,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_schedule_varies_pct,ORUC1000021R00001287,01287,70.9,point,70.9,,5.5,7,,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_self_paced_pct,ORUC1000021R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_sit_stand_choice_pct,ORUP1000021R00000139,00139,2.2,point,2.2,,1.0,,,"10,P"
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_supervises_others_pct,ORUC1000021R00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_supervisor_present_pct,ORUC1000021R00001160,01160,68.1,point,68.1,,6.2,7,,P
+39-3031,"Ushers, lobby attendants, and ticket takers",ors_telework_allowed_pct,ORUC1000021R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-3091,Amusement and recreation attendants,ors_pause_control_pct,ORUC1000021S00001176,01176,15.8,point,15.8,,2.6,,,P
+39-3091,Amusement and recreation attendants,ors_schedule_varies_pct,ORUC1000021S00001287,01287,82.6,point,82.6,,3.9,7,,P
+39-3091,Amusement and recreation attendants,ors_self_paced_pct,ORUC1000021S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-3091,Amusement and recreation attendants,ors_sit_stand_choice_pct,ORUP1000021S00000139,00139,7.0,point,7.0,,2.4,,,"10,P"
+39-3091,Amusement and recreation attendants,ors_supervises_others_pct,ORUC1000021S00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-3091,Amusement and recreation attendants,ors_supervisor_present_pct,ORUC1000021S00001160,01160,49.5,point,49.5,,6.2,,,P
+39-3091,Amusement and recreation attendants,ors_telework_allowed_pct,ORUC1000021S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-6011,Baggage porters and bellhops,ors_pause_control_pct,ORUC1000022K00001176,01176,6.1,point,6.1,,1.6,,,P
+39-6011,Baggage porters and bellhops,ors_self_paced_pct,ORUC1000022K00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-6011,Baggage porters and bellhops,ors_sit_stand_choice_pct,ORUP1000022K00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+39-6011,Baggage porters and bellhops,ors_supervises_others_pct,ORUC1000022K00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-6011,Baggage porters and bellhops,ors_telework_allowed_pct,ORUC1000022K00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-9011,Childcare workers,ors_pause_control_pct,ORUC1000018M00001176,01176,9.0,point,9.0,,6.2,,,P
+39-9011,Childcare workers,ors_schedule_varies_pct,ORUC1000018M00001287,01287,30.0,point,30.0,,9.7,,,P
+39-9011,Childcare workers,ors_self_paced_pct,ORUC1000018M00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-9011,Childcare workers,ors_sit_stand_choice_pct,ORUP1000018M00000139,00139,<10,upper_exclusive,,10,-,17,15,"10,P"
+39-9011,Childcare workers,ors_supervises_others_pct,ORUC1000018M00001150,01150,8.3,point,8.3,,5.5,,,P
+39-9011,Childcare workers,ors_telework_allowed_pct,ORUC1000018M00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-9031,Exercise trainers and group fitness instructors,ors_pause_control_pct,ORUC1000022Q00001176,01176,23.1,point,23.1,,2.7,,,P
+39-9031,Exercise trainers and group fitness instructors,ors_schedule_varies_pct,ORUC1000022Q00001287,01287,70.9,point,70.9,,6.9,7,,P
+39-9031,Exercise trainers and group fitness instructors,ors_self_paced_pct,ORUC1000022Q00001167,01167,0.9,point,0.9,,0.7,,,P
+39-9031,Exercise trainers and group fitness instructors,ors_sit_stand_choice_pct,ORUP1000022Q00000139,00139,3.7,point,3.7,,2.3,,,"10,P"
+39-9031,Exercise trainers and group fitness instructors,ors_supervises_others_pct,ORUC1000022Q00001150,01150,2.2,point,2.2,,1.5,,,P
+39-9031,Exercise trainers and group fitness instructors,ors_supervisor_present_pct,ORUC1000022Q00001160,01160,33.9,point,33.9,,4.6,,,P
+39-9031,Exercise trainers and group fitness instructors,ors_telework_allowed_pct,ORUC1000022Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-9032,Recreation workers,ors_pause_control_pct,ORUC1000022R00001176,01176,20.2,point,20.2,,5.9,,,P
+39-9032,Recreation workers,ors_schedule_varies_pct,ORUC1000022R00001287,01287,41.9,point,41.9,,9.8,,,P
+39-9032,Recreation workers,ors_self_paced_pct,ORUC1000022R00001167,01167,4.8,point,4.8,,2.6,,,P
+39-9032,Recreation workers,ors_sit_stand_choice_pct,ORUP1000022R00000139,00139,12.9,point,12.9,,4.8,,,"10,P"
+39-9032,Recreation workers,ors_supervises_others_pct,ORUC1000022R00001150,01150,8.5,point,8.5,,3.0,,,P
+39-9032,Recreation workers,ors_supervisor_present_pct,ORUC1000022R00001160,01160,66.4,point,66.4,,9.8,7,,P
+39-9032,Recreation workers,ors_telework_allowed_pct,ORUC1000022R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+39-9041,Residential advisors,ors_pause_control_pct,ORUC1000022S00001176,01176,37.8,point,37.8,,12.4,,,P
+39-9041,Residential advisors,ors_schedule_varies_pct,ORUC1000022S00001287,01287,51.7,point,51.7,,10.6,7,,P
+39-9041,Residential advisors,ors_self_paced_pct,ORUC1000022S00001167,01167,24.2,point,24.2,,11.0,,,P
+39-9041,Residential advisors,ors_sit_stand_choice_pct,ORUP1000022S00000139,00139,50.3,point,50.3,,7.8,7,,"10,P"
+39-9041,Residential advisors,ors_supervises_others_pct,ORUC1000022S00001150,01150,30.9,point,30.9,,12.1,,,P
+39-9041,Residential advisors,ors_supervisor_present_pct,ORUC1000022S00001160,01160,43.4,point,43.4,,11.3,,,P
+39-9041,Residential advisors,ors_telework_allowed_pct,ORUC1000022S00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+41-1011,First-line supervisors of retail sales workers,ors_pause_control_pct,ORUC1000022U00001176,01176,81.6,point,81.6,,4.1,7,,P
+41-1011,First-line supervisors of retail sales workers,ors_schedule_varies_pct,ORUC1000022U00001287,01287,68.6,point,68.6,,3.2,7,,P
+41-1011,First-line supervisors of retail sales workers,ors_self_paced_pct,ORUC1000022U00001167,01167,26.5,point,26.5,,3.8,,,P
+41-1011,First-line supervisors of retail sales workers,ors_sit_stand_choice_pct,ORUP1000022U00000139,00139,35.9,point,35.9,,3.9,,,"10,P"
+41-1011,First-line supervisors of retail sales workers,ors_supervises_others_pct,ORUC1000022U00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+41-1011,First-line supervisors of retail sales workers,ors_supervisor_present_pct,ORUC1000022U00001160,01160,37.7,point,37.7,,4.7,,,P
+41-1011,First-line supervisors of retail sales workers,ors_telework_allowed_pct,ORUC1000022U00001205,01205,1.9,point,1.9,,0.9,,,P
+41-1012,First-line supervisors of non-retail sales workers,ors_pause_control_pct,ORUC1000022V00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+41-1012,First-line supervisors of non-retail sales workers,ors_schedule_varies_pct,ORUC1000022V00001287,01287,11.8,point,11.8,,9.3,,,P
+41-1012,First-line supervisors of non-retail sales workers,ors_self_paced_pct,ORUC1000022V00001167,01167,82.6,point,82.6,,11.9,7,,P
+41-1012,First-line supervisors of non-retail sales workers,ors_sit_stand_choice_pct,ORUP1000022V00000139,00139,67.4,point,67.4,,9.4,7,,"10,P"
+41-1012,First-line supervisors of non-retail sales workers,ors_supervises_others_pct,ORUC1000022V00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+41-1012,First-line supervisors of non-retail sales workers,ors_supervisor_present_pct,ORUC1000022V00001160,01160,13.9,point,13.9,,7.7,,,P
+41-2011,Cashiers,ors_pause_control_pct,ORUC1000022W00001176,01176,7.1,point,7.1,,2.6,,,P
+41-2011,Cashiers,ors_schedule_varies_pct,ORUC1000022W00001287,01287,88.9,point,88.9,,2.2,7,,P
+41-2011,Cashiers,ors_self_paced_pct,ORUC1000022W00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2011,Cashiers,ors_sit_stand_choice_pct,ORUP1000022W00000139,00139,3.2,point,3.2,,1.9,,,"10,P"
+41-2011,Cashiers,ors_supervises_others_pct,ORUC1000022W00001150,01150,0.9,point,0.9,,0.6,,,P
+41-2011,Cashiers,ors_supervisor_present_pct,ORUC1000022W00001160,01160,80.9,point,80.9,,1.5,7,,P
+41-2011,Cashiers,ors_telework_allowed_pct,ORUC1000022W00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2021,Counter and rental clerks,ors_pause_control_pct,ORUC1000022Y00001176,01176,47.1,point,47.1,,6.0,,,P
+41-2021,Counter and rental clerks,ors_schedule_varies_pct,ORUC1000022Y00001287,01287,56.9,point,56.9,,5.5,7,,P
+41-2021,Counter and rental clerks,ors_self_paced_pct,ORUC1000022Y00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+41-2021,Counter and rental clerks,ors_sit_stand_choice_pct,ORUP1000022Y00000139,00139,24.7,point,24.7,,4.4,,,"10,P"
+41-2021,Counter and rental clerks,ors_supervises_others_pct,ORUC1000022Y00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2021,Counter and rental clerks,ors_supervisor_present_pct,ORUC1000022Y00001160,01160,81.0,point,81.0,,5.8,7,,P
+41-2021,Counter and rental clerks,ors_telework_allowed_pct,ORUC1000022Y00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2022,Parts salespersons,ors_pause_control_pct,ORUC1000022Z00001176,01176,37.4,point,37.4,,8.1,,,P
+41-2022,Parts salespersons,ors_schedule_varies_pct,ORUC1000022Z00001287,01287,46.7,point,46.7,,9.2,,,P
+41-2022,Parts salespersons,ors_self_paced_pct,ORUC1000022Z00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2022,Parts salespersons,ors_sit_stand_choice_pct,ORUP1000022Z00000139,00139,34.6,point,34.6,,7.9,,,"10,P"
+41-2022,Parts salespersons,ors_supervises_others_pct,ORUC1000022Z00001150,01150,14.9,point,14.9,,7.4,,,P
+41-2022,Parts salespersons,ors_supervisor_present_pct,ORUC1000022Z00001160,01160,81.5,point,81.5,,7.0,7,,P
+41-2022,Parts salespersons,ors_telework_allowed_pct,ORUC1000022Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+41-2031,Retail salespersons,ors_pause_control_pct,ORUC1000023B00001176,01176,39.1,point,39.1,,3.6,,,P
+41-2031,Retail salespersons,ors_schedule_varies_pct,ORUC1000023B00001287,01287,70.9,point,70.9,,3.8,7,,P
+41-2031,Retail salespersons,ors_self_paced_pct,ORUC1000023B00001167,01167,0.6,point,0.6,,-,,6,P
+41-2031,Retail salespersons,ors_sit_stand_choice_pct,ORUP1000023B00000139,00139,4.1,point,4.1,,1.0,,,"10,P"
+41-2031,Retail salespersons,ors_supervises_others_pct,ORUC1000023B00001150,01150,1.3,point,1.3,,0.8,,,P
+41-2031,Retail salespersons,ors_supervisor_present_pct,ORUC1000023B00001160,01160,74.1,point,74.1,,2.2,7,,P
+41-2031,Retail salespersons,ors_telework_allowed_pct,ORUC1000023B00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_pause_control_pct,ORUC1000023F00001176,01176,74.6,point,74.6,,3.9,7,,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_schedule_varies_pct,ORUC1000023F00001287,01287,27.8,point,27.8,,8.1,,,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_self_paced_pct,ORUC1000023F00001167,01167,26.5,point,26.5,,5.5,,,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_sit_stand_choice_pct,ORUP1000023F00000139,00139,71.7,point,71.7,,7.1,7,,"10,P"
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_supervises_others_pct,ORUC1000023F00001150,01150,0.9,point,0.9,,0.6,,,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_supervisor_present_pct,ORUC1000023F00001160,01160,42.9,point,42.9,,4.7,,,P
+41-3091,"Sales representatives of services, except advertising, insurance, financial services, and travel",ors_telework_allowed_pct,ORUC1000023F00001205,01205,43.4,point,43.4,,9.9,,,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_pause_control_pct,ORUC1000019F00001176,01176,96.3,point,96.3,,2.1,7,,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_schedule_varies_pct,ORUC1000019F00001287,01287,12.2,point,12.2,,9.8,,,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_self_paced_pct,ORUC1000019F00001167,01167,69.8,point,69.8,,11.9,7,,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_sit_stand_choice_pct,ORUP1000019F00000139,00139,78.3,point,78.3,,9.5,7,,"10,P"
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_supervises_others_pct,ORUC1000019F00001150,01150,<50,upper_exclusive,,50,-,25,15,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_supervisor_present_pct,ORUC1000019F00001160,01160,13.7,point,13.7,,5.8,,,P
+41-4011,"Sales representatives, wholesale and manufacturing, technical and scientific products",ors_telework_allowed_pct,ORUC1000019F00001205,01205,50.7,point,50.7,,12.7,7,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_pause_control_pct,ORUC1000023G00001176,01176,97.6,point,97.6,,0.9,7,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_schedule_varies_pct,ORUC1000023G00001287,01287,24.2,point,24.2,,5.3,,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_self_paced_pct,ORUC1000023G00001167,01167,36.4,point,36.4,,6.5,,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_sit_stand_choice_pct,ORUP1000023G00000139,00139,67.4,point,67.4,,8.2,7,,"10,P"
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_supervises_others_pct,ORUC1000023G00001150,01150,7.2,point,7.2,,3.7,,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_supervisor_present_pct,ORUC1000023G00001160,01160,25.7,point,25.7,,7.3,,,P
+41-4012,"Sales representatives, wholesale and manufacturing, except technical and scientific products",ors_telework_allowed_pct,ORUC1000023G00001205,01205,56.2,point,56.2,,5.1,7,,P
+43-1011,First-line supervisors of office and administrative support workers,ors_pause_control_pct,ORUC1000023Q00001176,01176,93.1,point,93.1,,1.8,7,,P
+43-1011,First-line supervisors of office and administrative support workers,ors_schedule_varies_pct,ORUC1000023Q00001287,01287,17.0,point,17.0,,2.4,,,P
+43-1011,First-line supervisors of office and administrative support workers,ors_self_paced_pct,ORUC1000023Q00001167,01167,62.2,point,62.2,,4.1,7,,P
+43-1011,First-line supervisors of office and administrative support workers,ors_sit_stand_choice_pct,ORUP1000023Q00000139,00139,91.7,point,91.7,,1.9,7,,"10,P"
+43-1011,First-line supervisors of office and administrative support workers,ors_supervises_others_pct,ORUC1000023Q00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+43-1011,First-line supervisors of office and administrative support workers,ors_supervisor_present_pct,ORUC1000023Q00001160,01160,46.8,point,46.8,,4.5,,,P
+43-1011,First-line supervisors of office and administrative support workers,ors_telework_allowed_pct,ORUC1000023Q00001205,01205,24.6,point,24.6,,5.0,,,P
+43-2011,"Switchboard operators, including answering service",ors_pause_control_pct,ORUC1000023R00001176,01176,38.7,point,38.7,,11.9,,,P
+43-2011,"Switchboard operators, including answering service",ors_schedule_varies_pct,ORUC1000023R00001287,01287,34.9,point,34.9,,11.9,,,P
+43-2011,"Switchboard operators, including answering service",ors_self_paced_pct,ORUC1000023R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-2011,"Switchboard operators, including answering service",ors_sit_stand_choice_pct,ORUP1000023R00000139,00139,73.8,point,73.8,,7.5,7,,"10,P"
+43-2011,"Switchboard operators, including answering service",ors_supervises_others_pct,ORUC1000023R00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+43-2011,"Switchboard operators, including answering service",ors_supervisor_present_pct,ORUC1000023R00001160,01160,62.2,point,62.2,,10.4,7,,P
+43-2011,"Switchboard operators, including answering service",ors_telework_allowed_pct,ORUC1000023R00001205,01205,13.2,point,13.2,,9.5,,,P
+43-3011,Bill and account collectors,ors_schedule_varies_pct,ORUC1000023U00001287,01287,13.9,point,13.9,,8.4,,,P
+43-3011,Bill and account collectors,ors_self_paced_pct,ORUC1000023U00001167,01167,13.9,point,13.9,,8.3,,,P
+43-3011,Bill and account collectors,ors_sit_stand_choice_pct,ORUP1000023U00000139,00139,94.3,point,94.3,,4.3,7,,"10,P"
+43-3011,Bill and account collectors,ors_supervises_others_pct,ORUC1000023U00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-3011,Bill and account collectors,ors_supervisor_present_pct,ORUC1000023U00001160,01160,63.2,point,63.2,,9.7,7,,P
+43-3021,Billing and posting clerks,ors_pause_control_pct,ORUC1000019U00001176,01176,88.3,point,88.3,,3.3,7,,P
+43-3021,Billing and posting clerks,ors_schedule_varies_pct,ORUC1000019U00001287,01287,15.3,point,15.3,,6.3,,,P
+43-3021,Billing and posting clerks,ors_self_paced_pct,ORUC1000019U00001167,01167,17.0,point,17.0,,6.2,,,P
+43-3021,Billing and posting clerks,ors_sit_stand_choice_pct,ORUP1000019U00000139,00139,93.4,point,93.4,,4.5,7,,"10,P"
+43-3021,Billing and posting clerks,ors_supervises_others_pct,ORUC1000019U00001150,01150,1.1,point,1.1,,0.7,,,P
+43-3021,Billing and posting clerks,ors_supervisor_present_pct,ORUC1000019U00001160,01160,67.9,point,67.9,,6.4,7,,P
+43-3021,Billing and posting clerks,ors_telework_allowed_pct,ORUC1000019U00001205,01205,39.4,point,39.4,,5.9,,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_pause_control_pct,ORUC1000023V00001176,01176,95.9,point,95.9,,1.3,7,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_schedule_varies_pct,ORUC1000023V00001287,01287,11.4,point,11.4,,1.7,,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_self_paced_pct,ORUC1000023V00001167,01167,26.8,point,26.8,,2.3,,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_sit_stand_choice_pct,ORUP1000023V00000139,00139,99.2,point,99.2,,0.5,7,,"10,P"
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_supervises_others_pct,ORUC1000023V00001150,01150,3.9,point,3.9,,1.2,,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_supervisor_present_pct,ORUC1000023V00001160,01160,73.7,point,73.7,,2.5,7,,P
+43-3031,"Bookkeeping, accounting, and auditing clerks",ors_telework_allowed_pct,ORUC1000023V00001205,01205,28.1,point,28.1,,5.4,,,P
+43-3051,Payroll and timekeeping clerks,ors_pause_control_pct,ORUC1000023X00001176,01176,98.4,point,98.4,,1.0,7,,P
+43-3051,Payroll and timekeeping clerks,ors_schedule_varies_pct,ORUC1000023X00001287,01287,10.8,point,10.8,,2.9,,,P
+43-3051,Payroll and timekeeping clerks,ors_self_paced_pct,ORUC1000023X00001167,01167,26.4,point,26.4,,7.3,,,P
+43-3051,Payroll and timekeeping clerks,ors_sit_stand_choice_pct,ORUP1000023X00000139,00139,>95,lower_exclusive,,95,-,"35,7",15,"10,P"
+43-3051,Payroll and timekeeping clerks,ors_supervises_others_pct,ORUC1000023X00001150,01150,3.8,point,3.8,,2.2,,,P
+43-3051,Payroll and timekeeping clerks,ors_supervisor_present_pct,ORUC1000023X00001160,01160,73.1,point,73.1,,7.1,7,,P
+43-3051,Payroll and timekeeping clerks,ors_telework_allowed_pct,ORUC1000023X00001205,01205,34.8,point,34.8,,7.8,,,P
+43-3061,Procurement clerks,ors_pause_control_pct,ORUC1000023Y00001176,01176,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+43-3061,Procurement clerks,ors_schedule_varies_pct,ORUC1000023Y00001287,01287,<20,upper_exclusive,,20,-,19,15,P
+43-3061,Procurement clerks,ors_self_paced_pct,ORUC1000023Y00001167,01167,10.6,point,10.6,,5.4,,,P
+43-3061,Procurement clerks,ors_sit_stand_choice_pct,ORUP1000023Y00000139,00139,75.6,point,75.6,,12.3,7,,"10,P"
+43-3061,Procurement clerks,ors_supervises_others_pct,ORUC1000023Y00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-3061,Procurement clerks,ors_supervisor_present_pct,ORUC1000023Y00001160,01160,90.8,point,90.8,,4.1,7,,P
+43-3061,Procurement clerks,ors_telework_allowed_pct,ORUC1000023Y00001205,01205,<25,upper_exclusive,,25,-,20,15,P
+43-3071,Tellers,ors_pause_control_pct,ORUC1000023Z00001176,01176,22.8,point,22.8,,5.0,,,P
+43-3071,Tellers,ors_schedule_varies_pct,ORUC1000023Z00001287,01287,36.6,point,36.6,,5.4,,,P
+43-3071,Tellers,ors_self_paced_pct,ORUC1000023Z00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-3071,Tellers,ors_sit_stand_choice_pct,ORUP1000023Z00000139,00139,41.2,point,41.2,,4.3,,,"10,P"
+43-3071,Tellers,ors_supervises_others_pct,ORUC1000023Z00001150,01150,2.0,point,2.0,,1.3,,,P
+43-3071,Tellers,ors_supervisor_present_pct,ORUC1000023Z00001160,01160,97.0,point,97.0,,1.9,7,,P
+43-3071,Tellers,ors_telework_allowed_pct,ORUC1000023Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4031,"Court, municipal, and license clerks",ors_pause_control_pct,ORUC1000020E00001176,01176,62.6,point,62.6,,4.5,7,,P
+43-4031,"Court, municipal, and license clerks",ors_schedule_varies_pct,ORUC1000020E00001287,01287,15.1,point,15.1,,3.7,,,P
+43-4031,"Court, municipal, and license clerks",ors_self_paced_pct,ORUC1000020E00001167,01167,6.5,point,6.5,,2.8,,,P
+43-4031,"Court, municipal, and license clerks",ors_sit_stand_choice_pct,ORUP1000020E00000139,00139,73.1,point,73.1,,4.9,7,,"10,P"
+43-4031,"Court, municipal, and license clerks",ors_supervises_others_pct,ORUC1000020E00001150,01150,13.7,point,13.7,,3.8,,,P
+43-4031,"Court, municipal, and license clerks",ors_supervisor_present_pct,ORUC1000020E00001160,01160,82.3,point,82.3,,3.6,7,,P
+43-4031,"Court, municipal, and license clerks",ors_telework_allowed_pct,ORUC1000020E00001205,01205,6.3,point,6.3,,3.9,,,P
+43-4051,Customer service representatives,ors_pause_control_pct,ORUC1000020G00001176,01176,41.3,point,41.3,,5.9,,,P
+43-4051,Customer service representatives,ors_schedule_varies_pct,ORUC1000020G00001287,01287,42.0,point,42.0,,6.1,,,P
+43-4051,Customer service representatives,ors_self_paced_pct,ORUC1000020G00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4051,Customer service representatives,ors_sit_stand_choice_pct,ORUP1000020G00000139,00139,72.0,point,72.0,,4.6,7,,"10,P"
+43-4051,Customer service representatives,ors_supervises_others_pct,ORUC1000020G00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4051,Customer service representatives,ors_supervisor_present_pct,ORUC1000020G00001160,01160,68.5,point,68.5,,5.6,7,,P
+43-4051,Customer service representatives,ors_telework_allowed_pct,ORUC1000020G00001205,01205,38.9,point,38.9,,5.3,,,P
+43-4061,"Eligibility interviewers, government programs",ors_pause_control_pct,ORUC1000024E00001176,01176,78.1,point,78.1,,7.3,7,,P
+43-4061,"Eligibility interviewers, government programs",ors_schedule_varies_pct,ORUC1000024E00001287,01287,15.6,point,15.6,,2.8,,,P
+43-4061,"Eligibility interviewers, government programs",ors_self_paced_pct,ORUC1000024E00001167,01167,10.0,point,10.0,,3.5,,,P
+43-4061,"Eligibility interviewers, government programs",ors_sit_stand_choice_pct,ORUP1000024E00000139,00139,85.4,point,85.4,,3.4,7,,"10,P"
+43-4061,"Eligibility interviewers, government programs",ors_supervises_others_pct,ORUC1000024E00001150,01150,3.9,point,3.9,,2.4,,,P
+43-4061,"Eligibility interviewers, government programs",ors_supervisor_present_pct,ORUC1000024E00001160,01160,61.4,point,61.4,,11.9,7,,P
+43-4061,"Eligibility interviewers, government programs",ors_telework_allowed_pct,ORUC1000024E00001205,01205,31.9,point,31.9,,7.7,,,P
+43-4071,File clerks,ors_pause_control_pct,ORUC1000024F00001176,01176,77.9,point,77.9,,10.3,7,,P
+43-4071,File clerks,ors_schedule_varies_pct,ORUC1000024F00001287,01287,19.8,point,19.8,,7.9,,,P
+43-4071,File clerks,ors_self_paced_pct,ORUC1000024F00001167,01167,2.8,point,2.8,,1.7,,,P
+43-4071,File clerks,ors_sit_stand_choice_pct,ORUP1000024F00000139,00139,83.0,point,83.0,,5.6,7,,"10,P"
+43-4071,File clerks,ors_supervises_others_pct,ORUC1000024F00001150,01150,4.5,point,4.5,,2.7,,,P
+43-4071,File clerks,ors_supervisor_present_pct,ORUC1000024F00001160,01160,83.9,point,83.9,,6.7,7,,P
+43-4071,File clerks,ors_telework_allowed_pct,ORUC1000024F00001205,01205,12.1,point,12.1,,5.9,,,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_pause_control_pct,ORUC1000024G00001176,01176,25.1,point,25.1,,2.5,,,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_schedule_varies_pct,ORUC1000024G00001287,01287,69.1,point,69.1,,3.9,7,,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_self_paced_pct,ORUC1000024G00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_sit_stand_choice_pct,ORUP1000024G00000139,00139,13.0,point,13.0,,2.3,,,"10,P"
+43-4081,"Hotel, motel, and resort desk clerks",ors_supervises_others_pct,ORUC1000024G00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_supervisor_present_pct,ORUC1000024G00001160,01160,72.3,point,72.3,,4.0,7,,P
+43-4081,"Hotel, motel, and resort desk clerks",ors_telework_allowed_pct,ORUC1000024G00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4111,"Interviewers, except eligibility and loan",ors_pause_control_pct,ORUC1000024I00001176,01176,48.3,point,48.3,,8.0,,,P
+43-4111,"Interviewers, except eligibility and loan",ors_self_paced_pct,ORUC1000024I00001167,01167,1.2,point,1.2,,0.8,,,P
+43-4111,"Interviewers, except eligibility and loan",ors_sit_stand_choice_pct,ORUP1000024I00000139,00139,70.9,point,70.9,,11.7,7,,"10,P"
+43-4111,"Interviewers, except eligibility and loan",ors_supervises_others_pct,ORUC1000024I00001150,01150,<20,upper_exclusive,,20,-,19,15,P
+43-4111,"Interviewers, except eligibility and loan",ors_supervisor_present_pct,ORUC1000024I00001160,01160,74.8,point,74.8,,9.3,7,,P
+43-4111,"Interviewers, except eligibility and loan",ors_telework_allowed_pct,ORUC1000024I00001205,01205,13.4,point,13.4,,7.5,,,P
+43-4121,"Library assistants, clerical",ors_pause_control_pct,ORUC1000024J00001176,01176,54.3,point,54.3,,12.3,7,,P
+43-4121,"Library assistants, clerical",ors_schedule_varies_pct,ORUC1000024J00001287,01287,52.1,point,52.1,,10.1,7,,P
+43-4121,"Library assistants, clerical",ors_self_paced_pct,ORUC1000024J00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+43-4121,"Library assistants, clerical",ors_sit_stand_choice_pct,ORUP1000024J00000139,00139,25.2,point,25.2,,9.5,,,"10,P"
+43-4121,"Library assistants, clerical",ors_supervises_others_pct,ORUC1000024J00001150,01150,6.4,point,6.4,,4.1,,,P
+43-4121,"Library assistants, clerical",ors_supervisor_present_pct,ORUC1000024J00001160,01160,77.1,point,77.1,,6.1,7,,P
+43-4121,"Library assistants, clerical",ors_telework_allowed_pct,ORUC1000024J00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4131,Loan interviewers and clerks,ors_self_paced_pct,ORUC1000024K00001167,01167,5.7,point,5.7,,3.4,,,P
+43-4131,Loan interviewers and clerks,ors_sit_stand_choice_pct,ORUP1000024K00000139,00139,94.2,point,94.2,,2.0,7,,"10,P"
+43-4131,Loan interviewers and clerks,ors_supervises_others_pct,ORUC1000024K00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4131,Loan interviewers and clerks,ors_supervisor_present_pct,ORUC1000024K00001160,01160,83.4,point,83.4,,8.1,7,,P
+43-4131,Loan interviewers and clerks,ors_telework_allowed_pct,ORUC1000024K00001205,01205,31.2,point,31.2,,14.8,,,P
+43-4141,New accounts clerks,ors_self_paced_pct,ORUC1000024L00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4141,New accounts clerks,ors_sit_stand_choice_pct,ORUP1000024L00000139,00139,33.6,point,33.6,,10.6,,,"10,P"
+43-4141,New accounts clerks,ors_supervises_others_pct,ORUC1000024L00001150,01150,5.2,point,5.2,,3.0,,,P
+43-4141,New accounts clerks,ors_supervisor_present_pct,ORUC1000024L00001160,01160,>90,lower_exclusive,,90,-,"34,7",15,P
+43-4141,New accounts clerks,ors_telework_allowed_pct,ORUC1000024L00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+43-4151,Order clerks,ors_pause_control_pct,ORUC1000024M00001176,01176,51.3,point,51.3,,13.8,7,,P
+43-4151,Order clerks,ors_schedule_varies_pct,ORUC1000024M00001287,01287,37.0,point,37.0,,14.7,,,P
+43-4151,Order clerks,ors_self_paced_pct,ORUC1000024M00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4151,Order clerks,ors_sit_stand_choice_pct,ORUP1000024M00000139,00139,82.5,point,82.5,,8.5,7,,"10,P"
+43-4151,Order clerks,ors_supervises_others_pct,ORUC1000024M00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4151,Order clerks,ors_supervisor_present_pct,ORUC1000024M00001160,01160,85.7,point,85.7,,7.5,7,,P
+43-4151,Order clerks,ors_telework_allowed_pct,ORUC1000024M00001205,01205,9.9,point,9.9,,4.4,,,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_pause_control_pct,ORUC1000024N00001176,01176,87.2,point,87.2,,5.4,7,,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_schedule_varies_pct,ORUC1000024N00001287,01287,20.9,point,20.9,,7.7,,,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_self_paced_pct,ORUC1000024N00001167,01167,13.8,point,13.8,,5.7,,,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_sit_stand_choice_pct,ORUP1000024N00000139,00139,91.5,point,91.5,,5.6,7,,"10,P"
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_supervises_others_pct,ORUC1000024N00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_supervisor_present_pct,ORUC1000024N00001160,01160,70.7,point,70.7,,6.3,7,,P
+43-4161,"Human resources assistants, except payroll and timekeeping",ors_telework_allowed_pct,ORUC1000024N00001205,01205,26.8,point,26.8,,6.9,,,P
+43-4171,Receptionists and information clerks,ors_pause_control_pct,ORUC1000024O00001176,01176,35.2,point,35.2,,4.4,,,P
+43-4171,Receptionists and information clerks,ors_schedule_varies_pct,ORUC1000024O00001287,01287,33.6,point,33.6,,5.6,,,P
+43-4171,Receptionists and information clerks,ors_self_paced_pct,ORUC1000024O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-4171,Receptionists and information clerks,ors_sit_stand_choice_pct,ORUP1000024O00000139,00139,58.0,point,58.0,,7.0,7,,"10,P"
+43-4171,Receptionists and information clerks,ors_supervises_others_pct,ORUC1000024O00001150,01150,0.8,point,0.8,,0.6,,,P
+43-4171,Receptionists and information clerks,ors_supervisor_present_pct,ORUC1000024O00001160,01160,77.8,point,77.8,,5.3,7,,P
+43-4171,Receptionists and information clerks,ors_telework_allowed_pct,ORUC1000024O00001205,01205,2.7,point,2.7,,1.6,,,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_pause_control_pct,ORUC1000024P00001176,01176,16.4,point,16.4,,5.6,,,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_schedule_varies_pct,ORUC1000024P00001287,01287,60.7,point,60.7,,8.3,7,,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_self_paced_pct,ORUC1000024P00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_sit_stand_choice_pct,ORUP1000024P00000139,00139,17.9,point,17.9,,5.7,,,"10,P"
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_supervises_others_pct,ORUC1000024P00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_supervisor_present_pct,ORUC1000024P00001160,01160,53.9,point,53.9,,4.8,7,,P
+43-4181,Reservation and transportation ticket agents and travel clerks,ors_telework_allowed_pct,ORUC1000024P00001205,01205,12.8,point,12.8,,4.5,,,P
+43-4199,"Information and record clerks, all other",ors_pause_control_pct,ORUC1000024Q00001176,01176,80.1,point,80.1,,6.8,7,,P
+43-4199,"Information and record clerks, all other",ors_schedule_varies_pct,ORUC1000024Q00001287,01287,18.8,point,18.8,,4.4,,,P
+43-4199,"Information and record clerks, all other",ors_self_paced_pct,ORUC1000024Q00001167,01167,<20,upper_exclusive,,20,-,19,15,P
+43-4199,"Information and record clerks, all other",ors_sit_stand_choice_pct,ORUP1000024Q00000139,00139,83.7,point,83.7,,4.9,7,,"10,P"
+43-4199,"Information and record clerks, all other",ors_supervises_others_pct,ORUC1000024Q00001150,01150,10.2,point,10.2,,4.8,,,P
+43-4199,"Information and record clerks, all other",ors_supervisor_present_pct,ORUC1000024Q00001160,01160,71.9,point,71.9,,6.6,7,,P
+43-4199,"Information and record clerks, all other",ors_telework_allowed_pct,ORUC1000024Q00001205,01205,<5,upper_exclusive,,5,-,16,15,P
+43-5011,Cargo and freight agents,ors_pause_control_pct,ORUC1000020T00001176,01176,73.3,point,73.3,,5.4,7,,P
+43-5011,Cargo and freight agents,ors_schedule_varies_pct,ORUC1000020T00001287,01287,34.3,point,34.3,,8.0,,,P
+43-5011,Cargo and freight agents,ors_self_paced_pct,ORUC1000020T00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+43-5011,Cargo and freight agents,ors_sit_stand_choice_pct,ORUP1000020T00000139,00139,73.8,point,73.8,,3.8,7,,"10,P"
+43-5011,Cargo and freight agents,ors_supervises_others_pct,ORUC1000020T00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5011,Cargo and freight agents,ors_supervisor_present_pct,ORUC1000020T00001160,01160,80.4,point,80.4,,8.6,7,,P
+43-5011,Cargo and freight agents,ors_telework_allowed_pct,ORUC1000020T00001205,01205,25.3,point,25.3,,7.6,,,P
+43-5021,Couriers and messengers,ors_pause_control_pct,ORUC1000024R00001176,01176,69.6,point,69.6,,6.9,7,,P
+43-5021,Couriers and messengers,ors_schedule_varies_pct,ORUC1000024R00001287,01287,46.2,point,46.2,,9.3,,,P
+43-5021,Couriers and messengers,ors_self_paced_pct,ORUC1000024R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5021,Couriers and messengers,ors_sit_stand_choice_pct,ORUP1000024R00000139,00139,<25,upper_exclusive,,25,-,20,15,"10,P"
+43-5021,Couriers and messengers,ors_supervises_others_pct,ORUC1000024R00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+43-5021,Couriers and messengers,ors_supervisor_present_pct,ORUC1000024R00001160,01160,3.9,point,3.9,,2.8,,,P
+43-5021,Couriers and messengers,ors_telework_allowed_pct,ORUC1000024R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5031,Public safety telecommunicators,ors_pause_control_pct,ORUC1000024S00001176,01176,13.7,point,13.7,,3.5,,,P
+43-5031,Public safety telecommunicators,ors_schedule_varies_pct,ORUC1000024S00001287,01287,57.8,point,57.8,,4.8,7,,P
+43-5031,Public safety telecommunicators,ors_self_paced_pct,ORUC1000024S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5031,Public safety telecommunicators,ors_sit_stand_choice_pct,ORUP1000024S00000139,00139,62.1,point,62.1,,8.2,7,,"10,P"
+43-5031,Public safety telecommunicators,ors_supervises_others_pct,ORUC1000024S00001150,01150,5.6,point,5.6,,1.6,,,P
+43-5031,Public safety telecommunicators,ors_supervisor_present_pct,ORUC1000024S00001160,01160,94.0,point,94.0,,1.6,7,,P
+43-5031,Public safety telecommunicators,ors_telework_allowed_pct,ORUC1000024S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_pause_control_pct,ORUC1000024T00001176,01176,47.2,point,47.2,,9.3,,,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_schedule_varies_pct,ORUC1000024T00001287,01287,31.9,point,31.9,,7.5,,,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_self_paced_pct,ORUC1000024T00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_sit_stand_choice_pct,ORUP1000024T00000139,00139,79.3,point,79.3,,10.7,7,,"10,P"
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_supervises_others_pct,ORUC1000024T00001150,01150,13.5,point,13.5,,8.4,,,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_supervisor_present_pct,ORUC1000024T00001160,01160,79.7,point,79.7,,9.2,7,,P
+43-5032,"Dispatchers, except police, fire, and ambulance",ors_telework_allowed_pct,ORUC1000024T00001205,01205,8.3,point,8.3,,5.2,,,P
+43-5061,"Production, planning, and expediting clerks",ors_pause_control_pct,ORUC1000024Z00001176,01176,>90,lower_exclusive,,90,-,"34,7",15,P
+43-5061,"Production, planning, and expediting clerks",ors_schedule_varies_pct,ORUC1000024Z00001287,01287,16.3,point,16.3,,9.1,,,P
+43-5061,"Production, planning, and expediting clerks",ors_sit_stand_choice_pct,ORUP1000024Z00000139,00139,92.4,point,92.4,,5.8,7,,"10,P"
+43-5061,"Production, planning, and expediting clerks",ors_supervises_others_pct,ORUC1000024Z00001150,01150,1.7,point,1.7,,1.2,,,P
+43-5061,"Production, planning, and expediting clerks",ors_supervisor_present_pct,ORUC1000024Z00001160,01160,83.8,point,83.8,,8.4,7,,P
+43-5061,"Production, planning, and expediting clerks",ors_telework_allowed_pct,ORUC1000024Z00001205,01205,11.4,point,11.4,,8.4,,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_pause_control_pct,ORUC1000025B00001176,01176,70.3,point,70.3,,10.8,7,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_schedule_varies_pct,ORUC1000025B00001287,01287,30.4,point,30.4,,11.3,,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_self_paced_pct,ORUC1000025B00001167,01167,2.5,point,2.5,,1.6,,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_sit_stand_choice_pct,ORUP1000025B00000139,00139,31.8,point,31.8,,5.8,,,"10,P"
+43-5071,"Shipping, receiving, and inventory clerks",ors_supervises_others_pct,ORUC1000025B00001150,01150,0.6,point,0.6,,0.5,,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_supervisor_present_pct,ORUC1000025B00001160,01160,84.2,point,84.2,,5.4,7,,P
+43-5071,"Shipping, receiving, and inventory clerks",ors_telework_allowed_pct,ORUC1000025B00001205,01205,0.6,point,0.6,,0.5,,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_pause_control_pct,ORUC1000025D00001176,01176,85.0,point,85.0,,3.9,7,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_schedule_varies_pct,ORUC1000025D00001287,01287,21.1,point,21.1,,5.6,,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_self_paced_pct,ORUC1000025D00001167,01167,10.8,point,10.8,,2.8,,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_sit_stand_choice_pct,ORUP1000025D00000139,00139,91.4,point,91.4,,1.9,7,,"10,P"
+43-6011,Executive secretaries and executive administrative assistants,ors_supervises_others_pct,ORUC1000025D00001150,01150,6.3,point,6.3,,1.7,,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_supervisor_present_pct,ORUC1000025D00001160,01160,73.4,point,73.4,,4.5,7,,P
+43-6011,Executive secretaries and executive administrative assistants,ors_telework_allowed_pct,ORUC1000025D00001205,01205,39.5,point,39.5,,3.9,,,P
+43-6012,Legal secretaries and administrative assistants,ors_pause_control_pct,ORUC1000025E00001176,01176,80.7,point,80.7,,6.3,7,,P
+43-6012,Legal secretaries and administrative assistants,ors_schedule_varies_pct,ORUC1000025E00001287,01287,43.3,point,43.3,,9.1,,,P
+43-6012,Legal secretaries and administrative assistants,ors_self_paced_pct,ORUC1000025E00001167,01167,13.6,point,13.6,,12.1,,,P
+43-6012,Legal secretaries and administrative assistants,ors_sit_stand_choice_pct,ORUP1000025E00000139,00139,79.9,point,79.9,,8.1,7,,"10,P"
+43-6012,Legal secretaries and administrative assistants,ors_supervises_others_pct,ORUC1000025E00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+43-6012,Legal secretaries and administrative assistants,ors_supervisor_present_pct,ORUC1000025E00001160,01160,76.7,point,76.7,,12.0,7,,P
+43-6012,Legal secretaries and administrative assistants,ors_telework_allowed_pct,ORUC1000025E00001205,01205,38.1,point,38.1,,12.6,,,P
+43-6013,Medical secretaries and administrative assistants,ors_pause_control_pct,ORUC1000025F00001176,01176,44.9,point,44.9,,5.5,,,P
+43-6013,Medical secretaries and administrative assistants,ors_schedule_varies_pct,ORUC1000025F00001287,01287,27.2,point,27.2,,4.4,,,P
+43-6013,Medical secretaries and administrative assistants,ors_self_paced_pct,ORUC1000025F00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+43-6013,Medical secretaries and administrative assistants,ors_sit_stand_choice_pct,ORUP1000025F00000139,00139,70.7,point,70.7,,4.0,7,,"10,P"
+43-6013,Medical secretaries and administrative assistants,ors_supervises_others_pct,ORUC1000025F00001150,01150,1.3,point,1.3,,-,,6,P
+43-6013,Medical secretaries and administrative assistants,ors_supervisor_present_pct,ORUC1000025F00001160,01160,83.8,point,83.8,,4.7,7,,P
+43-6013,Medical secretaries and administrative assistants,ors_telework_allowed_pct,ORUC1000025F00001205,01205,3.2,point,3.2,,1.3,,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_pause_control_pct,ORUC1000025G00001176,01176,76.3,point,76.3,,3.8,7,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_schedule_varies_pct,ORUC1000025G00001287,01287,16.3,point,16.3,,2.5,,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_self_paced_pct,ORUC1000025G00001167,01167,4.3,point,4.3,,1.0,,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_sit_stand_choice_pct,ORUP1000025G00000139,00139,86.7,point,86.7,,3.3,7,,"10,P"
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_supervises_others_pct,ORUC1000025G00001150,01150,3.9,point,3.9,,1.3,,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_supervisor_present_pct,ORUC1000025G00001160,01160,76.0,point,76.0,,3.9,7,,P
+43-6014,"Secretaries and administrative assistants, except legal, medical, and executive",ors_telework_allowed_pct,ORUC1000025G00001205,01205,25.2,point,25.2,,3.8,,,P
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_schedule_varies_pct,ORUC1000025K00001287,01287,12.6,point,12.6,,6.1,,,P
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_self_paced_pct,ORUC1000025K00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_sit_stand_choice_pct,ORUP1000025K00000139,00139,12.9,point,12.9,,4.0,,,"10,P"
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_supervises_others_pct,ORUC1000025K00001150,01150,0.6,point,0.6,,0.5,,,P
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_supervisor_present_pct,ORUC1000025K00001160,01160,69.1,point,69.1,,12.0,7,,P
+43-9051,"Mail clerks and mail machine operators, except postal service",ors_telework_allowed_pct,ORUC1000025K00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+43-9061,"Office clerks, general",ors_pause_control_pct,ORUC1000025M00001176,01176,82.5,point,82.5,,3.1,7,,P
+43-9061,"Office clerks, general",ors_schedule_varies_pct,ORUC1000025M00001287,01287,18.3,point,18.3,,3.5,,,P
+43-9061,"Office clerks, general",ors_self_paced_pct,ORUC1000025M00001167,01167,8.9,point,8.9,,3.4,,,P
+43-9061,"Office clerks, general",ors_sit_stand_choice_pct,ORUP1000025M00000139,00139,89.1,point,89.1,,2.8,7,,"10,P"
+43-9061,"Office clerks, general",ors_supervises_others_pct,ORUC1000025M00001150,01150,3.3,point,3.3,,1.0,,,P
+43-9061,"Office clerks, general",ors_supervisor_present_pct,ORUC1000025M00001160,01160,74.5,point,74.5,,3.4,7,,P
+43-9061,"Office clerks, general",ors_telework_allowed_pct,ORUC1000025M00001205,01205,10.6,point,10.6,,2.6,,,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_pause_control_pct,ORUC1000022L00001176,01176,87.0,point,87.0,,3.1,7,,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_schedule_varies_pct,ORUC1000022L00001287,01287,60.8,point,60.8,,14.1,7,,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_self_paced_pct,ORUC1000022L00001167,01167,30.1,point,30.1,,8.1,,,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_sit_stand_choice_pct,ORUP1000022L00000139,00139,45.9,point,45.9,,8.0,,,"10,P"
+47-1011,First-line supervisors of construction trades and extraction workers,ors_supervises_others_pct,ORUC1000022L00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_supervisor_present_pct,ORUC1000022L00001160,01160,10.9,point,10.9,,7.1,,,P
+47-1011,First-line supervisors of construction trades and extraction workers,ors_telework_allowed_pct,ORUC1000022L00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+47-2031,Carpenters,ors_pause_control_pct,ORUC1000022P00001176,01176,79.1,point,79.1,,8.4,7,,P
+47-2031,Carpenters,ors_self_paced_pct,ORUC1000022P00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2031,Carpenters,ors_sit_stand_choice_pct,ORUP1000022P00000139,00139,<15,upper_exclusive,,15,-,18,15,"10,P"
+47-2031,Carpenters,ors_supervises_others_pct,ORUC1000022P00001150,01150,1.7,point,1.7,,1.3,,,P
+47-2031,Carpenters,ors_supervisor_present_pct,ORUC1000022P00001160,01160,85.6,point,85.6,,6.9,7,,P
+47-2031,Carpenters,ors_telework_allowed_pct,ORUC1000022P00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2061,Construction laborers,ors_pause_control_pct,ORUC1000026N00001176,01176,39.6,point,39.6,,4.5,,,P
+47-2061,Construction laborers,ors_schedule_varies_pct,ORUC1000026N00001287,01287,73.8,point,73.8,,4.0,7,,P
+47-2061,Construction laborers,ors_self_paced_pct,ORUC1000026N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2061,Construction laborers,ors_sit_stand_choice_pct,ORUP1000026N00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+47-2061,Construction laborers,ors_supervises_others_pct,ORUC1000026N00001150,01150,1.8,point,1.8,,1.1,,,P
+47-2061,Construction laborers,ors_supervisor_present_pct,ORUC1000026N00001160,01160,87.3,point,87.3,,4.6,7,,P
+47-2061,Construction laborers,ors_telework_allowed_pct,ORUC1000026N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2073,Operating engineers and other construction equipment operators,ors_schedule_varies_pct,ORUC1000026Q00001287,01287,72.1,point,72.1,,13.6,7,,P
+47-2073,Operating engineers and other construction equipment operators,ors_self_paced_pct,ORUC1000026Q00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2073,Operating engineers and other construction equipment operators,ors_sit_stand_choice_pct,ORUP1000026Q00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+47-2073,Operating engineers and other construction equipment operators,ors_supervises_others_pct,ORUC1000026Q00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+47-2073,Operating engineers and other construction equipment operators,ors_telework_allowed_pct,ORUC1000026Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2111,Electricians,ors_pause_control_pct,ORUC1000026T00001176,01176,62.6,point,62.6,,11.4,7,,P
+47-2111,Electricians,ors_schedule_varies_pct,ORUC1000026T00001287,01287,65.1,point,65.1,,10.4,7,,P
+47-2111,Electricians,ors_self_paced_pct,ORUC1000026T00001167,01167,0.7,point,0.7,,0.5,,,P
+47-2111,Electricians,ors_sit_stand_choice_pct,ORUP1000026T00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+47-2111,Electricians,ors_supervises_others_pct,ORUC1000026T00001150,01150,13.4,point,13.4,,2.7,,,P
+47-2111,Electricians,ors_supervisor_present_pct,ORUC1000026T00001160,01160,58.4,point,58.4,,10.3,7,,P
+47-2111,Electricians,ors_telework_allowed_pct,ORUC1000026T00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_pause_control_pct,ORUC1000023K00001176,01176,68.9,point,68.9,,8.8,7,,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_schedule_varies_pct,ORUC1000023K00001287,01287,54.5,point,54.5,,8.1,7,,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_self_paced_pct,ORUC1000023K00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_sit_stand_choice_pct,ORUP1000023K00000139,00139,<15,upper_exclusive,,15,-,18,15,"10,P"
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_supervises_others_pct,ORUC1000023K00001150,01150,21.4,point,21.4,,7.6,,,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_supervisor_present_pct,ORUC1000023K00001160,01160,54.1,point,54.1,,13.6,7,,P
+47-2152,"Plumbers, pipefitters, and steamfitters",ors_telework_allowed_pct,ORUC1000023K00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-3013,Helpers--electricians,ors_pause_control_pct,ORUC1000027K00001176,01176,40.1,point,40.1,,7.1,,,P
+47-3013,Helpers--electricians,ors_schedule_varies_pct,ORUC1000027K00001287,01287,69.3,point,69.3,,10.2,7,,P
+47-3013,Helpers--electricians,ors_self_paced_pct,ORUC1000027K00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-3013,Helpers--electricians,ors_sit_stand_choice_pct,ORUP1000027K00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+47-3013,Helpers--electricians,ors_supervises_others_pct,ORUC1000027K00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-3013,Helpers--electricians,ors_supervisor_present_pct,ORUC1000027K00001160,01160,91.9,point,91.9,,4.5,7,,P
+47-3013,Helpers--electricians,ors_telework_allowed_pct,ORUC1000027K00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-4011,Construction and building inspectors,ors_sit_stand_choice_pct,ORUP1000027Q00000139,00139,20.6,point,20.6,,10.9,,,"10,P"
+47-4011,Construction and building inspectors,ors_supervises_others_pct,ORUC1000027Q00001150,01150,13.7,point,13.7,,9.6,,,P
+47-4011,Construction and building inspectors,ors_supervisor_present_pct,ORUC1000027Q00001160,01160,3.8,point,3.8,,2.6,,,P
+47-4011,Construction and building inspectors,ors_telework_allowed_pct,ORUC1000027Q00001205,01205,<20,upper_exclusive,,20,-,19,15,P
+47-4051,Highway maintenance workers,ors_pause_control_pct,ORUC1000027U00001176,01176,33.7,point,33.7,,4.3,,,P
+47-4051,Highway maintenance workers,ors_schedule_varies_pct,ORUC1000027U00001287,01287,84.9,point,84.9,,5.3,7,,P
+47-4051,Highway maintenance workers,ors_self_paced_pct,ORUC1000027U00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+47-4051,Highway maintenance workers,ors_sit_stand_choice_pct,ORUP1000027U00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+47-4051,Highway maintenance workers,ors_supervises_others_pct,ORUC1000027U00001150,01150,15.7,point,15.7,,4.2,,,P
+47-4051,Highway maintenance workers,ors_supervisor_present_pct,ORUC1000027U00001160,01160,65.3,point,65.3,,7.2,7,,P
+47-4051,Highway maintenance workers,ors_telework_allowed_pct,ORUC1000027U00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_pause_control_pct,ORUC1000028O00001176,01176,91.6,point,91.6,,2.4,7,,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_schedule_varies_pct,ORUC1000028O00001287,01287,54.8,point,54.8,,6.6,7,,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_self_paced_pct,ORUC1000028O00001167,01167,39.7,point,39.7,,7.8,,,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_sit_stand_choice_pct,ORUP1000028O00000139,00139,52.2,point,52.2,,9.8,7,,"10,P"
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_supervises_others_pct,ORUC1000028O00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_supervisor_present_pct,ORUC1000028O00001160,01160,30.2,point,30.2,,4.0,,,P
+49-1011,"First-line supervisors of mechanics, installers, and repairers",ors_telework_allowed_pct,ORUC1000028O00001205,01205,1.9,point,1.9,,1.2,,,P
+49-3011,Aircraft mechanics and service technicians,ors_pause_control_pct,ORUC1000029B00001176,01176,53.3,point,53.3,,4.5,7,,P
+49-3011,Aircraft mechanics and service technicians,ors_schedule_varies_pct,ORUC1000029B00001287,01287,58.2,point,58.2,,9.9,7,,P
+49-3011,Aircraft mechanics and service technicians,ors_self_paced_pct,ORUC1000029B00001167,01167,4.6,point,4.6,,2.9,,,P
+49-3011,Aircraft mechanics and service technicians,ors_sit_stand_choice_pct,ORUP1000029B00000139,00139,2.4,point,2.4,,1.1,,,"10,P"
+49-3011,Aircraft mechanics and service technicians,ors_supervises_others_pct,ORUC1000029B00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+49-3011,Aircraft mechanics and service technicians,ors_supervisor_present_pct,ORUC1000029B00001160,01160,65.0,point,65.0,,9.8,7,,P
+49-3011,Aircraft mechanics and service technicians,ors_telework_allowed_pct,ORUC1000029B00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-3023,Automotive service technicians and mechanics,ors_pause_control_pct,ORUC1000025L00001176,01176,73.9,point,73.9,,4.7,7,,P
+49-3023,Automotive service technicians and mechanics,ors_schedule_varies_pct,ORUC1000025L00001287,01287,34.0,point,34.0,,6.4,,,P
+49-3023,Automotive service technicians and mechanics,ors_self_paced_pct,ORUC1000025L00001167,01167,2.3,point,2.3,,1.7,,,P
+49-3023,Automotive service technicians and mechanics,ors_sit_stand_choice_pct,ORUP1000025L00000139,00139,6.2,point,6.2,,4.5,,,"10,P"
+49-3023,Automotive service technicians and mechanics,ors_supervises_others_pct,ORUC1000025L00001150,01150,2.2,point,2.2,,0.8,,,P
+49-3023,Automotive service technicians and mechanics,ors_supervisor_present_pct,ORUC1000025L00001160,01160,90.7,point,90.7,,3.4,7,,P
+49-3023,Automotive service technicians and mechanics,ors_telework_allowed_pct,ORUC1000025L00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_pause_control_pct,ORUC1000029E00001176,01176,61.9,point,61.9,,11.7,7,,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_schedule_varies_pct,ORUC1000029E00001287,01287,24.8,point,24.8,,6.5,,,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_self_paced_pct,ORUC1000029E00001167,01167,7.7,point,7.7,,6.2,,,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_sit_stand_choice_pct,ORUP1000029E00000139,00139,9.6,point,9.6,,5.1,,,"10,P"
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_supervises_others_pct,ORUC1000029E00001150,01150,6.4,point,6.4,,2.8,,,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_supervisor_present_pct,ORUC1000029E00001160,01160,76.9,point,76.9,,7.2,7,,P
+49-3031,Bus and truck mechanics and diesel engine specialists,ors_telework_allowed_pct,ORUC1000029E00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-3093,Tire repairers and changers,ors_pause_control_pct,ORUC1000029N00001176,01176,60.7,point,60.7,,12.5,7,,P
+49-3093,Tire repairers and changers,ors_schedule_varies_pct,ORUC1000029N00001287,01287,50.1,point,50.1,,14.4,7,,P
+49-3093,Tire repairers and changers,ors_self_paced_pct,ORUC1000029N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-3093,Tire repairers and changers,ors_sit_stand_choice_pct,ORUP1000029N00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+49-3093,Tire repairers and changers,ors_supervises_others_pct,ORUC1000029N00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+49-3093,Tire repairers and changers,ors_supervisor_present_pct,ORUC1000029N00001160,01160,87.9,point,87.9,,4.0,7,,P
+49-3093,Tire repairers and changers,ors_telework_allowed_pct,ORUC1000029N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",ors_self_paced_pct,ORUC1000025Y00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",ors_sit_stand_choice_pct,ORUP1000025Y00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",ors_supervises_others_pct,ORUC1000025Y00001150,01150,5.5,point,5.5,,2.3,,,P
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",ors_supervisor_present_pct,ORUC1000025Y00001160,01160,23.3,point,23.3,,13.0,,,P
+49-9021,"Heating, air conditioning, and refrigeration mechanics and installers",ors_telework_allowed_pct,ORUC1000025Y00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9041,Industrial machinery mechanics,ors_pause_control_pct,ORUC1000029S00001176,01176,63.5,point,63.5,,11.5,7,,P
+49-9041,Industrial machinery mechanics,ors_schedule_varies_pct,ORUC1000029S00001287,01287,59.8,point,59.8,,5.5,7,,P
+49-9041,Industrial machinery mechanics,ors_self_paced_pct,ORUC1000029S00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+49-9041,Industrial machinery mechanics,ors_sit_stand_choice_pct,ORUP1000029S00000139,00139,1.5,point,1.5,,1.0,,,"10,P"
+49-9041,Industrial machinery mechanics,ors_supervises_others_pct,ORUC1000029S00001150,01150,1.9,point,1.9,,1.1,,,P
+49-9041,Industrial machinery mechanics,ors_supervisor_present_pct,ORUC1000029S00001160,01160,44.3,point,44.3,,5.9,,,P
+49-9041,Industrial machinery mechanics,ors_telework_allowed_pct,ORUC1000029S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9043,"Maintenance workers, machinery",ors_pause_control_pct,ORUC1000029T00001176,01176,47.7,point,47.7,,13.7,,,P
+49-9043,"Maintenance workers, machinery",ors_schedule_varies_pct,ORUC1000029T00001287,01287,55.7,point,55.7,,13.8,7,,P
+49-9043,"Maintenance workers, machinery",ors_self_paced_pct,ORUC1000029T00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+49-9043,"Maintenance workers, machinery",ors_sit_stand_choice_pct,ORUP1000029T00000139,00139,<5,upper_exclusive,,5,-,16,15,"10,P"
+49-9043,"Maintenance workers, machinery",ors_supervises_others_pct,ORUC1000029T00001150,01150,<10,upper_exclusive,,10,-,17,15,P
+49-9043,"Maintenance workers, machinery",ors_supervisor_present_pct,ORUC1000029T00001160,01160,25.5,point,25.5,,9.4,,,P
+49-9043,"Maintenance workers, machinery",ors_telework_allowed_pct,ORUC1000029T00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9071,"Maintenance and repair workers, general",ors_pause_control_pct,ORUC1000030F00001176,01176,71.4,point,71.4,,4.5,7,,P
+49-9071,"Maintenance and repair workers, general",ors_schedule_varies_pct,ORUC1000030F00001287,01287,54.5,point,54.5,,7.3,7,,P
+49-9071,"Maintenance and repair workers, general",ors_self_paced_pct,ORUC1000030F00001167,01167,3.2,point,3.2,,0.9,,,P
+49-9071,"Maintenance and repair workers, general",ors_sit_stand_choice_pct,ORUP1000030F00000139,00139,3.2,point,3.2,,1.3,,,"10,P"
+49-9071,"Maintenance and repair workers, general",ors_supervises_others_pct,ORUC1000030F00001150,01150,6.1,point,6.1,,2.2,,,P
+49-9071,"Maintenance and repair workers, general",ors_supervisor_present_pct,ORUC1000030F00001160,01160,25.5,point,25.5,,4.1,,,P
+49-9071,"Maintenance and repair workers, general",ors_telework_allowed_pct,ORUC1000030F00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_schedule_varies_pct,ORUC1000030N00001287,01287,39.3,point,39.3,,4.5,,,P
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_self_paced_pct,ORUC1000030N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_sit_stand_choice_pct,ORUP1000030N00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_supervises_others_pct,ORUC1000030N00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_supervisor_present_pct,ORUC1000030N00001160,01160,86.3,point,86.3,,8.4,7,,P
+49-9098,"Helpers--installation, maintenance, and repair workers",ors_telework_allowed_pct,ORUC1000030N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-1011,First-line supervisors of production and operating workers,ors_pause_control_pct,ORUC1000030O00001176,01176,88.1,point,88.1,,3.9,7,,P
+51-1011,First-line supervisors of production and operating workers,ors_schedule_varies_pct,ORUC1000030O00001287,01287,48.9,point,48.9,,5.8,,,P
+51-1011,First-line supervisors of production and operating workers,ors_self_paced_pct,ORUC1000030O00001167,01167,42.1,point,42.1,,6.1,,,P
+51-1011,First-line supervisors of production and operating workers,ors_sit_stand_choice_pct,ORUP1000030O00000139,00139,42.1,point,42.1,,4.0,,,"10,P"
+51-1011,First-line supervisors of production and operating workers,ors_supervises_others_pct,ORUC1000030O00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+51-1011,First-line supervisors of production and operating workers,ors_supervisor_present_pct,ORUC1000030O00001160,01160,40.5,point,40.5,,6.2,,,P
+51-1011,First-line supervisors of production and operating workers,ors_telework_allowed_pct,ORUC1000030O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-2092,Team assemblers,ors_pause_control_pct,ORUC1000030Z00001176,01176,11.9,point,11.9,,5.0,,,P
+51-2092,Team assemblers,ors_schedule_varies_pct,ORUC1000030Z00001287,01287,73.1,point,73.1,,7.5,7,,P
+51-2092,Team assemblers,ors_self_paced_pct,ORUC1000030Z00001167,01167,<20,upper_exclusive,,20,-,19,15,P
+51-2092,Team assemblers,ors_sit_stand_choice_pct,ORUP1000030Z00000139,00139,2.4,point,2.4,,1.6,,,"10,P"
+51-2092,Team assemblers,ors_supervises_others_pct,ORUC1000030Z00001150,01150,<20,upper_exclusive,,20,-,19,15,P
+51-2092,Team assemblers,ors_supervisor_present_pct,ORUC1000030Z00001160,01160,93.8,point,93.8,,3.8,7,,P
+51-2092,Team assemblers,ors_telework_allowed_pct,ORUC1000030Z00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3011,Bakers,ors_pause_control_pct,ORUC1000031C00001176,01176,35.5,point,35.5,,12.7,,,P
+51-3011,Bakers,ors_schedule_varies_pct,ORUC1000031C00001287,01287,52.7,point,52.7,,9.8,7,,P
+51-3011,Bakers,ors_self_paced_pct,ORUC1000031C00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3011,Bakers,ors_sit_stand_choice_pct,ORUP1000031C00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+51-3011,Bakers,ors_supervises_others_pct,ORUC1000031C00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+51-3011,Bakers,ors_supervisor_present_pct,ORUC1000031C00001160,01160,>95,lower_exclusive,,95,-,"35,7",15,P
+51-3011,Bakers,ors_telework_allowed_pct,ORUC1000031C00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3021,Butchers and meat cutters,ors_pause_control_pct,ORUC1000031D00001176,01176,15.6,point,15.6,,8.6,,,P
+51-3021,Butchers and meat cutters,ors_schedule_varies_pct,ORUC1000031D00001287,01287,63.1,point,63.1,,7.1,7,,P
+51-3021,Butchers and meat cutters,ors_self_paced_pct,ORUC1000031D00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3021,Butchers and meat cutters,ors_sit_stand_choice_pct,ORUP1000031D00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+51-3021,Butchers and meat cutters,ors_supervises_others_pct,ORUC1000031D00001150,01150,8.0,point,8.0,,6.2,,,P
+51-3021,Butchers and meat cutters,ors_supervisor_present_pct,ORUC1000031D00001160,01160,91.9,point,91.9,,6.1,7,,P
+51-3021,Butchers and meat cutters,ors_telework_allowed_pct,ORUC1000031D00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_pause_control_pct,ORUC1000031E00001176,01176,11.1,point,11.1,,3.3,,,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_schedule_varies_pct,ORUC1000031E00001287,01287,81.1,point,81.1,,8.4,7,,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_self_paced_pct,ORUC1000031E00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_sit_stand_choice_pct,ORUP1000031E00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_supervises_others_pct,ORUC1000031E00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_supervisor_present_pct,ORUC1000031E00001160,01160,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+51-3022,"Meat, poultry, and fish cutters and trimmers",ors_telework_allowed_pct,ORUC1000031E00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-4121,"Welders, cutters, solderers, and brazers",ors_pause_control_pct,ORUC1000028M00001176,01176,54.1,point,54.1,,9.9,7,,P
+51-4121,"Welders, cutters, solderers, and brazers",ors_self_paced_pct,ORUC1000028M00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+51-4121,"Welders, cutters, solderers, and brazers",ors_sit_stand_choice_pct,ORUP1000028M00000139,00139,9.3,point,9.3,,6.2,,,"10,P"
+51-4121,"Welders, cutters, solderers, and brazers",ors_supervises_others_pct,ORUC1000028M00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+51-4121,"Welders, cutters, solderers, and brazers",ors_supervisor_present_pct,ORUC1000028M00001160,01160,86.9,point,86.9,,9.6,7,,P
+51-4121,"Welders, cutters, solderers, and brazers",ors_telework_allowed_pct,ORUC1000028M00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6011,Laundry and dry-cleaning workers,ors_pause_control_pct,ORUC1000032R00001176,01176,49.4,point,49.4,,10.2,,,P
+51-6011,Laundry and dry-cleaning workers,ors_schedule_varies_pct,ORUC1000032R00001287,01287,40.6,point,40.6,,7.8,,,P
+51-6011,Laundry and dry-cleaning workers,ors_self_paced_pct,ORUC1000032R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6011,Laundry and dry-cleaning workers,ors_sit_stand_choice_pct,ORUP1000032R00000139,00139,1.4,point,1.4,,-,,6,"10,P"
+51-6011,Laundry and dry-cleaning workers,ors_supervises_others_pct,ORUC1000032R00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6011,Laundry and dry-cleaning workers,ors_supervisor_present_pct,ORUC1000032R00001160,01160,75.8,point,75.8,,5.5,7,,P
+51-6011,Laundry and dry-cleaning workers,ors_telework_allowed_pct,ORUC1000032R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6031,Sewing machine operators,ors_pause_control_pct,ORUC1000032U00001176,01176,42.1,point,42.1,,10.8,,,P
+51-6031,Sewing machine operators,ors_schedule_varies_pct,ORUC1000032U00001287,01287,52.6,point,52.6,,8.5,7,,P
+51-6031,Sewing machine operators,ors_self_paced_pct,ORUC1000032U00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6031,Sewing machine operators,ors_sit_stand_choice_pct,ORUP1000032U00000139,00139,13.6,point,13.6,,7.0,,,"10,P"
+51-6031,Sewing machine operators,ors_supervises_others_pct,ORUC1000032U00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-6031,Sewing machine operators,ors_supervisor_present_pct,ORUC1000032U00001160,01160,95.9,point,95.9,,2.6,7,,P
+51-6031,Sewing machine operators,ors_telework_allowed_pct,ORUC1000032U00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-8031,Water and wastewater treatment plant and system operators,ors_pause_control_pct,ORUC1000033U00001176,01176,88.9,point,88.9,,6.7,7,,P
+51-8031,Water and wastewater treatment plant and system operators,ors_schedule_varies_pct,ORUC1000033U00001287,01287,92.7,point,92.7,,4.8,7,,P
+51-8031,Water and wastewater treatment plant and system operators,ors_self_paced_pct,ORUC1000033U00001167,01167,10.7,point,10.7,,7.5,,,P
+51-8031,Water and wastewater treatment plant and system operators,ors_sit_stand_choice_pct,ORUP1000033U00000139,00139,17.3,point,17.3,,11.1,,,"10,P"
+51-8031,Water and wastewater treatment plant and system operators,ors_supervises_others_pct,ORUC1000033U00001150,01150,11.1,point,11.1,,6.5,,,P
+51-8031,Water and wastewater treatment plant and system operators,ors_telework_allowed_pct,ORUC1000033U00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_pause_control_pct,ORUC1000034I00001176,01176,57.9,point,57.9,,9.4,7,,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_schedule_varies_pct,ORUC1000034I00001287,01287,52.1,point,52.1,,8.0,7,,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_self_paced_pct,ORUC1000034I00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_sit_stand_choice_pct,ORUP1000034I00000139,00139,34.0,point,34.0,,9.2,,,"10,P"
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_supervises_others_pct,ORUC1000034I00001150,01150,2.4,point,2.4,,1.7,,,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_supervisor_present_pct,ORUC1000034I00001160,01160,80.2,point,80.2,,5.2,7,,P
+51-9061,"Inspectors, testers, sorters, samplers, and weighers",ors_telework_allowed_pct,ORUC1000034I00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_pause_control_pct,ORUC1000057N00001176,01176,23.7,point,23.7,,11.7,,,P
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_self_paced_pct,ORUC1000057N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_sit_stand_choice_pct,ORUP1000057N00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_supervises_others_pct,ORUC1000057N00001150,01150,<20,upper_exclusive,,20,-,19,15,P
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_supervisor_present_pct,ORUC1000057N00001160,01160,92.3,point,92.3,,5.0,7,,P
+51-9124,"Coating, painting, and spraying machine setters, operators, and tenders",ors_telework_allowed_pct,ORUC1000057N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-9198,Helpers--production workers,ors_pause_control_pct,ORUC1000057Y00001176,01176,28.0,point,28.0,,11.7,,,P
+51-9198,Helpers--production workers,ors_schedule_varies_pct,ORUC1000057Y00001287,01287,72.0,point,72.0,,7.8,7,,P
+51-9198,Helpers--production workers,ors_self_paced_pct,ORUC1000057Y00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+51-9198,Helpers--production workers,ors_sit_stand_choice_pct,ORUP1000057Y00000139,00139,2.7,point,2.7,,2.2,,,"10,P"
+51-9198,Helpers--production workers,ors_supervises_others_pct,ORUC1000057Y00001150,01150,<20,upper_exclusive,,20,-,19,15,P
+51-9198,Helpers--production workers,ors_supervisor_present_pct,ORUC1000057Y00001160,01160,92.7,point,92.7,,2.5,7,,P
+51-9198,Helpers--production workers,ors_telework_allowed_pct,ORUC1000057Y00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_pause_control_pct,ORUC1000058B00001176,01176,93.7,point,93.7,,5.7,7,,P
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_self_paced_pct,ORUC1000058B00001167,01167,30.8,point,30.8,,11.8,,,P
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_sit_stand_choice_pct,ORUP1000058B00000139,00139,59.2,point,59.2,,9.1,7,,"10,P"
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_supervises_others_pct,ORUC1000058B00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_supervisor_present_pct,ORUC1000058B00001160,01160,66.9,point,66.9,,14.5,7,,P
+53-1042,"First-line supervisors of helpers, laborers, and material movers, hand",ors_telework_allowed_pct,ORUC1000058B00001205,01205,<10,upper_exclusive,,10,-,17,15,P
+53-1043,First-line supervisors of material-moving machine and vehicle operators,ors_pause_control_pct,ORUC1000058C00001176,01176,93.3,point,93.3,,4.1,7,,P
+53-1043,First-line supervisors of material-moving machine and vehicle operators,ors_self_paced_pct,ORUC1000058C00001167,01167,66.5,point,66.5,,13.9,7,,P
+53-1043,First-line supervisors of material-moving machine and vehicle operators,ors_sit_stand_choice_pct,ORUP1000058C00000139,00139,64.4,point,64.4,,10.5,7,,"10,P"
+53-1043,First-line supervisors of material-moving machine and vehicle operators,ors_supervises_others_pct,ORUC1000058C00001150,01150,>99.5,lower_exclusive,,99.5,-,"36,7",15,P
+53-1043,First-line supervisors of material-moving machine and vehicle operators,ors_telework_allowed_pct,ORUC1000058C00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3031,Driver/sales workers,ors_pause_control_pct,ORUC1000058L00001176,01176,32.9,point,32.9,,8.4,,,P
+53-3031,Driver/sales workers,ors_schedule_varies_pct,ORUC1000058L00001287,01287,78.7,point,78.7,,5.8,7,,P
+53-3031,Driver/sales workers,ors_self_paced_pct,ORUC1000058L00001167,01167,<10,upper_exclusive,,10,-,17,15,P
+53-3031,Driver/sales workers,ors_sit_stand_choice_pct,ORUP1000058L00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-3031,Driver/sales workers,ors_supervises_others_pct,ORUC1000058L00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+53-3031,Driver/sales workers,ors_supervisor_present_pct,ORUC1000058L00001160,01160,8.4,point,8.4,,3.3,,,P
+53-3031,Driver/sales workers,ors_telework_allowed_pct,ORUC1000058L00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_pause_control_pct,ORUC1000058M00001176,01176,35.5,point,35.5,,5.8,,,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_schedule_varies_pct,ORUC1000058M00001287,01287,69.0,point,69.0,,6.9,7,,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_self_paced_pct,ORUC1000058M00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_sit_stand_choice_pct,ORUP1000058M00000139,00139,1.1,point,1.1,,0.7,,,"10,P"
+53-3032,Heavy and tractor-trailer truck drivers,ors_supervises_others_pct,ORUC1000058M00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_supervisor_present_pct,ORUC1000058M00001160,01160,4.4,point,4.4,,1.0,,,P
+53-3032,Heavy and tractor-trailer truck drivers,ors_telework_allowed_pct,ORUC1000058M00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3033,Light truck drivers,ors_pause_control_pct,ORUC1000058N00001176,01176,27.3,point,27.3,,7.4,,,P
+53-3033,Light truck drivers,ors_schedule_varies_pct,ORUC1000058N00001287,01287,41.4,point,41.4,,8.5,,,P
+53-3033,Light truck drivers,ors_self_paced_pct,ORUC1000058N00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3033,Light truck drivers,ors_sit_stand_choice_pct,ORUP1000058N00000139,00139,1.6,point,1.6,,1.3,,,"10,P"
+53-3033,Light truck drivers,ors_supervises_others_pct,ORUC1000058N00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3033,Light truck drivers,ors_supervisor_present_pct,ORUC1000058N00001160,01160,<30,upper_exclusive,,30,-,21,15,P
+53-3033,Light truck drivers,ors_telework_allowed_pct,ORUC1000058N00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3051,"Bus drivers, school",ors_pause_control_pct,ORUC1000058O00001176,01176,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3051,"Bus drivers, school",ors_schedule_varies_pct,ORUC1000058O00001287,01287,66.8,point,66.8,,5.8,7,,P
+53-3051,"Bus drivers, school",ors_self_paced_pct,ORUC1000058O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3051,"Bus drivers, school",ors_sit_stand_choice_pct,ORUP1000058O00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-3051,"Bus drivers, school",ors_supervises_others_pct,ORUC1000058O00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+53-3051,"Bus drivers, school",ors_supervisor_present_pct,ORUC1000058O00001160,01160,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3051,"Bus drivers, school",ors_telework_allowed_pct,ORUC1000058O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3053,Shuttle drivers and chauffeurs,ors_pause_control_pct,ORUC1000058Q00001176,01176,9.3,point,9.3,,6.4,,,P
+53-3053,Shuttle drivers and chauffeurs,ors_schedule_varies_pct,ORUC1000058Q00001287,01287,60.7,point,60.7,,10.6,7,,P
+53-3053,Shuttle drivers and chauffeurs,ors_self_paced_pct,ORUC1000058Q00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3053,Shuttle drivers and chauffeurs,ors_sit_stand_choice_pct,ORUP1000058Q00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-3053,Shuttle drivers and chauffeurs,ors_supervises_others_pct,ORUC1000058Q00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3053,Shuttle drivers and chauffeurs,ors_supervisor_present_pct,ORUC1000058Q00001160,01160,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-3053,Shuttle drivers and chauffeurs,ors_telework_allowed_pct,ORUC1000058Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6021,Parking attendants,ors_pause_control_pct,ORUC1000059E00001176,01176,24.2,point,24.2,,7.4,,,P
+53-6021,Parking attendants,ors_self_paced_pct,ORUC1000059E00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6021,Parking attendants,ors_sit_stand_choice_pct,ORUP1000059E00000139,00139,5.2,point,5.2,,3.4,,,"10,P"
+53-6021,Parking attendants,ors_supervises_others_pct,ORUC1000059E00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6021,Parking attendants,ors_supervisor_present_pct,ORUC1000059E00001160,01160,45.1,point,45.1,,14.7,,,P
+53-6021,Parking attendants,ors_telework_allowed_pct,ORUC1000059E00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6031,Automotive and watercraft service attendants,ors_pause_control_pct,ORUC1000059F00001176,01176,40.7,point,40.7,,6.6,,,P
+53-6031,Automotive and watercraft service attendants,ors_schedule_varies_pct,ORUC1000059F00001287,01287,53.1,point,53.1,,10.2,7,,P
+53-6031,Automotive and watercraft service attendants,ors_self_paced_pct,ORUC1000059F00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6031,Automotive and watercraft service attendants,ors_sit_stand_choice_pct,ORUP1000059F00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-6031,Automotive and watercraft service attendants,ors_supervises_others_pct,ORUC1000059F00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-6031,Automotive and watercraft service attendants,ors_supervisor_present_pct,ORUC1000059F00001160,01160,82.9,point,82.9,,8.9,7,,P
+53-6031,Automotive and watercraft service attendants,ors_telework_allowed_pct,ORUC1000059F00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7051,Industrial truck and tractor operators,ors_pause_control_pct,ORUC1000059O00001176,01176,47.3,point,47.3,,5.3,,,P
+53-7051,Industrial truck and tractor operators,ors_schedule_varies_pct,ORUC1000059O00001287,01287,72.6,point,72.6,,9.3,7,,P
+53-7051,Industrial truck and tractor operators,ors_self_paced_pct,ORUC1000059O00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7051,Industrial truck and tractor operators,ors_sit_stand_choice_pct,ORUP1000059O00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-7051,Industrial truck and tractor operators,ors_supervises_others_pct,ORUC1000059O00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7051,Industrial truck and tractor operators,ors_supervisor_present_pct,ORUC1000059O00001160,01160,81.3,point,81.3,,4.9,7,,P
+53-7051,Industrial truck and tractor operators,ors_telework_allowed_pct,ORUC1000059O00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7061,Cleaners of vehicles and equipment,ors_pause_control_pct,ORUC1000059P00001176,01176,49.8,point,49.8,,6.0,,,P
+53-7061,Cleaners of vehicles and equipment,ors_schedule_varies_pct,ORUC1000059P00001287,01287,37.9,point,37.9,,12.4,,,P
+53-7061,Cleaners of vehicles and equipment,ors_self_paced_pct,ORUC1000059P00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7061,Cleaners of vehicles and equipment,ors_sit_stand_choice_pct,ORUP1000059P00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-7061,Cleaners of vehicles and equipment,ors_supervises_others_pct,ORUC1000059P00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7061,Cleaners of vehicles and equipment,ors_supervisor_present_pct,ORUC1000059P00001160,01160,66.5,point,66.5,,11.6,7,,P
+53-7061,Cleaners of vehicles and equipment,ors_telework_allowed_pct,ORUC1000059P00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_pause_control_pct,ORUC1000059Q00001176,01176,29.2,point,29.2,,5.8,,,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_schedule_varies_pct,ORUC1000059Q00001287,01287,69.8,point,69.8,,4.8,7,,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_self_paced_pct,ORUC1000059Q00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_sit_stand_choice_pct,ORUP1000059Q00000139,00139,3.6,point,3.6,,2.4,,,"10,P"
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_supervises_others_pct,ORUC1000059Q00001150,01150,1.0,point,1.0,,0.7,,,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_supervisor_present_pct,ORUC1000059Q00001160,01160,87.9,point,87.9,,4.1,7,,P
+53-7062,"Laborers and freight, stock, and material movers, hand",ors_telework_allowed_pct,ORUC1000059Q00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7063,Machine feeders and offbearers,ors_pause_control_pct,ORUC1000059R00001176,01176,5.6,point,5.6,,5.3,,,P
+53-7063,Machine feeders and offbearers,ors_self_paced_pct,ORUC1000059R00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7063,Machine feeders and offbearers,ors_sit_stand_choice_pct,ORUP1000059R00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-7063,Machine feeders and offbearers,ors_supervises_others_pct,ORUC1000059R00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7063,Machine feeders and offbearers,ors_supervisor_present_pct,ORUC1000059R00001160,01160,>95,lower_exclusive,,95,-,"35,7",15,P
+53-7063,Machine feeders and offbearers,ors_telework_allowed_pct,ORUC1000059R00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7064,"Packers and packagers, hand",ors_pause_control_pct,ORUC1000059S00001176,01176,29.3,point,29.3,,9.1,,,P
+53-7064,"Packers and packagers, hand",ors_schedule_varies_pct,ORUC1000059S00001287,01287,61.4,point,61.4,,8.3,7,,P
+53-7064,"Packers and packagers, hand",ors_self_paced_pct,ORUC1000059S00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7064,"Packers and packagers, hand",ors_sit_stand_choice_pct,ORUP1000059S00000139,00139,<0.5,upper_exclusive,,0.5,-,1,15,"10,P"
+53-7064,"Packers and packagers, hand",ors_supervises_others_pct,ORUC1000059S00001150,01150,<5,upper_exclusive,,5,-,16,15,P
+53-7064,"Packers and packagers, hand",ors_supervisor_present_pct,ORUC1000059S00001160,01160,98.1,point,98.1,,1.5,7,,P
+53-7064,"Packers and packagers, hand",ors_telework_allowed_pct,ORUC1000059S00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7065,Stockers and order fillers,ors_pause_control_pct,ORUC1000059T00001176,01176,49.8,point,49.8,,2.5,,,P
+53-7065,Stockers and order fillers,ors_schedule_varies_pct,ORUC1000059T00001287,01287,75.1,point,75.1,,4.9,7,,P
+53-7065,Stockers and order fillers,ors_self_paced_pct,ORUC1000059T00001167,01167,<5,upper_exclusive,,5,-,16,15,P
+53-7065,Stockers and order fillers,ors_sit_stand_choice_pct,ORUP1000059T00000139,00139,7.7,point,7.7,,2.2,,,"10,P"
+53-7065,Stockers and order fillers,ors_supervises_others_pct,ORUC1000059T00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7065,Stockers and order fillers,ors_supervisor_present_pct,ORUC1000059T00001160,01160,85.5,point,85.5,,2.6,7,,P
+53-7065,Stockers and order fillers,ors_telework_allowed_pct,ORUC1000059T00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7081,Refuse and recyclable material collectors,ors_pause_control_pct,ORUC1000059X00001176,01176,48.5,point,48.5,,13.3,,,P
+53-7081,Refuse and recyclable material collectors,ors_schedule_varies_pct,ORUC1000059X00001287,01287,83.9,point,83.9,,7.2,7,,P
+53-7081,Refuse and recyclable material collectors,ors_self_paced_pct,ORUC1000059X00001167,01167,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7081,Refuse and recyclable material collectors,ors_sit_stand_choice_pct,ORUP1000059X00000139,00139,<20,upper_exclusive,,20,-,19,15,"10,P"
+53-7081,Refuse and recyclable material collectors,ors_supervises_others_pct,ORUC1000059X00001150,01150,<0.5,upper_exclusive,,0.5,-,1,15,P
+53-7081,Refuse and recyclable material collectors,ors_supervisor_present_pct,ORUC1000059X00001160,01160,5.5,point,5.5,,2.1,,,P
+53-7081,Refuse and recyclable material collectors,ors_telework_allowed_pct,ORUC1000059X00001205,01205,<0.5,upper_exclusive,,0.5,-,1,15,P

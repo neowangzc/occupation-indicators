@@ -1,0 +1,52 @@
+id,source,target,source_field,target_field,pair_count,source_count,target_count,multi_target_source_count,definition,source_url
+bridge-01,英国 SOC 1990,ISCO-88(COM),uk_soc1990,isco88com,393,371,244,19,条件式；按行业、雇佣身份等选行,https://www.camsis.stir.ac.uk/occunits/distribution.html
+bridge-02,英国 SOC 2000,ISCO-88(COM),uk_soc2000,isco88com,376,353,235,23,23个来源职业另需机构规模,https://www.camsis.stir.ac.uk/occunits/distribution.html
+bridge-03,英国 SOC 2010,ISCO-08,uk_soc2010,isco08,385,369,291,16,ONS 指定分配比例；给定英国职业,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2010
+bridge-04,英国 SOC 2020,ISCO-08,uk_soc2020,isco08,1899,412,425,334,称谓索引推得的候选；词条数不能用作就业权重,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020
+bridge-05,英国 SOC 2010,英国 SOC 2020,soc2010,soc2020,714,369,412,191,男/女各自的 LFS、Census 条件份额；部分小格删略,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020
+bridge-06,英国 SOC 2020,英国 SOC 2010,soc2020,soc2010,770,412,369,195,男/女各自的 LFS、Census 条件份额；部分小格删略,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2020
+bridge-07,英国 SOC 1990/2000,另一版英国 SOC,,,,,,,原工作簿；双方向、分性别分调查和年份的换算,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2010
+bridge-08,英国 SOC 2000/2010,另一版英国 SOC,,,,,,,原工作簿；双方向、分性别分调查和年份的换算,https://www.ons.gov.uk/methodology/classificationsandstandards/standardoccupationalclassificationsoc/soc2010
+bridge-09,英国 SOC 2010,O*NET-SOC 2010,uk_soc2010,onet2010,365,365,320,0,作者每个英国码选一个美国职业；23个人工星标,https://www.nesta.org.uk/report/the-future-of-skills-employment-in-2030/
+bridge-10,英国 SOC 2010,O*NET-SOC 2019,uk_soc2010,onet2019,384,365,321,13,连接官方跨版；保留全部现行候选,https://www.nesta.org.uk/report/the-future-of-skills-employment-in-2030/
+bridge-11,O*NET-SOC 2019,英国 SOC 2020,onet_soc,uk_soc_2020,7371,1013,412,951,作者按每个美国来源等分其英国候选,https://aspectt.apps.autonomy.work/methodology
+bridge-12,O*NET-SOC 2010,O*NET-SOC 2019,O*NET-SOC 2010 Code,O*NET-SOC 2019 Code,1164,1110,1012,44,官方版本对应；保留一对多,https://www.onetcenter.org/taxonomy.html
+bridge-13,O*NET-SOC 2019,美国 SOC 2018,O*NET-SOC 2019 Code,2018 SOC Code,1016,1016,867,0,每个美国细码一个母码,https://www.onetcenter.org/taxonomy.html
+bridge-14,美国 SOC 2000,美国 SOC 2010,soc2000,soc2010,860,821,840,30,美国国内分类跨版；无权重,https://www.bls.gov/soc/soccrosswalks.htm
+bridge-15,美国 SOC 2010,美国 SOC 2018,soc2010,soc2018,900,840,867,42,美国国内分类跨版；无权重,https://www.bls.gov/soc/2018/crosswalks.htm
+bridge-16,美国 SOC 2018,美国 Census 2018,soc2018,census2018,848,848,565,0,CDC/NIOSH 官方职业对应表；保留来源关系字段,https://csams.cdc.gov/nioccs/NIOCCSOccupationCoding.xlsx
+bridge-17,美国 SOC 2010,ISCO-08,us_soc2010,isco08,1125,840,438,154,其中2个三位组，余为四位；无权重,https://www.bls.gov/soc/soccrosswalks.htm
+bridge-18,ISCO-08,美国 SOC 2010,isco08,us_soc2010,1125,438,840,283,反向工作表，方向性星号,https://www.bls.gov/soc/soccrosswalks.htm
+bridge-19,ISCO-88,ISCO-08,isco88,isco08,678,389,436,172,按正式出版和反向工作表校订2行，保留p,https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/
+bridge-20,ISCO-08,ISCO-88,isco08,isco88,678,436,389,137,ILO反向原表；无权重,https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/
+bridge-21,ISCO-58,ISCO-68,,,,,,,印刷页289起；表内含分组例外、文字细则,https://ilostat.ilo.org/methods/concepts-and-definitions/classification-occupation/
+bridge-22,O*NET-SOC 2000,O*NET-SOC 2006,onetsoc00,onetsoc06,1167,1167,943,0,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-23,O*NET-SOC 2006,O*NET-SOC 2009,onetsoc06,onetsoc09,949,949,949,0,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-24,O*NET-SOC 2009,O*NET-SOC 2010,onetsoc09,onetsoc10,1110,1102,1096,8,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-25,美国 SOC 2000,美国 SOC 2010,soc2000,soc2010,860,821,840,30,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-26,ISCO-88,美国 SOC 2000,isco88,soc00,1144,390,795,276,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-27,美国 SOC 2010,ISCO-08,soc10,isco08,1131,839,436,156,IBS 作者版本，无就业权重；保留原始行,https://ibs.org.pl/en/resources/occupation-classifications-crosswalks-from-onet-soc-to-isco/
+bridge-28,O*NET-SOC 2019,ESCO 1.1.0 职业 / ISCO 组,onet_soc2019,esco_or_isco_uri,4253,940,2652,798,语义标记，不含权重,https://esco.ec.europa.eu/en/use-esco/other-crosswalks
+bridge-29,ESCO 1.1.0 职业 URI,ISCO-08,esco_uri,isco08,3008,3008,426,0,官方同版职业归属,https://esco.ec.europa.eu/en/use-esco/other-crosswalks
+bridge-30,O*NET-SOC 2019,ISCO-08 四位,onet_soc2019,isco08,2236,940,416,642,经ESCO或官方直接组归属；仅统计四位，保留多个URI路径,https://esco.ec.europa.eu/en/use-esco/other-crosswalks
+bridge-31,加拿大 NOC 2011,ISCO-08,noc2011,isco08,924,500,429,210,官方结构对应，部分覆盖标记,https://www.statcan.gc.ca/en/subjects/standard/noc/2011/noc2011-isco2008
+bridge-32,加拿大 NOC 2016 v1.3,美国 SOC 2018,noc2016,us_soc2018,1250,500,867,302,加拿大直接接美国的六位码，原表无权重,https://www.statcan.gc.ca/en/statistical-programs/document/noc2016v1_3-soc2018US
+bridge-33,澳大利亚 ANZSCO 2022,ISCO-08,anzsco2022,isco08,1340,1075,431,186,澳洲本次修订，四位单位组；部分对应标记,https://www.abs.gov.au/statistics/classifications/anzsco-australian-and-new-zealand-standard-classification-occupations/2022
+bridge-34,新加坡 SSOC 2020,新加坡 SSOC 2024,source_code,target_code,1038,1002,1004,29,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-35,新加坡 SSOC 2024,新加坡 SSOC 2020,source_code,target_code,1038,1004,1002,27,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-36,新加坡 SSOC 2020,ISCO-08,source_code,target_code,1100,995,435,76,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-37,新加坡 SSOC 2024,ISCO-08,source_code,target_code,1120,999,435,91,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-38,ISCO-08,新加坡 SSOC 2020,source_code,target_code,1100,435,995,230,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-39,ISCO-08,新加坡 SSOC 2024,source_code,target_code,1113,435,994,229,按发布方向导出；部分对应标记；无权重,https://www.singstat.gov.sg/standard-classifications/national-classifications/singapore-standard-occupational-classification-ssoc
+bridge-40,美国 Census 2010,美国 Census 2018,census2010,census2018,148,56,138,56,E1：总体经验转换率,https://www.census.gov/data/tables/time-series/demo/industry-occupation/acs-tp78.html
+bridge-41,美国 Census 2010,美国 Census 2018,census2010,census2018,148,56,138,56,E2：女性，三种教育口径,https://www.census.gov/data/tables/time-series/demo/industry-occupation/acs-tp78.html
+bridge-42,美国 Census 2010,美国 Census 2018,census2010,census2018,148,56,138,56,E3：男性，三种教育口径,https://www.census.gov/data/tables/time-series/demo/industry-occupation/acs-tp78.html
+bridge-43,美国 Census 2010,美国 Census 2018,census2010,census2018,69,69,39,0,F1：直接变更；两个版本中不变的职业另查原清单,https://www.census.gov/data/tables/time-series/demo/industry-occupation/acs-tp78.html
+bridge-44,台湾职业标准分类第六次修订,ISCO-08,tw_soc_rev6,isco08,442,380,432,44,部分对应星号，保留PDF页码,https://www.stat.gov.tw/public/Attachment/052714113871.pdf
+bridge-45,日本 JSCO 1997/2009,ISCO-08 大类,,,,,,,仅大类概略比较，没有逐细类可配行,https://www.stat.go.jp/info/t-news/pdf/0910.pdf
+bridge-46,中国 CFPS 国标数值码（2009基础）,CFPS ISCO-88 口径,gb_numeric_code,isco88_cfps,477,477,216,0,用CFPS栏；含粗类，原件还有CGSS、Treiman口径,https://www.isss.pku.edu.cn/cfps/wdzx/sjwd/1201867cfps1355471.htm
+bridge-47,加拿大 NOC 2016,加拿大 NOC 2021,noc2016,noc2021,585,500,516,60,给定来源职业的普查经验百分比；百分数0–100,https://www150.statcan.gc.ca/n1/en/catalogue/98260007
+bridge-48,加拿大 NOC 2021,加拿大 NOC 2016,noc2021,noc2016,585,516,500,60,给定来源职业的普查经验百分比；百分数0–100,https://www150.statcan.gc.ca/n1/en/catalogue/98260007
+bridge-49,澳大利亚 OSCA 2024 v1.0,澳大利亚 ANZSCO 2022,osca2024,anzsco2022,1348,1156,1076,125,ABS结构对应；p表示部分；无权重,https://www.abs.gov.au/statistics/classifications/osca-occupation-standard-classification-australia/2024-version-1-0/data-downloads
+bridge-50,澳大利亚 OSCA 2024 v1.0,ISCO-08,osca2024,isco08,1443,1156,431,199,ABS结构对应；p表示部分；无权重,https://www.abs.gov.au/statistics/classifications/osca-occupation-standard-classification-australia/2024-version-1-0/data-downloads
+bridge-51,法国 PCS 2020,ISCO-08,pcs2020,isco08,1785,311,393,261,法国就业调查2021–23经验比例；191对小样本ns，勿作零,https://www.insee.fr/fr/information/8292892

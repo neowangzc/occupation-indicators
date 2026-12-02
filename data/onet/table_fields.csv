@@ -1,0 +1,331 @@
+table,rows,field_position,field
+abilities.csv,94640,1,O*NET-SOC Code
+abilities.csv,94640,2,Title
+abilities.csv,94640,3,Element ID
+abilities.csv,94640,4,Element Name
+abilities.csv,94640,5,Scale ID
+abilities.csv,94640,6,Scale Name
+abilities.csv,94640,7,Data Value
+abilities.csv,94640,8,N
+abilities.csv,94640,9,Standard Error
+abilities.csv,94640,10,Lower CI Bound
+abilities.csv,94640,11,Upper CI Bound
+abilities.csv,94640,12,Recommend Suppress
+abilities.csv,94640,13,Not Relevant
+abilities.csv,94640,14,Date
+abilities.csv,94640,15,Domain Source
+abilities_to_work_activities.csv,381,1,Abilities Element ID
+abilities_to_work_activities.csv,381,2,Abilities Element Name
+abilities_to_work_activities.csv,381,3,Work Activities Element ID
+abilities_to_work_activities.csv,381,4,Work Activities Element Name
+abilities_to_work_context.csv,139,1,Abilities Element ID
+abilities_to_work_context.csv,139,2,Abilities Element Name
+abilities_to_work_context.csv,139,3,Work Context Element ID
+abilities_to_work_context.csv,139,4,Work Context Element Name
+career_interest_type_keywords.csv,75,1,Element ID
+career_interest_type_keywords.csv,75,2,Element Name
+career_interest_type_keywords.csv,75,3,Keyword
+career_interest_type_keywords.csv,75,4,Keyword Type
+career_interest_types.csv,8307,1,O*NET-SOC Code
+career_interest_types.csv,8307,2,Title
+career_interest_types.csv,8307,3,Element ID
+career_interest_types.csv,8307,4,Element Name
+career_interest_types.csv,8307,5,Scale ID
+career_interest_types.csv,8307,6,Scale Name
+career_interest_types.csv,8307,7,Data Value
+career_interest_types.csv,8307,8,Date
+career_interest_types.csv,8307,9,Domain Source
+content_model_reference.csv,3006,1,Element ID
+content_model_reference.csv,3006,2,Element Name
+content_model_reference.csv,3006,3,Description
+education.csv,11495,1,O*NET-SOC Code
+education.csv,11495,2,Title
+education.csv,11495,3,Element ID
+education.csv,11495,4,Element Name
+education.csv,11495,5,Scale ID
+education.csv,11495,6,Scale Name
+education.csv,11495,7,Category
+education.csv,11495,8,Data Value
+education.csv,11495,9,N
+education.csv,11495,10,Standard Error
+education.csv,11495,11,Lower CI Bound
+education.csv,11495,12,Upper CI Bound
+education.csv,11495,13,Recommend Suppress
+education.csv,11495,14,Date
+education.csv,11495,15,Domain Source
+education_categories.csv,24,1,Element ID
+education_categories.csv,24,2,Element Name
+education_categories.csv,24,3,Scale ID
+education_categories.csv,24,4,Scale Name
+education_categories.csv,24,5,Category
+education_categories.csv,24,6,Category Description
+emerging_tasks.csv,338,1,O*NET-SOC Code
+emerging_tasks.csv,338,2,Title
+emerging_tasks.csv,338,3,Task
+emerging_tasks.csv,338,4,Category
+emerging_tasks.csv,338,5,Original Task ID
+emerging_tasks.csv,338,6,Original Task
+emerging_tasks.csv,338,7,Date
+emerging_tasks.csv,338,8,Domain Source
+essential_skills.csv,18200,1,O*NET-SOC Code
+essential_skills.csv,18200,2,Title
+essential_skills.csv,18200,3,Element ID
+essential_skills.csv,18200,4,Element Name
+essential_skills.csv,18200,5,Scale ID
+essential_skills.csv,18200,6,Scale Name
+essential_skills.csv,18200,7,Data Value
+essential_skills.csv,18200,8,N
+essential_skills.csv,18200,9,Standard Error
+essential_skills.csv,18200,10,Lower CI Bound
+essential_skills.csv,18200,11,Upper CI Bound
+essential_skills.csv,18200,12,Recommend Suppress
+essential_skills.csv,18200,13,Not Relevant
+essential_skills.csv,18200,14,Date
+essential_skills.csv,18200,15,Domain Source
+essential_skills_to_work_activities.csv,110,1,Essential Skills Element ID
+essential_skills_to_work_activities.csv,110,2,Essential Skills Element Name
+essential_skills_to_work_activities.csv,110,3,Work Activities Element ID
+essential_skills_to_work_activities.csv,110,4,Work Activities Element Name
+essential_skills_to_work_context.csv,39,1,Essential Skills Element ID
+essential_skills_to_work_context.csv,39,2,Essential Skills Element Name
+essential_skills_to_work_context.csv,39,3,Work Context Element ID
+essential_skills_to_work_context.csv,39,4,Work Context Element Name
+gwas_to_iwas.csv,332,1,GWA Element ID
+gwas_to_iwas.csv,332,2,GWA Element Name
+gwas_to_iwas.csv,332,3,IWA Element ID
+gwas_to_iwas.csv,332,4,IWA Element Name
+gwas_to_iwas_to_dwas.csv,2087,1,GWA Element ID
+gwas_to_iwas_to_dwas.csv,2087,2,GWA Element Name
+gwas_to_iwas_to_dwas.csv,2087,3,IWA Element ID
+gwas_to_iwas_to_dwas.csv,2087,4,IWA Element Name
+gwas_to_iwas_to_dwas.csv,2087,5,DWA Element ID
+gwas_to_iwas_to_dwas.csv,2087,6,DWA Element Name
+interests_illustrative_activities.csv,188,1,Element ID
+interests_illustrative_activities.csv,188,2,Element Name
+interests_illustrative_activities.csv,188,3,Interest Type
+interests_illustrative_activities.csv,188,4,Activity
+interests_illustrative_occupations.csv,186,1,Element ID
+interests_illustrative_occupations.csv,186,2,Element Name
+interests_illustrative_occupations.csv,186,3,Interest Type
+interests_illustrative_occupations.csv,186,4,O*NET-SOC Code
+interests_illustrative_occupations.csv,186,5,Title
+job_titles.csv,54269,1,O*NET-SOC Code
+job_titles.csv,54269,2,Title
+job_titles.csv,54269,3,Job Title
+job_titles.csv,54269,4,Short Title
+job_titles.csv,54269,5,Source(s)
+job_zone_reference.csv,4,1,Job Zone
+job_zone_reference.csv,4,2,Name
+job_zone_reference.csv,4,3,Experience
+job_zone_reference.csv,4,4,Education
+job_zone_reference.csv,4,5,Job Training
+job_zone_reference.csv,4,6,Examples
+job_zone_reference.csv,4,7,SVP Range
+job_zones.csv,923,1,O*NET-SOC Code
+job_zones.csv,923,2,Title
+job_zones.csv,923,3,Job Zone
+job_zones.csv,923,4,Date
+job_zones.csv,923,5,Domain Source
+knowledge.csv,60060,1,O*NET-SOC Code
+knowledge.csv,60060,2,Title
+knowledge.csv,60060,3,Element ID
+knowledge.csv,60060,4,Element Name
+knowledge.csv,60060,5,Scale ID
+knowledge.csv,60060,6,Scale Name
+knowledge.csv,60060,7,Data Value
+knowledge.csv,60060,8,N
+knowledge.csv,60060,9,Standard Error
+knowledge.csv,60060,10,Lower CI Bound
+knowledge.csv,60060,11,Upper CI Bound
+knowledge.csv,60060,12,Recommend Suppress
+knowledge.csv,60060,13,Not Relevant
+knowledge.csv,60060,14,Date
+knowledge.csv,60060,15,Domain Source
+level_scale_anchors.csv,483,1,Element ID
+level_scale_anchors.csv,483,2,Element Name
+level_scale_anchors.csv,483,3,Scale ID
+level_scale_anchors.csv,483,4,Scale Name
+level_scale_anchors.csv,483,5,Anchor Value
+level_scale_anchors.csv,483,6,Anchor Description
+occupation_data.csv,1016,1,O*NET-SOC Code
+occupation_data.csv,1016,2,Title
+occupation_data.csv,1016,3,Description
+occupation_level_metadata.csv,32280,1,O*NET-SOC Code
+occupation_level_metadata.csv,32280,2,Title
+occupation_level_metadata.csv,32280,3,Item
+occupation_level_metadata.csv,32280,4,Response
+occupation_level_metadata.csv,32280,5,N
+occupation_level_metadata.csv,32280,6,Percent
+occupation_level_metadata.csv,32280,7,Date
+related_occupations.csv,18460,1,O*NET-SOC Code
+related_occupations.csv,18460,2,Title
+related_occupations.csv,18460,3,Related O*NET-SOC Code
+related_occupations.csv,18460,4,Related Title
+related_occupations.csv,18460,5,Relatedness Tier
+related_occupations.csv,18460,6,Index
+sample_of_reported_titles.csv,8189,1,O*NET-SOC Code
+sample_of_reported_titles.csv,8189,2,Title
+sample_of_reported_titles.csv,8189,3,Reported Job Title
+sample_of_reported_titles.csv,8189,4,Shown in My Next Move
+scales_reference.csv,33,1,Scale ID
+scales_reference.csv,33,2,Scale Name
+scales_reference.csv,33,3,Minimum
+scales_reference.csv,33,4,Maximum
+software_skills.csv,31821,1,O*NET-SOC Code
+software_skills.csv,31821,2,Title
+software_skills.csv,31821,3,Workplace Example
+software_skills.csv,31821,4,Element ID
+software_skills.csv,31821,5,Element Name
+software_skills.csv,31821,6,Hot Technology
+software_skills.csv,31821,7,In Demand
+specific_interest_areas.csv,73062,1,O*NET-SOC Code
+specific_interest_areas.csv,73062,2,Title
+specific_interest_areas.csv,73062,3,Element ID
+specific_interest_areas.csv,73062,4,Element Name
+specific_interest_areas.csv,73062,5,Scale ID
+specific_interest_areas.csv,73062,6,Scale Name
+specific_interest_areas.csv,73062,7,Data Value
+specific_interest_areas.csv,73062,8,Date
+specific_interest_areas.csv,73062,9,Domain Source
+specific_interest_areas_to_career_interest_types.csv,53,1,Specific Interest Areas Element ID
+specific_interest_areas_to_career_interest_types.csv,53,2,Specific Interest Areas Element Name
+specific_interest_areas_to_career_interest_types.csv,53,3,Career Interest Types Element ID
+specific_interest_areas_to_career_interest_types.csv,53,4,Career Interest Types Element Name
+survey_booklet_locations.csv,211,1,Element ID
+survey_booklet_locations.csv,211,2,Element Name
+survey_booklet_locations.csv,211,3,Survey Item Number
+survey_booklet_locations.csv,211,4,Scale ID
+survey_booklet_locations.csv,211,5,Scale Name
+task_categories.csv,7,1,Scale ID
+task_categories.csv,7,2,Scale Name
+task_categories.csv,7,3,Category
+task_categories.csv,7,4,Category Description
+task_ratings.csv,165780,1,O*NET-SOC Code
+task_ratings.csv,165780,2,Title
+task_ratings.csv,165780,3,Task ID
+task_ratings.csv,165780,4,Task
+task_ratings.csv,165780,5,Scale ID
+task_ratings.csv,165780,6,Scale Name
+task_ratings.csv,165780,7,Category
+task_ratings.csv,165780,8,Data Value
+task_ratings.csv,165780,9,N
+task_ratings.csv,165780,10,Standard Error
+task_ratings.csv,165780,11,Lower CI Bound
+task_ratings.csv,165780,12,Upper CI Bound
+task_ratings.csv,165780,13,Recommend Suppress
+task_ratings.csv,165780,14,Date
+task_ratings.csv,165780,15,Domain Source
+task_statements.csv,18838,1,O*NET-SOC Code
+task_statements.csv,18838,2,Title
+task_statements.csv,18838,3,Task ID
+task_statements.csv,18838,4,Task
+task_statements.csv,18838,5,Task Type
+task_statements.csv,18838,6,Incumbents Responding
+task_statements.csv,18838,7,Date
+task_statements.csv,18838,8,Domain Source
+tasks_to_dwas.csv,24087,1,O*NET-SOC Code
+tasks_to_dwas.csv,24087,2,Title
+tasks_to_dwas.csv,24087,3,Task ID
+tasks_to_dwas.csv,24087,4,Task
+tasks_to_dwas.csv,24087,5,DWA Element ID
+tasks_to_dwas.csv,24087,6,DWA Element Name
+tasks_to_dwas.csv,24087,7,Date
+tasks_to_dwas.csv,24087,8,Domain Source
+training_and_experience.csv,26812,1,O*NET-SOC Code
+training_and_experience.csv,26812,2,Title
+training_and_experience.csv,26812,3,Element ID
+training_and_experience.csv,26812,4,Element Name
+training_and_experience.csv,26812,5,Scale ID
+training_and_experience.csv,26812,6,Scale Name
+training_and_experience.csv,26812,7,Category
+training_and_experience.csv,26812,8,Data Value
+training_and_experience.csv,26812,9,N
+training_and_experience.csv,26812,10,Standard Error
+training_and_experience.csv,26812,11,Lower CI Bound
+training_and_experience.csv,26812,12,Upper CI Bound
+training_and_experience.csv,26812,13,Recommend Suppress
+training_and_experience.csv,26812,14,Date
+training_and_experience.csv,26812,15,Domain Source
+training_and_experience_categories.csv,29,1,Element ID
+training_and_experience_categories.csv,29,2,Element Name
+training_and_experience_categories.csv,29,3,Scale ID
+training_and_experience_categories.csv,29,4,Scale Name
+training_and_experience_categories.csv,29,5,Category
+training_and_experience_categories.csv,29,6,Category Description
+transferable_skills.csv,45500,1,O*NET-SOC Code
+transferable_skills.csv,45500,2,Title
+transferable_skills.csv,45500,3,Element ID
+transferable_skills.csv,45500,4,Element Name
+transferable_skills.csv,45500,5,Scale ID
+transferable_skills.csv,45500,6,Scale Name
+transferable_skills.csv,45500,7,Data Value
+transferable_skills.csv,45500,8,N
+transferable_skills.csv,45500,9,Standard Error
+transferable_skills.csv,45500,10,Lower CI Bound
+transferable_skills.csv,45500,11,Upper CI Bound
+transferable_skills.csv,45500,12,Recommend Suppress
+transferable_skills.csv,45500,13,Not Relevant
+transferable_skills.csv,45500,14,Date
+transferable_skills.csv,45500,15,Domain Source
+transferable_skills_to_work_activities.csv,122,1,Transferable Skills Element ID
+transferable_skills_to_work_activities.csv,122,2,Transferable Skills Element Name
+transferable_skills_to_work_activities.csv,122,3,Work Activities Element ID
+transferable_skills_to_work_activities.csv,122,4,Work Activities Element Name
+transferable_skills_to_work_context.csv,57,1,Transferable Skills Element ID
+transferable_skills_to_work_context.csv,57,2,Transferable Skills Element Name
+transferable_skills_to_work_context.csv,57,3,Work Context Element ID
+transferable_skills_to_work_context.csv,57,4,Work Context Element Name
+work_activities.csv,74702,1,O*NET-SOC Code
+work_activities.csv,74702,2,Title
+work_activities.csv,74702,3,Element ID
+work_activities.csv,74702,4,Element Name
+work_activities.csv,74702,5,Scale ID
+work_activities.csv,74702,6,Scale Name
+work_activities.csv,74702,7,Data Value
+work_activities.csv,74702,8,N
+work_activities.csv,74702,9,Standard Error
+work_activities.csv,74702,10,Lower CI Bound
+work_activities.csv,74702,11,Upper CI Bound
+work_activities.csv,74702,12,Recommend Suppress
+work_activities.csv,74702,13,Not Relevant
+work_activities.csv,74702,14,Date
+work_activities.csv,74702,15,Domain Source
+work_context.csv,305389,1,O*NET-SOC Code
+work_context.csv,305389,2,Title
+work_context.csv,305389,3,Element ID
+work_context.csv,305389,4,Element Name
+work_context.csv,305389,5,Scale ID
+work_context.csv,305389,6,Scale Name
+work_context.csv,305389,7,Category
+work_context.csv,305389,8,Data Value
+work_context.csv,305389,9,N
+work_context.csv,305389,10,Standard Error
+work_context.csv,305389,11,Lower CI Bound
+work_context.csv,305389,12,Upper CI Bound
+work_context.csv,305389,13,Recommend Suppress
+work_context.csv,305389,14,Not Relevant
+work_context.csv,305389,15,Date
+work_context.csv,305389,16,Domain Source
+work_context_categories.csv,281,1,Element ID
+work_context_categories.csv,281,2,Element Name
+work_context_categories.csv,281,3,Scale ID
+work_context_categories.csv,281,4,Scale Name
+work_context_categories.csv,281,5,Category
+work_context_categories.csv,281,6,Category Description
+work_styles.csv,37422,1,O*NET-SOC Code
+work_styles.csv,37422,2,Title
+work_styles.csv,37422,3,Element ID
+work_styles.csv,37422,4,Element Name
+work_styles.csv,37422,5,Scale ID
+work_styles.csv,37422,6,Scale Name
+work_styles.csv,37422,7,Data Value
+work_styles.csv,37422,8,Date
+work_styles.csv,37422,9,Domain Source
+work_styles_to_work_activities.csv,303,1,Work Styles Element ID
+work_styles_to_work_activities.csv,303,2,Work Styles Element Name
+work_styles_to_work_activities.csv,303,3,Work Activities Element ID
+work_styles_to_work_activities.csv,303,4,Work Activities Element Name
+work_styles_to_work_context.csv,266,1,Work Styles Element ID
+work_styles_to_work_context.csv,266,2,Work Styles Element Name
+work_styles_to_work_context.csv,266,3,Work Context Element ID
+work_styles_to_work_context.csv,266,4,Work Context Element Name

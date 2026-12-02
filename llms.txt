@@ -1,0 +1,28 @@
+# Occupational Indicators · LLM 使用入口
+
+> 本仓包含研究元数据、可直接取用的职业分数、O*NET® 官方数据和跨分类对照。以 UTF-8 读取 CSV、JSON、JSONL。所有路径相对于仓库根目录，职业码保持字符串。
+
+## 找资料
+
+- [catalog/index.json](catalog/index.json) — 结构化导航、计数和主键。
+- [catalog/studies.jsonl](catalog/studies.jsonl) — 53 个 study_id，含题名、分类、构造与出处。included_score_tables 给出本仓实有表；空列表时可转到原作者入口。编目时取得过全文与本仓实际附有 PDF 是两个状态。
+- [catalog/papers.jsonl](catalog/papers.jsonl) — 论文版本、原文入口与已有文件指纹。55 条记录中 14 条的 included_pdf_path 指向随仓原件，其他取 landing_url 或 pdf_url。检查材料身份，技术稿或指南需按自身身份引用。
+- [catalog/fields.jsonl](catalog/fields.jsonl) — 以 study_id 查字段定义、来源和覆盖。collection 区分 onet31 与 isco_native。这里的 418 / 453 是目录记录数，读取实值另用随仓字段清单。
+- [data/research/fields.csv](data/research/fields.csv) — 取数时先查此表。每条记录指向具体 table_path、field、key、研究版本与许可。key 中的竖线分隔完整组合键。表名含年份或位数时也须核对 classification。
+- [catalog/crosswalks.jsonl](catalog/crosswalks.jsonl) — 按 route_id 选路线。candidate_table 为空表示仓内只提供来源和摘要。各步方向、字段和条件见 [catalog/crosswalk-steps.jsonl](catalog/crosswalk-steps.jsonl)。
+- [data/onet/table_fields.csv](data/onet/table_fields.csv) — 官方 31.0 版 45 张表的字段目录。职业名单及能力原表位于同目录，完整 ZIP 使用 scripts/fetch_onet.py 获取。
+- [catalog/supplements.jsonl](catalog/supplements.jsonl) — 16 个延伸资源，如职业间流动、实际居家办公的测量、劳动统计及 AI 年度面板。included_files 列出本仓文件。
+
+## 按问题取数
+
+1. 给定研究名，运行 `python3 scripts/query.py study dingel_neiman`。元数据中的参考年、发表年、职业编码版和数据库版分别记录。
+2. 给定职业码，先确定国家、分类版本及位数。分数来自原生 ISCO 时，优先使用同版本、同位数的表。需要跨码时先用 `python3 scripts/query.py route isco08-bls 1111` 查看候选及匹配状态。
+3. 以表名、字段和完整键读取实际值，例如 `python3 scripts/query.py score isco08_4d occupational_met code=0110`。命令返回字符串形式的原值，`observed`、`missing`、`key_absent` 分别表示有观测、表内空值、原码不在表内。
+4. 回答时给出研究、表和字段、原始或对齐代码、单位、参考期和来源。多目标、部分匹配、组别限制、上下界或建议抑制会影响解释，应随相应结果说明。职业分数的覆盖数以职业为单位，调查样本的覆盖需按受访者重算。
+
+## 阅读说明
+
+- [研究与字段字典](docs/study-catalog.md)
+- [职业编码方向、实例与署名](docs/crosswalks.md)
+- [美国职业劳动统计单位及误差](docs/labor.md)
+- [研究数据来源与许可](docs/research-data-notices.md)

@@ -1,0 +1,136 @@
+{
+  "title": "Occupational Indicators · 职业指标资料库",
+  "snapshot_date": "2026-12-02",
+  "encoding": "UTF-8",
+  "path_base": "repository root",
+  "code_type": "string",
+  "entrypoints": {
+    "reader": "README.md",
+    "language_model": "llms.txt",
+    "source_terms": "LICENSE.md",
+    "study_report": "docs/studies.md",
+    "bundled_table_guide": "docs/score-tables.md",
+    "worked_example": "docs/telework-example.md",
+    "included_papers": "papers/README.md"
+  },
+  "catalogs": {
+    "studies": {
+      "path": "catalog/studies.jsonl",
+      "description": "正式研究或数据发布；included_score_tables 列出可取数的仓内文件",
+      "key": [
+        "study_id"
+      ],
+      "records": 53
+    },
+    "papers": {
+      "path": "catalog/papers.jsonl",
+      "description": "具体文献及版本；一个研究可能对应多条记录",
+      "study_key": "study_id",
+      "records": 55,
+      "included_pdf_count": 14,
+      "pdf_source_links": 52,
+      "verified_archive_fingerprints": 54
+    },
+    "fields": {
+      "path": "catalog/fields.jsonl",
+      "description": "完整研究字段目录；名称和覆盖量为元数据",
+      "key": [
+        "field_id"
+      ],
+      "study_key": "study_id",
+      "collections": {
+        "onet31": 418,
+        "isco_native": 453
+      }
+    },
+    "public_scores": {
+      "path": "data/research/fields.csv",
+      "description": "实际随仓的研究字段；table_path、field 与 key 为取值依据",
+      "key": [
+        "table_path",
+        "field"
+      ],
+      "tables": 27,
+      "studies": 15,
+      "table_field_records": 264,
+      "formal_studies": 14,
+      "supplemental_studies": 1,
+      "onet_soc_2019_tables": 7,
+      "onet_soc_2019_studies": 10
+    },
+    "official_tables": {
+      "path": "data/onet/table_fields.csv",
+      "description": "O*NET 31.0 发行版，table 和 field_position 组成主键，rows 为该表数据行数",
+      "tables": 45
+    },
+    "routes": {
+      "path": "catalog/crosswalks.jsonl",
+      "description": "通向 O*NET-SOC 2019 的路线与覆盖分母",
+      "key": [
+        "route_id"
+      ],
+      "records": 40,
+      "routes_with_included_candidates": 22
+    },
+    "steps": {
+      "path": "catalog/crosswalk-steps.jsonl",
+      "description": "各路线用到的步骤与原表方向",
+      "key": [
+        "id"
+      ],
+      "records": 39
+    },
+    "source_crosswalks": {
+      "path": "catalog/crosswalk-sources.csv",
+      "description": "按原表、方向及分层整理的职业对照条目",
+      "key": [
+        "id"
+      ],
+      "records": 51
+    },
+    "supplements": {
+      "path": "catalog/supplements.jsonl",
+      "description": "补充专题与统计，若表在仓内则给出 included_files",
+      "key": [
+        "supplement_id"
+      ],
+      "records": 16
+    }
+  },
+  "data": {
+    "onet_occupations": {
+      "path": "data/onet/occupation_data.csv",
+      "description": "O*NET-SOC 2019 职业主表",
+      "key": [
+        "O*NET-SOC Code"
+      ],
+      "rows": 1016
+    },
+    "onet_abilities": {
+      "path": "data/onet/abilities.csv",
+      "description": "原版能力表，含误差与质量标记",
+      "key": [
+        "O*NET-SOC Code",
+        "Element ID",
+        "Scale ID"
+      ],
+      "occupations": 910,
+      "abilities": 52,
+      "rows": 94640
+    },
+    "candidate_rows": {
+      "path": "data/crosswalks/candidates.csv",
+      "description": "按路线与来源码检索所有目标；空目标保留断路",
+      "lookup": [
+        "route_id",
+        "source_code"
+      ],
+      "rows": 103898
+    },
+    "us_labor": "docs/labor.md"
+  },
+  "tools": {
+    "offline_query": "scripts/query.py",
+    "fetch_verified_onet_release": "scripts/fetch_onet.py"
+  }
+}

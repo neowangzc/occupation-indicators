@@ -1,0 +1,1126 @@
+isco08,us_soc2010,official_part_marker,official_comment,source_title,target_title,isco_digits,excel_row
+0110,55-1011,*,,Commissioned armed forces officers,Air Crew Officers,4,8
+0110,55-1012,*,,Commissioned armed forces officers,Aircraft Launch and Recovery Officers,4,9
+0110,55-1013,*,,Commissioned armed forces officers,Armored Assault Vehicle Officers,4,10
+0110,55-1014,*,,Commissioned armed forces officers,Artillery and Missile Officers,4,11
+0110,55-1015,*,,Commissioned armed forces officers,Command and Control Center Officers,4,12
+0110,55-1016,*,,Commissioned armed forces officers,Infantry Officers,4,13
+0110,55-1017,*,,Commissioned armed forces officers,Special Forces Officers,4,14
+0110,55-1019,*,,Commissioned armed forces officers,"Military Officer Special and Tactical Operations Leaders, All Other",4,15
+0210,55-2011,*,,Non-commissioned armed forces officers,First-Line Supervisors of Air Crew Members,4,16
+0210,55-2012,*,,Non-commissioned armed forces officers,First-Line Supervisors of Weapons Specialists/Crew Members,4,17
+0210,55-2013,*,,Non-commissioned armed forces officers,First-Line Supervisors of All Other Tactical Operations Specialists,4,18
+0310,55-3011,*,,"Armed forces occupations, other ranks",Air Crew Members,4,19
+0310,55-3012,*,,"Armed forces occupations, other ranks",Aircraft Launch and Recovery Specialists,4,20
+0310,55-3013,*,,"Armed forces occupations, other ranks",Armored Assault Vehicle Crew Members,4,21
+0310,55-3014,*,,"Armed forces occupations, other ranks",Artillery and Missile Crew Members,4,22
+0310,55-3015,*,,"Armed forces occupations, other ranks",Command and Control Center Specialists,4,23
+0310,55-3016,*,,"Armed forces occupations, other ranks",Infantry,4,24
+0310,55-3017,*,,"Armed forces occupations, other ranks",Radar and Sonar Technicians,4,25
+0310,55-3018,*,,"Armed forces occupations, other ranks",Special Forces,4,26
+0310,55-3019,*,,"Armed forces occupations, other ranks","Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other",4,27
+1111,11-1031,,,Legislators,Legislators,4,28
+1112,11-1011,*,,Senior government officials,Chief Executives,4,29
+1112,11-1021,*,,Senior government officials,General and Operations Managers,4,30
+1112,11-9161,*,,Senior government officials,Emergency Management Directors,4,31
+1113,11-1011,*,,Traditional chiefs and heads of villages,Chief Executives,4,32
+1113,11-1031,*,,Traditional chiefs and heads of villages,Legislators,4,33
+1114,11-1021,*,,Senior officials of special-interest organizations,General and Operations Managers,4,34
+1114,11-2031,*,,Senior officials of special-interest organizations,Public Relations and Fundraising Managers,4,35
+1114,11-9199,*,,Senior officials of special-interest organizations,"Managers, All Other",4,36
+1120,11-1011,*,,Managing directors and chief executives,Chief Executives,4,37
+1120,11-1021,*,,Managing directors and chief executives,General and Operations Managers,4,38
+1211,11-3031,,,Finance managers,Financial Managers,4,39
+1212,11-3111,*,,Human resource managers,Compensation and Benefits Managers,4,40
+1212,11-3121,*,,Human resource managers,Human Resources Managers,4,41
+1212,11-3131,*,,Human resource managers,Training and Development Managers,4,42
+1213,11-9199,,,Policy and planning managers,"Managers, All Other",4,43
+1219,11-2031,*,,Business services and administration managers not elsewhere classified,Public Relations and Fundraising Managers,4,44
+1219,11-3011,*,,Business services and administration managers not elsewhere classified,Administrative Services Managers,4,45
+1219,11-3061,*,,Business services and administration managers not elsewhere classified,Purchasing Managers,4,46
+1219,11-9061,*,,Business services and administration managers not elsewhere classified,Funeral Service Managers,4,47
+1219,11-9131,*,,Business services and administration managers not elsewhere classified,Postmasters and Mail Superintendents,4,48
+1219,11-9199,*,,Business services and administration managers not elsewhere classified,"Managers, All Other",4,49
+1221,11-2021,*,,Sales and marketing managers,Marketing Managers,4,50
+1221,11-2022,*,,Sales and marketing managers,Sales Managers,4,51
+1222,11-2011,*,,Advertising and public relations managers,Advertising and Promotions Managers,4,52
+1222,11-2031,*,,Advertising and public relations managers,Public Relations and Fundraising Managers,4,53
+1223,11-9041,*,,Research and development managers,Architectural and Engineering Managers,4,54
+1223,11-9121,*,,Research and development managers,Natural Sciences Managers,4,55
+1311,11-9013,,,Agricultural and forestry production managers,"Farmers, Ranchers, and Other Agricultural Managers",4,56
+1312,11-9013,,,Aquaculture and fisheries production managers,"Farmers, Ranchers, and Other Agricultural Managers",4,57
+1321,11-3051,,,Manufacturing managers,Industrial Production Managers,4,58
+1322,11-9199,,,Mining managers,"Managers, All Other",4,59
+1323,11-9021,,,Construction managers,Construction Managers,4,60
+1324,11-3071,,,"Supply, distribution and related managers","Transportation, Storage, and Distribution Managers",4,61
+1330,11-3021,,,Information and communications technology service managers,Computer and Information Systems Managers,4,62
+1341,11-9031,,,Child care services managers,"Education Administrators, Preschool and Childcare Center/Program",4,63
+1342,11-9111,,,Health services managers,Medical and Health Services Managers,4,64
+1343,11-1021,*,,Aged care services managers,General and Operations Managers,4,65
+1343,11-9111,*,,Aged care services managers,Medical and Health Services Managers,4,66
+1344,11-9151,,,Social welfare managers,Social and Community Service Managers,4,67
+1345,11-9032,*,,Education managers,"Education Administrators, Elementary and Secondary School",4,68
+1345,11-9033,*,,Education managers,"Education Administrators, Postsecondary",4,69
+1345,11-9039,*,,Education managers,"Education Administrators, All Other",4,70
+1346,11-1021,*,,Financial and insurance services branch managers,General and Operations Managers,4,71
+1346,11-3031,*,,Financial and insurance services branch managers,Financial Managers,4,72
+1349,11-9199,,,Professional services managers not elsewhere classified,"Managers, All Other",4,73
+1411,11-9081,,,Hotel managers,Lodging Managers,4,74
+1412,11-9051,,,Restaurant managers,Food Service Managers,4,75
+1420,11-1021,,,Retail and wholesale trade managers,General and Operations Managers,4,76
+1431,11-9071,*,,"Sports, recreation and cultural centre managers",Gaming Managers,4,77
+1431,11-9199,*,,"Sports, recreation and cultural centre managers","Managers, All Other",4,78
+1439,11-9199,,,Services managers not elsewhere classified,"Managers, All Other",4,79
+211,19-2099,,matches to 3-digit ISCO,Physical and earth science professionals,"Physical Scientists, All Other",3,80
+2111,19-2011,*,,Physicists and astronomers,Astronomers,4,81
+2111,19-2012,*,,Physicists and astronomers,Physicists,4,82
+2112,19-2021,,,Meteorologists,Atmospheric and Space Scientists,4,83
+2113,19-2031,*,,Chemists,Chemists,4,84
+2113,19-2032,*,,Chemists,Materials Scientists,4,85
+2114,19-2042,*,,Geologists and geophysicists,"Geoscientists, Except Hydrologists and Geographers",4,86
+2114,19-2043,*,,Geologists and geophysicists,Hydrologist,4,87
+2120,15-2011,*,,"Mathematicians, actuaries and statisticians",Actuaries,4,88
+2120,15-2021,*,,"Mathematicians, actuaries and statisticians",Mathematicians,4,89
+2120,15-2031,*,,"Mathematicians, actuaries and statisticians",Operations Research Analysts,4,90
+2120,15-2041,*,,"Mathematicians, actuaries and statisticians",Statisticians,4,91
+2120,19-3022,*,,"Mathematicians, actuaries and statisticians",Survey Researchers,4,92
+2131,19-1011,*,,"Biologists, botanists, zoologists and related professionals",Animal Scientists,4,93
+2131,19-1012,*,recommended match 8/18/11,"Biologists, botanists, zoologists and related professionals",Food Scientists and Technologists,4,94
+2131,19-1013,*,,"Biologists, botanists, zoologists and related professionals",Soil and Plant Scientists,4,95
+2131,19-1021,*,,"Biologists, botanists, zoologists and related professionals",Biochemists and Biophysicists,4,96
+2131,19-1022,*,,"Biologists, botanists, zoologists and related professionals",Microbiologists,4,97
+2131,19-1023,*,,"Biologists, botanists, zoologists and related professionals",Zoologists and Wildlife Biologists,4,98
+2131,19-1029,*,,"Biologists, botanists, zoologists and related professionals","Biological Scientists, All Other",4,99
+2131,19-1041,*,,"Biologists, botanists, zoologists and related professionals",Epidemiologists,4,100
+2131,19-1042,*,,"Biologists, botanists, zoologists and related professionals","Medical Scientists, Except Epidemiologists",4,101
+2131,19-1099,*,,"Biologists, botanists, zoologists and related professionals","Life Scientists, All Other",4,102
+2132,19-1013,*,,"Farming, forestry and fisheries advisers",Soil and Plant Scientists,4,103
+2132,19-1032,*,,"Farming, forestry and fisheries advisers",Foresters,4,104
+2132,25-9021,*,,"Farming, forestry and fisheries advisers",Farm and Home Management Advisors,4,105
+2133,19-1031,*,,Environmental protection professionals,Conservation Scientists,4,106
+2133,19-2041,*,,Environmental protection professionals,"Environmental Scientists and Specialists, Including Health",4,107
+2141,17-2112,,,Industrial and production engineers,Industrial Engineers,4,108
+2142,17-2051,,,Civil engineers,Civil Engineers,4,109
+2143,17-2081,,,Environmental engineers,Environmental Engineers,4,110
+2144,17-2011,*,,Mechanical engineers,Aerospace Engineers,4,111
+2144,17-2021,*,,Mechanical engineers,Agricultural Engineers,4,112
+2144,17-2121,*,,Mechanical engineers,Marine Engineers and Naval Architects,4,113
+2144,17-2141,*,,Mechanical engineers,Mechanical Engineers,4,114
+2145,17-2041,,,Chemical engineers,Chemical Engineers,4,115
+2146,17-2131,*,,"Mining engineers, metallurgists and related professionals",Materials Engineers,4,116
+2146,17-2151,*,,"Mining engineers, metallurgists and related professionals","Mining and Geological Engineers, Including Mining Safety Engineers",4,117
+2146,17-2171,*,,"Mining engineers, metallurgists and related professionals",Petroleum Engineers,4,118
+2146,19-2032,*,,"Mining engineers, metallurgists and related professionals",Materials Scientists,4,119
+2149,17-2031,*,,Engineering professionals not elsewhere classified,Biomedical Engineers,4,120
+2149,17-2111,*,,Engineering professionals not elsewhere classified,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",4,121
+2149,17-2131,*,,Engineering professionals not elsewhere classified,Materials Engineers,4,122
+2149,17-2161,*,,Engineering professionals not elsewhere classified,Nuclear Engineers,4,123
+2149,17-2199,*,,Engineering professionals not elsewhere classified,"Engineers, All Other",4,124
+2151,17-2071,,,Electrical engineers,Electrical Engineers,4,125
+2152,17-2061,*,,Electronics engineers,Computer Hardware Engineers,4,126
+2152,17-2072,*,,Electronics engineers,"Electronics Engineers, Except Computer",4,127
+2153,17-2072,,,Telecommunications engineers,"Electronics Engineers, Except Computer",4,128
+2161,17-1011,,,Building architects,"Architects, Except Landscape and Naval",4,129
+2162,17-1012,,,Landscape architects,Landscape Architects,4,130
+2163,27-1021,*,,Product and garment designers,Commercial and Industrial Designers,4,131
+2163,27-1022,*,,Product and garment designers,Fashion Designers,4,132
+2163,27-1029,*,,Product and garment designers,"Designers, All Other",4,133
+2164,19-3051,,,Town and traffic planners,Urban and Regional Planners,4,134
+2165,17-1021,*,,Cartographers and surveyors,Cartographers and Photogrammetrists,4,135
+2165,17-1022,*,,Cartographers and surveyors,Surveyors,4,136
+2166,27-1014,*,,Graphic and multimedia designers,Multimedia Artists and Animators,4,137
+2166,27-1024,*,,Graphic and multimedia designers,Graphic Designers,4,138
+2211,29-1062,*,,Generalist medical practitioners,Family and General Practitioners,4,139
+2211,29-1063,*,,Generalist medical practitioners,"Internists, General",4,140
+2211,29-1065,*,,Generalist medical practitioners,"Pediatricians, General",4,141
+2211,29-1069,*,,Generalist medical practitioners,"Physicians and Surgeons, All Other",4,142
+2212,29-1061,*,,Specialist medical practitioners,Anesthesiologists,4,143
+2212,29-1064,*,,Specialist medical practitioners,Obstetricians and Gynecologists,4,144
+2212,29-1066,*,,Specialist medical practitioners,Psychiatrists,4,145
+2212,29-1067,*,,Specialist medical practitioners,Surgeons,4,146
+2212,29-1069,*,,Specialist medical practitioners,"Physicians and Surgeons, All Other",4,147
+2221,29-1141,*,,Nursing professionals,Registered Nurses,4,148
+2221,29-1151,*,,Nursing professionals,Nurse Anesthetists,4,149
+2221,29-1171,*,,Nursing professionals,Nurse Practitioners,4,150
+2222,29-1161,,,Midwifery professionals,Nurse Midwives,4,151
+2230,29-1199,,,Traditional and complementary medicine professionals,"Health Diagnosing and Treating Practitioners, All Other",4,152
+2240,29-1071,,,Paramedical practitioners,Physician Assistants,4,153
+2250,29-1131,,,Veterinarians,Veterinarians,4,154
+2261,29-1021,*,,Dentists,"Dentists, General",4,155
+2261,29-1022,*,,Dentists,Oral and Maxillofacial Surgeons,4,156
+2261,29-1023,*,,Dentists,Orthodontists,4,157
+2261,29-1024,*,,Dentists,Prosthodontists,4,158
+2261,29-1029,*,,Dentists,"Dentists, All Other Specialists",4,159
+2262,29-1051,,,Pharmacists,Pharmacists,4,160
+2263,21-1091,*,,Environmental and occupational health and hygiene professionals,Health Educators,4,161
+2263,29-9011,*,,Environmental and occupational health and hygiene professionals,Occupational Health and Safety Specialists,4,162
+2264,29-1123,*,,Physiotherapists,Physical Therapists,4,163
+2264,29-1128,*,recommended match 8/18/11,Physiotherapists,Exercise Physiologists,4,164
+2265,29-1031,,,Dieticians and nutritionists,Dietitians and Nutritionists,4,165
+2266,29-1127,*,,Audiologists and speech therapists,Speech-Language Pathologists,4,166
+2266,29-1181,*,,Audiologists and speech therapists,Audiologists,4,167
+2267,29-1041,,,Optometrists and ophthalmic opticians,Optometrists,4,168
+2269,29-1011,*,,Health professionals not elsewhere classified,Chiropractors,4,169
+2269,29-1081,*,,Health professionals not elsewhere classified,Podiatrists,4,170
+2269,29-1122,*,,Health professionals not elsewhere classified,Occupational Therapists,4,171
+2269,29-1125,*,,Health professionals not elsewhere classified,Recreational Therapists,4,172
+2269,29-1129,*,,Health professionals not elsewhere classified,"Therapists, All Other",4,173
+2269,29-1199,*,,Health professionals not elsewhere classified,"Health Diagnosing and Treating Practitioners, All Other",4,174
+2269,29-9092,*,,Health professionals not elsewhere classified,Genetic Counselors,4,175
+2310,25-1011,*,,University and higher education teachers,"Business Teachers, Postsecondary",4,176
+2310,25-1021,*,,University and higher education teachers,"Computer Science Teachers, Postsecondary",4,177
+2310,25-1022,*,,University and higher education teachers,"Mathematical Science Teachers, Postsecondary",4,178
+2310,25-1031,*,,University and higher education teachers,"Architecture Teachers, Postsecondary",4,179
+2310,25-1032,*,,University and higher education teachers,"Engineering Teachers, Postsecondary",4,180
+2310,25-1041,*,,University and higher education teachers,"Agricultural Sciences Teachers, Postsecondary",4,181
+2310,25-1042,*,,University and higher education teachers,"Biological Science Teachers, Postsecondary",4,182
+2310,25-1043,*,,University and higher education teachers,"Forestry and Conservation Science Teachers, Postsecondary",4,183
+2310,25-1051,*,,University and higher education teachers,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",4,184
+2310,25-1052,*,,University and higher education teachers,"Chemistry Teachers, Postsecondary",4,185
+2310,25-1053,*,,University and higher education teachers,"Environmental Science Teachers, Postsecondary",4,186
+2310,25-1054,*,,University and higher education teachers,"Physics Teachers, Postsecondary",4,187
+2310,25-1061,*,,University and higher education teachers,"Anthropology and Archeology Teachers, Postsecondary",4,188
+2310,25-1062,*,,University and higher education teachers,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",4,189
+2310,25-1063,*,,University and higher education teachers,"Economics Teachers, Postsecondary",4,190
+2310,25-1064,*,,University and higher education teachers,"Geography Teachers, Postsecondary",4,191
+2310,25-1065,*,,University and higher education teachers,"Political Science Teachers, Postsecondary",4,192
+2310,25-1066,*,,University and higher education teachers,"Psychology Teachers, Postsecondary",4,193
+2310,25-1067,*,,University and higher education teachers,"Sociology Teachers, Postsecondary",4,194
+2310,25-1069,*,,University and higher education teachers,"Social Sciences Teachers, Postsecondary, All Other",4,195
+2310,25-1071,*,,University and higher education teachers,"Health Specialties Teachers, Postsecondary",4,196
+2310,25-1072,*,,University and higher education teachers,"Nursing Instructors and Teachers, Postsecondary",4,197
+2310,25-1081,*,,University and higher education teachers,"Education Teachers, Postsecondary",4,198
+2310,25-1082,*,,University and higher education teachers,"Library Science Teachers, Postsecondary",4,199
+2310,25-1111,*,,University and higher education teachers,"Criminal Justice and Law Enforcement Teachers, Postsecondary",4,200
+2310,25-1112,*,,University and higher education teachers,"Law Teachers, Postsecondary",4,201
+2310,25-1113,*,,University and higher education teachers,"Social Work Teachers, Postsecondary",4,202
+2310,25-1121,*,,University and higher education teachers,"Art, Drama, and Music Teachers, Postsecondary",4,203
+2310,25-1122,*,,University and higher education teachers,"Communications Teachers, Postsecondary",4,204
+2310,25-1123,*,,University and higher education teachers,"English Language and Literature Teachers, Postsecondary",4,205
+2310,25-1124,*,,University and higher education teachers,"Foreign Language and Literature Teachers, Postsecondary",4,206
+2310,25-1125,*,,University and higher education teachers,"History Teachers, Postsecondary",4,207
+2310,25-1126,*,,University and higher education teachers,"Philosophy and Religion Teachers, Postsecondary",4,208
+2310,25-1191,*,,University and higher education teachers,Graduate Teaching Assistants,4,209
+2310,25-1192,*,,University and higher education teachers,"Home Economics Teachers, Postsecondary",4,210
+2310,25-1193,*,,University and higher education teachers,"Recreation and Fitness Studies Teachers, Postsecondary",4,211
+2310,25-1199,*,,University and higher education teachers,"Postsecondary Teachers, All Other",4,212
+2320,25-1194,*,,Vocational education teachers,"Vocational Education Teachers, Postsecondary",4,213
+2320,25-2023,*,,Vocational education teachers,"Career/Technical Education Teachers, Middle School",4,214
+2320,25-2032,*,,Vocational education teachers,"Career/Technical Education Teachers, Secondary School",4,215
+2330,25-2031,,,Secondary education teachers,"Secondary School Teachers, Except Special and Career/Technical Education",4,216
+2341,25-2021,*,,Primary school teachers,"Elementary School Teachers, Except Special Education",4,217
+2341,25-2022,*,,Primary school teachers,"Middle School Teachers, Except Special and Career/Technical Education",4,218
+2342,25-2011,*,,Early childhood educators,"Preschool Teachers, Except Special Education",4,219
+2342,25-2012,*,,Early childhood educators,"Kindergarten Teachers, Except Special Education",4,220
+2351,25-9031,,,Education methods specialists,Instructional Coordinators,4,221
+2352,25-2051,*,,Special needs teachers,"Special Education Teachers, Preschool",4,222
+2352,25-2052,*,,Special needs teachers,"Special Education Teachers, Kindergarten and Elementary School",4,223
+2352,25-2053,*,,Special needs teachers,"Special Education Teachers, Middle School",4,224
+2352,25-2054,*,,Special needs teachers,"Special Education Teachers, Secondary School",4,225
+2352,25-2059,*,,Special needs teachers,"Special Education Teachers, All Other",4,226
+2353,25-3011,*,,Other language teachers,Adult Basic and Secondary Education and Literacy Teachers and Instructors,4,227
+2353,25-3021,*,,Other language teachers,Self-Enrichment Education Teachers,4,228
+2353,25-3099,*,,Other language teachers,"Teachers and Instructors, All Other",4,229
+2354,25-3021,,,Other music teachers,Self-Enrichment Education Teachers,4,230
+2355,25-3021,*,,Other arts teachers,Self-Enrichment Education Teachers,4,231
+2355,25-3099,*,,Other arts teachers,"Teachers and Instructors, All Other",4,232
+2356,13-1151,,,Information technology trainers,Training and Development Specialists,4,233
+2359,21-1012,*,,Teaching professionals not elsewhere classified,"Educational, Guidance, School, and Vocational Counselors",4,234
+2359,25-3099,*,,Teaching professionals not elsewhere classified,"Teachers and Instructors, All Other",4,235
+2359,25-9099,*,,Teaching professionals not elsewhere classified,"Education, Training, and Library Workers, All Other",4,236
+2411,13-2011,*,,Accountants,Accountants and Auditors,4,237
+2411,13-2031,*,,Accountants,Budget Analysts,4,238
+2411,13-2082,*,,Accountants,Tax Preparers,4,239
+2412,13-2051,*,,Financial and investment advisers,Financial Analysts,4,240
+2412,13-2052,*,,Financial and investment advisers,Personal Financial Advisors,4,241
+2413,13-2041,*,,Financial analysts,Credit Analysts,4,242
+2413,13-2051,*,,Financial analysts,Financial Analysts,4,243
+2413,13-2061,*,,Financial analysts,Financial Examiners,4,244
+2421,13-1081,*,,Management and organization analysts,Logisticians,4,245
+2421,13-1111,*,,Management and organization analysts,Management Analysts,4,246
+2422,13-1199,,,Policy administration professionals,"Business Operations Specialists, All Other",4,247
+2423,13-1071,*,,Personnel and careers professionals,Human Resources Specialists,4,248
+2423,13-1075,*,,Personnel and careers professionals,Labor Relations Specialists,4,249
+2423,13-1141,*,,Personnel and careers professionals,"Compensation, Benefits, and Job Analysis Specialists",4,250
+2423,21-1012,*,,Personnel and careers professionals,"Educational, Guidance, School, and Vocational Counselors",4,251
+2424,13-1151,,,Training and staff development professionals,Training and Development Specialists,4,252
+2431,13-1161,*,,Advertising and marketing professionals,Market Research Analysts and Marketing Specialists,4,253
+2431,27-3043,*,,Advertising and marketing professionals,Writers and Authors,4,254
+2432,27-3031,,,Public relations professionals,Public Relations Specialists,4,255
+2433,41-1012,*,,Technical and medical sales professionals (excluding ICT),First-Line Supervisors of Non-Retail Sales Workers,4,256
+2433,41-4011,*,,Technical and medical sales professionals (excluding ICT),"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",4,257
+2434,41-1012,*,,Information and communications technology sales professionals,First-Line Supervisors of Non-Retail Sales Workers,4,258
+2434,41-4011,*,,Information and communications technology sales professionals,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",4,259
+2434,41-9031,*,,Information and communications technology sales professionals,Sales Engineers,4,260
+2511,15-1111,*,,Systems analysts,Computer and Information Research Scientists,4,261
+2511,15-1121,*,,Systems analysts,Computer Systems Analysts,4,262
+2512,15-1132,*,,Software developers,"Software Developers, Applications",4,263
+2512,15-1133,*,,Software developers,"Software Developers, Systems Software",4,264
+2513,15-1134,,,Web and multimedia developers,Web Developers,4,265
+2514,15-1131,,,Applications programmers,Computer Programmers,4,266
+2519,15-1199,,,Software and applications developers and analysts not elsewhere classified,"Computer Occupations, All Other",4,267
+2521,15-1141,,,Database designers and administrators,Database Administrators,4,268
+2522,15-1142,,,Systems administrators,Network and Computer Systems Administrators,4,269
+2523,15-1143,,,Computer network professionals,Computer Network Architects,4,270
+2529,15-1122,*,,Database and network professionals not elsewhere classified,Information Security Analysts,4,271
+2529,15-1199,*,,Database and network professionals not elsewhere classified,"Computer Occupations, All Other",4,272
+2611,23-1011,,,Lawyers,Lawyers,4,273
+2612,23-1021,*,,Judges,"Administrative Law Judges, Adjudicators, and Hearing Officers",4,274
+2612,23-1023,*,,Judges,"Judges, Magistrate Judges, and Magistrates",4,275
+2619,23-1022,,,Legal professionals not elsewhere classified,"Arbitrators, Mediators, and Conciliators",4,276
+2621,25-4011,*,,Archivists and curators,Archivists,4,277
+2621,25-4012,*,,Archivists and curators,Curators,4,278
+2622,25-4021,*,,Librarians and related information professionals,Librarians,4,279
+2622,25-9011,*,,Librarians and related information professionals,Audio-Visual and Multimedia Collections Specialists,4,280
+2631,19-3011,,,Economists,Economists,4,281
+2632,19-3041,*,,"Sociologists, anthropologists and related professionals",Sociologists,4,282
+2632,19-3091,*,,"Sociologists, anthropologists and related professionals",Anthropologists and Archeologists,4,283
+2632,19-3092,*,,"Sociologists, anthropologists and related professionals",Geographers,4,284
+2633,19-3093,*,,"Philosophers, historians and political scientists",Historians,4,285
+2633,19-3094,*,,"Philosophers, historians and political scientists",Political Scientists,4,286
+2633,19-3099,*,,"Philosophers, historians and political scientists","Social Scientists and Related Workers, All Other",4,287
+2634,19-3031,*,,Psychologists,"Clinical, Counseling, and School Psychologists",4,288
+2634,19-3032,*,,Psychologists,Industrial-Organizational Psychologists,4,289
+2634,19-3039,*,,Psychologists,"Psychologists, All Other",4,290
+2635,21-1011,*,,Social work and counselling professionals,Substance Abuse and Behavioral Disorder Counselors,4,291
+2635,21-1013,*,,Social work and counselling professionals,Marriage and Family Therapists,4,292
+2635,21-1014,*,,Social work and counselling professionals,Mental Health Counselors,4,293
+2635,21-1015,*,,Social work and counselling professionals,Rehabilitation Counselors,4,294
+2635,21-1019,*,,Social work and counselling professionals,"Counselors, All Other",4,295
+2635,21-1021,*,,Social work and counselling professionals,"Child, Family, and School Social Workers",4,296
+2635,21-1022,*,,Social work and counselling professionals,Healthcare Social Workers,4,297
+2635,21-1023,*,,Social work and counselling professionals,Mental Health and Substance Abuse Social Workers,4,298
+2635,21-1029,*,,Social work and counselling professionals,"Social Workers, All Other",4,299
+2635,21-1092,*,,Social work and counselling professionals,Probation Officers and Correctional Treatment Specialists,4,300
+2635,21-1099,*,,Social work and counselling professionals,"Community and Social Service Specialists, All Other",4,301
+2636,21-2011,*,,Religious professionals,Clergy,4,302
+2636,21-2021,*,,Religious professionals,"Directors, Religious Activities and Education",4,303
+2641,27-3041,*,,Authors and related writers,Editors,4,304
+2641,27-3042,*,,Authors and related writers,Technical Writers,4,305
+2641,27-3043,*,,Authors and related writers,Writers and Authors,4,306
+2642,27-3022,*,,Journalists,Reporters and Correspondents,4,307
+2642,27-3041,*,,Journalists,Editors,4,308
+2643,19-3099,*,,"Translators, interpreters and other linguists","Social Scientists and Related Workers, All Other",4,309
+2643,27-3091,*,,"Translators, interpreters and other linguists",Interpreters and Translators,4,310
+2651,27-1012,*,,Visual artists,Craft Artists,4,311
+2651,27-1013,*,,Visual artists,"Fine Artists, Including Painters, Sculptors, and Illustrators",4,312
+2652,27-2041,*,,"Musicians, singers and composers",Music Directors and Composers,4,313
+2652,27-2042,*,,"Musicians, singers and composers",Musicians and Singers,4,314
+2653,27-2031,*,,Dancers and choreographers,Dancers,4,315
+2653,27-2032,*,,Dancers and choreographers,Choreographers,4,316
+2654,27-1011,*,,"Film, stage and related directors and producers",Art Directors,4,317
+2654,27-2012,*,,"Film, stage and related directors and producers",Producers and Directors,4,318
+2654,27-4032,*,,"Film, stage and related directors and producers",Film and Video Editors,4,319
+2655,27-2011,,,Actors,Actors,4,320
+2656,27-3011,*,,"Announcers on radio, television and other media",Radio and Television Announcers,4,321
+2656,27-3012,*,,"Announcers on radio, television and other media",Public Address System and Other Announcers,4,322
+2656,27-3021,*,,"Announcers on radio, television and other media",Broadcast News Analysts,4,323
+2659,27-2099,,,Creative and performing artists not elsewhere classified,"Entertainers and Performers, Sports and Related Workers, All Other",4,324
+3111,19-4031,*,,Chemical and physical science technicians,Chemical Technicians,4,325
+3111,19-4041,*,,Chemical and physical science technicians,Geological and Petroleum Technicians,4,326
+3111,19-4099,*,,Chemical and physical science technicians,"Life, Physical, and Social Science Technicians, All Other",4,327
+3112,17-3022,*,,Civil engineering technicians,Civil Engineering Technicians,4,328
+3112,17-3031,*,,Civil engineering technicians,Surveying and Mapping Technicians,4,329
+3112,33-1021,*,,Civil engineering technicians,First-Line Supervisors of Fire Fighting and Prevention Workers,4,330
+3112,33-2021,*,,Civil engineering technicians,Fire Inspectors and Investigators,4,331
+3112,47-4011,*,,Civil engineering technicians,Construction and Building Inspectors,4,332
+3113,17-3023,*,,Electrical engineering technicians,Electrical and Electronics Engineering Technicians,4,333
+3113,17-3024,*,,Electrical engineering technicians,Electro-Mechanical Technicians,4,334
+3114,17-3023,,,Electronics engineering technicians,Electrical and Electronics Engineering Technicians,4,335
+3115,17-3021,*,,Mechanical engineering technicians,Aerospace Engineering and Operations Technicians,4,336
+3115,17-3024,*,,Mechanical engineering technicians,Electro-Mechanical Technicians,4,337
+3115,17-3027,*,,Mechanical engineering technicians,Mechanical Engineering Technicians,4,338
+3115,17-3029,*,,Mechanical engineering technicians,"Engineering Technicians, Except Drafters, All Other",4,339
+3116,17-3029,,,Chemical engineering technicians,"Engineering Technicians, Except Drafters, All Other",4,340
+3117,17-3029,*,,Mining and metallurgical technicians,"Engineering Technicians, Except Drafters, All Other",4,341
+3117,19-4041,*,,Mining and metallurgical technicians,Geological and Petroleum Technicians,4,342
+3118,17-3011,*,,Draughtspersons,Architectural and Civil Drafters,4,343
+3118,17-3012,*,,Draughtspersons,Electrical and Electronics Drafters,4,344
+3118,17-3013,*,,Draughtspersons,Mechanical Drafters,4,345
+3118,17-3019,*,,Draughtspersons,"Drafters, All Other",4,346
+3118,27-1013,*,,Draughtspersons,"Fine Artists, Including Painters, Sculptors, and Illustrators",4,347
+3119,17-3025,*,,Physical and engineering science technicians not elsewhere classified,Environmental Engineering Technicians,4,348
+3119,17-3026,*,,Physical and engineering science technicians not elsewhere classified,Industrial Engineering Technicians,4,349
+3119,17-3029,*,,Physical and engineering science technicians not elsewhere classified,"Engineering Technicians, Except Drafters, All Other",4,350
+3119,19-4051,*,,Physical and engineering science technicians not elsewhere classified,Nuclear Technicians,4,351
+3119,19-4092,*,,Physical and engineering science technicians not elsewhere classified,Forensic Science Technicians,4,352
+3119,19-4099,*,,Physical and engineering science technicians not elsewhere classified,"Life, Physical, and Social Science Technicians, All Other",4,353
+3119,33-1021,*,,Physical and engineering science technicians not elsewhere classified,First-Line Supervisors of Fire Fighting and Prevention Workers,4,354
+3119,33-2021,*,,Physical and engineering science technicians not elsewhere classified,Fire Inspectors and Investigators,4,355
+3119,33-2022,*,,Physical and engineering science technicians not elsewhere classified,Forest Fire Inspectors and Prevention Specialists,4,356
+3119,53-6041,*,,Physical and engineering science technicians not elsewhere classified,Traffic Technicians,4,357
+3121,47-1011,,,Mining supervisors,First-Line Supervisors of Construction Trades and Extraction Workers,4,358
+3122,51-1011,,,Manufacturing supervisors,First-Line Supervisors of Production and Operating Workers,4,359
+3123,47-1011,,,Construction supervisors,First-Line Supervisors of Construction Trades and Extraction Workers,4,360
+3131,51-1011,*,"For all occupations in ISCO 313, supervisors match to occupations supervised",Power production plant operators,First-Line Supervisors of Production and Operating Workers,4,361
+3131,51-8011,*,,Power production plant operators,Nuclear Power Reactor Operators,4,362
+3131,51-8012,*,,Power production plant operators,Power Distributors and Dispatchers,4,363
+3131,51-8013,*,,Power production plant operators,Power Plant Operators,4,364
+3132,51-1011,*,,Incinerator and water treatment plant operators,First-Line Supervisors of Production and Operating Workers,4,365
+3132,51-8031,*,,Incinerator and water treatment plant operators,Water and Wastewater Treatment Plant and System Operators,4,366
+3132,51-8099,*,,Incinerator and water treatment plant operators,"Plant and System Operators, All Other",4,367
+3132,53-7072,*,,Incinerator and water treatment plant operators,"Pump Operators, Except Wellhead Pumpers",4,368
+3133,51-8091,,,Chemical processing plant controllers,Chemical Plant and System Operators,4,369
+3134,51-8092,*,,Petroleum and natural gas refining plant operators,Gas Plant Operators,4,370
+3134,51-8093,*,,Petroleum and natural gas refining plant operators,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",4,371
+3134,53-7071,*,,Petroleum and natural gas refining plant operators,Gas Compressor and Gas Pumping Station Operators,4,372
+3134,53-7072,*,,Petroleum and natural gas refining plant operators,"Pump Operators, Except Wellhead Pumpers",4,373
+3135,51-4051,,,Metal production process controllers,Metal-Refining Furnace Operators and Tenders,4,374
+3139,51-4012,,,Process control technicians not elsewhere classified,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",4,375
+3141,19-4021,*,,Life science technicians (excluding medical),Biological Technicians,4,376
+3141,19-4091,*,,Life science technicians (excluding medical),"Environmental Science and Protection Technicians, Including Health",4,377
+3142,19-4011,,,Agricultural technicians,Agricultural and Food Science Technicians,4,378
+3143,19-4093,,,Forestry technicians,Forest and Conservation Technicians,4,379
+315,53-2022,,matches to 3-digit ISCO,Ship and aircraft controllers and technicians,Airfield Operations Specialists,3,380
+3151,53-1031,*,,Ships' engineers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,381
+3151,53-5031,*,,Ships' engineers,Ship Engineers,4,382
+3152,53-1031,*,,Ships' deck officers and pilots,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,383
+3152,53-5021,*,,Ships' deck officers and pilots,"Captains, Mates, and Pilots of Water Vessels",4,384
+3153,53-1031,*,,Aircraft pilots and related associate professionals,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,385
+3153,53-2011,*,,Aircraft pilots and related associate professionals,"Airline Pilots, Copilots, and Flight Engineers",4,386
+3153,53-2012,*,,Aircraft pilots and related associate professionals,Commercial Pilots,4,387
+3154,53-1031,*,,Air traffic controllers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,388
+3154,53-2021,*,,Air traffic controllers,Air Traffic Controllers,4,389
+3155,17-3023,,,Air traffic safety electronics technicians,Electrical and Electronics Engineering Technicians,4,390
+3211,29-1124,*,,Medical imaging and therapeutic equipment technicians,Radiation Therapists,4,391
+3211,29-2032,*,,Medical imaging and therapeutic equipment technicians,Diagnostic Medical Sonographers,4,392
+3211,29-2033,*,,Medical imaging and therapeutic equipment technicians,Nuclear Medicine Technologists,4,393
+3211,29-2034,*,,Medical imaging and therapeutic equipment technicians,Radiologic Technologists,4,394
+3211,29-2035,*,,Medical imaging and therapeutic equipment technicians,Magnetic Resonance Imaging Technologists,4,395
+3212,29-2011,*,,Medical and pathology laboratory technicians,Medical and Clinical Laboratory Technologists,4,396
+3212,29-2012,*,,Medical and pathology laboratory technicians,Medical and Clinical Laboratory Technicians,4,397
+3213,29-2052,,,Pharmaceutical technicians and assistants,Pharmacy Technicians,4,398
+3214,29-2091,*,,Medical and dental prosthetic technicians,Orthotists and Prosthetists,4,399
+3214,29-2092,*,,Medical and dental prosthetic technicians,Hearing Aid Specialists,4,400
+3214,51-9081,*,,Medical and dental prosthetic technicians,Dental Laboratory Technicians,4,401
+3214,51-9082,*,,Medical and dental prosthetic technicians,Medical Appliance Technicians,4,402
+3221,29-2061,,,Nursing associate professionals,Licensed Practical and Licensed Vocational Nurses,4,403
+3222,29-9099,,,Midwifery associate professionals,"Healthcare Practitioners and Technical Workers, All Other",4,404
+3230,29-9099,,,Traditional and complementary medicine associate professionals,"Healthcare Practitioners and Technical Workers, All Other",4,405
+3240,29-2056,*,,Veterinary technicians and assistants,Veterinary Technologists and Technicians,4,406
+3240,31-9096,*,,Veterinary technicians and assistants,Veterinary Assistants and Laboratory Animal Caretakers,4,407
+3251,29-2021,*,,Dental assistants and therapists,Dental Hygienists,4,408
+3251,31-9091,*,,Dental assistants and therapists,Dental Assistants,4,409
+3252,29-2071,,,Medical records and health information technicians,Medical Records and Health Information Technicians,4,410
+3253,21-1094,,,Community health workers,Community Health Workers,4,411
+3254,29-2081,,,Dispensing opticians,"Opticians, Dispensing",4,412
+3255,29-1199,*,,Physiotherapy technicians and assistants,"Health Diagnosing and Treating Practitioners, All Other",4,413
+3255,31-2021,*,,Physiotherapy technicians and assistants,Physical Therapist Assistants,4,414
+3255,31-9011,*,,Physiotherapy technicians and assistants,Massage Therapists,4,415
+3256,29-2057,*,,Medical assistants,Ophthalmic Medical Technicians,4,416
+3256,31-9092,*,,Medical assistants,Medical Assistants,4,417
+3257,29-9012,*,,Environmental and occupational health inspectors and associates,Occupational Health and Safety Technicians,4,418
+3257,45-2011,*,,Environmental and occupational health inspectors and associates,Agricultural Inspectors,4,419
+3257,53-1031,*,,Environmental and occupational health inspectors and associates,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,420
+3257,53-6051,*,,Environmental and occupational health inspectors and associates,Transportation Inspectors,4,421
+3258,29-2041,,,Ambulance workers,Emergency Medical Technicians and Paramedics,4,422
+3259,29-1126,*,,Health associate professionals not elsewhere classified,Respiratory Therapists,4,423
+3259,29-2031,*,,Health associate professionals not elsewhere classified,Cardiovascular Technologists and Technicians,4,424
+3259,29-2051,*,,Health associate professionals not elsewhere classified,Dietetic Technicians,4,425
+3259,29-2053,*,,Health associate professionals not elsewhere classified,Psychiatric Technicians,4,426
+3259,29-2054,*,,Health associate professionals not elsewhere classified,Respiratory Therapy Technicians,4,427
+3259,29-2055,*,,Health associate professionals not elsewhere classified,Surgical Technologists,4,428
+3259,29-2099,*,,Health associate professionals not elsewhere classified,"Health Technologists and Technicians, All Other",4,429
+3259,29-9099,*,,Health associate professionals not elsewhere classified,"Healthcare Practitioners and Technical Workers, All Other",4,430
+3259,31-2011,*,,Health associate professionals not elsewhere classified,Occupational Therapy Assistants,4,431
+3259,31-9099,*,,Health associate professionals not elsewhere classified,"Healthcare Support Workers, All Other",4,432
+3311,41-1012,*,,Securities and finance dealers and brokers,First-Line Supervisors of Non-Retail Sales Workers,4,433
+3311,41-3031,*,,Securities and finance dealers and brokers,"Securities, Commodities, and Financial Services Sales Agents",4,434
+3312,13-2071,*,,Credit and loans officers,Credit Counselors,4,435
+3312,13-2072,*,,Credit and loans officers,Loan Officers,4,436
+3313,43-3031,,,Accounting associate professionals,"Bookkeeping, Accounting, and Auditing Clerks",4,437
+3314,15-2091,*,,"Statistical, mathematical and related associate professionals",Mathematical Technicians,4,438
+3314,15-2099,*,,"Statistical, mathematical and related associate professionals","Mathematical Science Occupations, All Other",4,439
+3314,19-4061,*,,"Statistical, mathematical and related associate professionals",Social Science Research Assistants,4,440
+3314,43-9111,*,,"Statistical, mathematical and related associate professionals",Statistical Assistants,4,441
+3315,13-1031,*,,Valuers and loss assessors,"Claims Adjusters, Examiners, and Investigators",4,442
+3315,13-1032,*,,Valuers and loss assessors,"Insurance Appraisers, Auto Damage",4,443
+3315,13-2021,*,,Valuers and loss assessors,Appraisers and Assessors of Real Estate,4,444
+3321,13-2053,*,,Insurance representatives,Insurance Underwriters,4,445
+3321,41-1012,*,,Insurance representatives,First-Line Supervisors of Non-Retail Sales Workers,4,446
+3321,41-3021,*,,Insurance representatives,Insurance Sales Agents,4,447
+3322,41-1012,*,,Commercial sales representatives,First-Line Supervisors of Non-Retail Sales Workers,4,448
+3322,41-3099,*,,Commercial sales representatives,"Sales Representatives, Services, All Other",4,449
+3322,41-4011,*,,Commercial sales representatives,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",4,450
+3322,41-4012,*,,Commercial sales representatives,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",4,451
+3323,13-1021,*,,Buyers,"Buyers and Purchasing Agents, Farm Products",4,452
+3323,13-1022,*,,Buyers,"Wholesale and Retail Buyers, Except Farm Products",4,453
+3323,13-1023,*,,Buyers,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",4,454
+3324,41-1012,*,,Trade brokers,First-Line Supervisors of Non-Retail Sales Workers,4,455
+3324,41-3031,*,,Trade brokers,"Securities, Commodities, and Financial Services Sales Agents",4,456
+3324,43-5011,*,,Trade brokers,Cargo and Freight Agents,4,457
+3331,43-5011,*,,Clearing and forwarding agents,Cargo and Freight Agents,4,458
+3331,43-5071,*,,Clearing and forwarding agents,"Shipping, Receiving, and Traffic Clerks",4,459
+3332,13-1121,,,Conference and event planners,"Meeting, Convention, and Event Planners",4,460
+3333,13-1071,*,,Employment agents and contractors,Human Resources Specialists,4,461
+3333,13-1074,*,,Employment agents and contractors,Farm Labor Contractors,4,462
+3334,11-9141,*,,Real estate agents and property managers,"Property, Real Estate, and Community Association Managers",4,463
+3334,41-1012,*,,Real estate agents and property managers,First-Line Supervisors of Non-Retail Sales Workers,4,464
+3334,41-9021,*,,Real estate agents and property managers,Real Estate Brokers,4,465
+3334,41-9022,*,,Real estate agents and property managers,Real Estate Sales Agents,4,466
+3339,13-1011,*,,Business services agents not elsewhere classified,"Agents and Business Managers of Artists, Performers, and Athletes",4,467
+3339,13-1051,*,,Business services agents not elsewhere classified,Cost Estimators,4,468
+3339,13-1199,*,,Business services agents not elsewhere classified,"Business Operations Specialists, All Other",4,469
+3339,13-2099,*,,Business services agents not elsewhere classified,"Financial Specialists, All Other",4,470
+3339,41-1012,*,,Business services agents not elsewhere classified,First-Line Supervisors of Non-Retail Sales Workers,4,471
+3339,41-3011,*,,Business services agents not elsewhere classified,Advertising Sales Agents,4,472
+3339,41-3041,*,,Business services agents not elsewhere classified,Travel Agents,4,473
+3339,41-9099,*,,Business services agents not elsewhere classified,"Sales and Related Workers, All Other",4,474
+3341,43-1011,,,Office supervisors,First-Line Supervisors of Office and Administrative Support Workers,4,475
+3342,43-6012,,,Legal secretaries,Legal Secretaries,4,476
+3343,23-2091,*,,Administrative and executive secretaries,Court Reporters,4,477
+3343,43-6011,*,,Administrative and executive secretaries,Executive Secretaries and Executive Administrative Assistants,4,478
+3344,31-9094,*,,Medical secretaries,Medical Transcriptionists,4,479
+3344,43-6013,*,,Medical secretaries,Medical Secretaries,4,480
+3351,13-1041,*,,Customs and border inspectors,Compliance Officers,4,481
+3351,33-1012,*,,Customs and border inspectors,First-Line Supervisors of Police and Detectives,4,482
+3351,33-3051,*,,Customs and border inspectors,Police and Sheriff's Patrol Officers,4,483
+3352,13-2081,,,Government tax and excise officials,"Tax Examiners and Collectors, and Revenue Agents",4,484
+3353,13-1041,*,,Government social benefits officials,Compliance Officers,4,485
+3353,43-4061,*,,Government social benefits officials,"Eligibility Interviewers, Government Programs",4,486
+3354,13-1041,*,,Government licensing officials,Compliance Officers,4,487
+3354,43-4031,*,,Government licensing officials,"Court, Municipal, and License Clerks",4,488
+3355,33-1012,*,,Police inspectors and detectives,First-Line Supervisors of Police and Detectives,4,489
+3355,33-3021,*,,Police inspectors and detectives,Detectives and Criminal Investigators,4,490
+3359,45-2011,,,Regulatory government associate professionals not elsewhere classified,Agricultural Inspectors,4,491
+3411,23-1012,*,,Legal and related associate professionals,Judicial Law Clerks,4,492
+3411,23-2011,*,,Legal and related associate professionals,Paralegals and Legal Assistants,4,493
+3411,23-2093,*,,Legal and related associate professionals,"Title Examiners, Abstractors, and Searchers",4,494
+3411,23-2099,*,,Legal and related associate professionals,"Legal Support Workers, All Other",4,495
+3411,33-3011,*,,Legal and related associate professionals,Bailiffs,4,496
+3411,33-9021,*,,Legal and related associate professionals,Private Detectives and Investigators,4,497
+3411,33-9031,*,,Legal and related associate professionals,Gaming Surveillance Officers and Gaming Investigators,4,498
+3412,21-1093,,,Social work associate professionals,Social and Human Service Assistants,4,499
+3413,21-2099,,,Religious associate professionals,"Religious Workers, All Other",4,500
+3421,27-2021,,,Athletes and sports players,Athletes and Sports Competitors,4,501
+3422,25-3021,*,,"Sports coaches, instructors and officials",Self-Enrichment Education Teachers,4,502
+3422,27-2022,*,,"Sports coaches, instructors and officials",Coaches and Scouts,4,503
+3422,27-2023,*,,"Sports coaches, instructors and officials","Umpires, Referees, and Other Sports Officials",4,504
+3423,25-3021,*,,Fitness and recreation instructors and program leaders,Self-Enrichment Education Teachers,4,505
+3423,29-9091,*,,Fitness and recreation instructors and program leaders,Athletic Trainers,4,506
+3423,39-1021,*,,Fitness and recreation instructors and program leaders,First-Line Supervisors of Personal Service Workers,4,507
+3423,39-9031,*,,Fitness and recreation instructors and program leaders,Fitness Trainers and Aerobics Instructors,4,508
+3431,27-4021,,,Photographers,Photographers,4,509
+3432,27-1025,*,,Interior designers and decorators,Interior Designers,4,510
+3432,27-1026,*,,Interior designers and decorators,Merchandise Displayers and Window Trimmers,4,511
+3432,27-1027,*,,Interior designers and decorators,Set and Exhibit Designers,4,512
+3433,25-4013,*,,"Gallery, museum and library technicians",Museum Technicians and Conservators,4,513
+3433,25-4031,*,,"Gallery, museum and library technicians",Library Technicians,4,514
+3433,27-1012,*,,"Gallery, museum and library technicians",Craft Artists,4,515
+3434,35-1011,*,,Chefs,Chefs and Head Cooks,4,516
+3434,35-1012,*,,Chefs,First-Line Supervisors of Food Preparation and Serving Workers,4,517
+3435,27-1019,*,,Other artistic and cultural associate professionals,"Artists and Related Workers, All Other",4,518
+3435,27-2099,*,,Other artistic and cultural associate professionals,"Entertainers and Performers, Sports and Related Workers, All Other",4,519
+3435,27-3099,*,,Other artistic and cultural associate professionals,"Media and Communication Workers, All Other",4,520
+3435,27-4099,*,,Other artistic and cultural associate professionals,"Media and Communication Equipment Workers, All Other",4,521
+3435,39-3092,*,,Other artistic and cultural associate professionals,Costume Attendants,4,522
+3435,39-3099,*,,Other artistic and cultural associate professionals,"Entertainment Attendants and Related Workers, All Other",4,523
+3511,43-9011,,,Information and communications technology operations technicians,Computer Operators,4,524
+3512,15-1151,,,Information and communications technology user support technicians,Computer User Support Specialists,4,525
+3513,15-1152,,,Computer network and systems technicians,Computer Network Support Specialists,4,526
+3514,15-1134,*,,Web technicians,Web Developers,4,527
+3514,15-1142,*,,Web technicians,Network and Computer Systems Administrators,4,528
+3521,27-4011,*,,Broadcasting and audio-visual technicians,Audio and Video Equipment Technicians,4,529
+3521,27-4012,*,,Broadcasting and audio-visual technicians,Broadcast Technicians,4,530
+3521,27-4013,*,,Broadcasting and audio-visual technicians,Radio Operators,4,531
+3521,27-4014,*,,Broadcasting and audio-visual technicians,Sound Engineering Technicians,4,532
+3521,27-4031,*,,Broadcasting and audio-visual technicians,"Camera Operators, Television, Video, and Motion Picture",4,533
+3521,27-4099,*,,Broadcasting and audio-visual technicians,"Media and Communication Equipment Workers, All Other",4,534
+3522,17-3023,,,Telecommunications engineering technicians,Electrical and Electronics Engineering Technicians,4,535
+4110,43-3061,*,,General office clerks,Procurement Clerks,4,536
+4110,43-9061,*,,General office clerks,"Office Clerks, General",4,537
+4120,43-6014,,,Secretaries (general),"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",4,538
+4131,43-9022,,,Typists and word processing operators,Word Processors and Typists,4,539
+4132,43-9021,,,Data entry clerks,Data Entry Keyers,4,540
+4211,43-3071,*,,Bank tellers and related clerks,Tellers,4,541
+4211,43-5051,*,,Bank tellers and related clerks,Postal Service Clerks,4,542
+4212,39-1011,*,,"Bookmakers, croupiers and related gaming workers",Gaming Supervisors,4,543
+4212,39-1012,*,,"Bookmakers, croupiers and related gaming workers",Slot Supervisors,4,544
+4212,39-3011,*,,"Bookmakers, croupiers and related gaming workers",Gaming Dealers,4,545
+4212,39-3012,*,,"Bookmakers, croupiers and related gaming workers",Gaming and Sports Book Writers and Runners,4,546
+4212,39-3019,*,,"Bookmakers, croupiers and related gaming workers","Gaming Service Workers, All Other",4,547
+4212,43-3041,*,,"Bookmakers, croupiers and related gaming workers",Gaming Cage Workers,4,548
+4213,41-9099,*,,Pawnbrokers and money-lenders,"Sales and Related Workers, All Other",4,549
+4213,43-3099,*,,Pawnbrokers and money-lenders,"Financial Clerks, All Other",4,550
+4214,13-1131,*,,Debt-collectors and related workers,Fundraisers,4,551
+4214,43-3011,*,,Debt-collectors and related workers,Bill and Account Collectors,4,552
+4221,41-1012,*,,Travel consultants and clerks,First-Line Supervisors of Non-Retail Sales Workers,4,553
+4221,41-3041,*,,Travel consultants and clerks,Travel Agents,4,554
+4221,43-4181,*,,Travel consultants and clerks,Reservation and Transportation Ticket Agents and Travel Clerks,4,555
+4222,43-4051,*,,Contact centre information clerks,Customer Service Representatives,4,556
+4222,43-4171,*,,Contact centre information clerks,Receptionists and Information Clerks,4,557
+4223,43-2011,*,,Telephone switchboard operators,"Switchboard Operators, Including Answering Service",4,558
+4223,43-2021,*,,Telephone switchboard operators,Telephone Operators,4,559
+4224,39-6012,*,,Hotel receptionists,Concierges,4,560
+4224,43-4081,*,,Hotel receptionists,"Hotel, Motel, and Resort Desk Clerks",4,561
+4225,43-4021,*,,Enquiry clerks,Correspondence Clerks,4,562
+4225,43-4171,*,,Enquiry clerks,Receptionists and Information Clerks,4,563
+4226,43-4171,,,Receptionists (general),Receptionists and Information Clerks,4,564
+4227,43-4111,,,Survey and market research interviewers,"Interviewers, Except Eligibility and Loan",4,565
+4229,43-2099,*,,Client information workers not elsewhere classified,"Communications Equipment Operators, All Other",4,566
+4229,43-4061,*,,Client information workers not elsewhere classified,"Eligibility Interviewers, Government Programs",4,567
+4229,43-4199,*,,Client information workers not elsewhere classified,"Information and Record Clerks, All Other",4,568
+4311,43-3021,*,,Accounting and bookkeeping clerks,Billing and Posting Clerks,4,569
+4311,43-3031,*,,Accounting and bookkeeping clerks,"Bookkeeping, Accounting, and Auditing Clerks",4,570
+4312,43-3099,*,,"Statistical, finance and insurance clerks","Financial Clerks, All Other",4,571
+4312,43-4011,*,,"Statistical, finance and insurance clerks",Brokerage Clerks,4,572
+4312,43-4041,*,,"Statistical, finance and insurance clerks","Credit Authorizers, Checkers, and Clerks",4,573
+4312,43-4131,*,,"Statistical, finance and insurance clerks",Loan Interviewers and Clerks,4,574
+4312,43-4141,*,,"Statistical, finance and insurance clerks",New Accounts Clerks,4,575
+4312,43-9041,*,,"Statistical, finance and insurance clerks",Insurance Claims and Policy Processing Clerks,4,576
+4313,43-3051,,,Payroll clerks,Payroll and Timekeeping Clerks,4,577
+4321,43-5071,*,,Stock clerks,"Shipping, Receiving, and Traffic Clerks",4,578
+4321,43-5081,*,,Stock clerks,Stock Clerks and Order Fillers,4,579
+4321,43-5111,*,,Stock clerks,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",4,580
+4322,43-5061,,,Production clerks,"Production, Planning, and Expediting Clerks",4,581
+4323,43-5032,,,Transport clerks,"Dispatchers, Except Police, Fire, and Ambulance",4,582
+4411,25-4031,*,,Library clerks,Library Technicians,4,583
+4411,43-4121,*,,Library clerks,"Library Assistants, Clerical",4,584
+4412,43-5021,*,,Mail carriers and sorting clerks,Couriers and Messengers,4,585
+4412,43-5051,*,,Mail carriers and sorting clerks,Postal Service Clerks,4,586
+4412,43-5052,*,,Mail carriers and sorting clerks,Postal Service Mail Carriers,4,587
+4412,43-5053,*,,Mail carriers and sorting clerks,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",4,588
+4412,43-9051,*,,Mail carriers and sorting clerks,"Mail Clerks and Mail Machine Operators, Except Postal Service",4,589
+4413,43-9081,,,"Coding, proof-reading and related clerks",Proofreaders and Copy Markers,4,590
+4414,39-1021,*,,Scribes and related workers,First-Line Supervisors of Personal Service Workers,4,591
+4414,39-9021,*,,Scribes and related workers,Personal Care Aides,4,592
+4415,43-4071,*,,Filing and copying clerks,File Clerks,4,593
+4415,43-9071,*,,Filing and copying clerks,"Office Machine Operators, Except Computer",4,594
+4416,43-4161,,,Personnel clerks,"Human Resources Assistants, Except Payroll and Timekeeping",4,595
+4419,43-4021,*,,Clerical support workers not elsewhere classified,Correspondence Clerks,4,596
+4419,43-4151,*,,Clerical support workers not elsewhere classified,Order Clerks,4,597
+4419,43-4199,*,,Clerical support workers not elsewhere classified,"Information and Record Clerks, All Other",4,598
+4419,43-9199,*,,Clerical support workers not elsewhere classified,"Office and Administrative Support Workers, All Other",4,599
+5111,53-1031,*,,Travel attendants and travel stewards,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,600
+5111,53-2031,*,,Travel attendants and travel stewards,Flight Attendants,4,601
+5111,53-6061,*,,Travel attendants and travel stewards,"Transportation Attendants, Except Flight Attendants",4,602
+5112,53-1031,*,,Transport conductors,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,603
+5112,53-6061,*,,Transport conductors,"Transportation Attendants, Except Flight Attendants",4,604
+5113,39-1021,*,,Travel guides,First-Line Supervisors of Personal Service Workers,4,605
+5113,39-7011,*,,Travel guides,Tour Guides and Escorts,4,606
+5113,39-7012,*,,Travel guides,Travel Guides,4,607
+5120,35-1012,*,,Cooks,First-Line Supervisors of Food Preparation and Serving Workers,4,608
+5120,35-2012,*,,Cooks,"Cooks, Institution and Cafeteria",4,609
+5120,35-2013,*,,Cooks,"Cooks, Private Household",4,610
+5120,35-2014,*,,Cooks,"Cooks, Restaurant",4,611
+5120,35-2015,*,,Cooks,"Cooks, Short Order",4,612
+5120,35-2019,*,,Cooks,"Cooks, All Other",4,613
+5131,35-3031,*,,Waiters,Waiters and Waitresses,4,614
+5131,35-3041,*,,Waiters,"Food Servers, Nonrestaurant",4,615
+5132,35-3011,,,Bartenders,Bartenders,4,616
+5141,39-1021,*,,Hairdressers,First-Line Supervisors of Personal Service Workers,4,617
+5141,39-5011,*,,Hairdressers,Barbers,4,618
+5141,39-5012,*,,Hairdressers,"Hairdressers, Hairstylists, and Cosmetologists",4,619
+5142,39-1021,*,,Beauticians and related workers,First-Line Supervisors of Personal Service Workers,4,620
+5142,39-5012,*,,Beauticians and related workers,"Hairdressers, Hairstylists, and Cosmetologists",4,621
+5142,39-5091,*,,Beauticians and related workers,"Makeup Artists, Theatrical and Performance",4,622
+5142,39-5092,*,,Beauticians and related workers,Manicurists and Pedicurists,4,623
+5142,39-5093,*,,Beauticians and related workers,Shampooers,4,624
+5142,39-5094,*,,Beauticians and related workers,Skincare Specialists,4,625
+5151,37-1011,,,"Cleaning and housekeeping supervisors in offices, hotels and other establishments",First-Line Supervisors of Housekeeping and Janitorial Workers,4,626
+5152,37-1011,*,,Domestic housekeepers,First-Line Supervisors of Housekeeping and Janitorial Workers,4,627
+5152,39-9099,*,,Domestic housekeepers,"Personal Care and Service Workers, All Other",4,628
+5153,37-2011,,,Building caretakers,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",4,629
+5161,27-2099,,,"Astrologers, fortune-tellers and related workers","Entertainers and Performers, Sports and Related Workers, All Other",4,630
+5162,39-1021,*,,Companions and valets,First-Line Supervisors of Personal Service Workers,4,631
+5162,39-9021,*,,Companions and valets,Personal Care Aides,4,632
+5162,39-9099,*,,Companions and valets,"Personal Care and Service Workers, All Other",4,633
+5163,39-4011,*,,Undertakers and embalmers,Embalmers,4,634
+5163,39-4021,*,,Undertakers and embalmers,Funeral Attendants,4,635
+5163,39-4031,*,,Undertakers and embalmers,"Morticians, Undertakers and Funeral Directors",4,636
+5164,31-9096,*,,Pet groomers and animal care workers,Veterinary Assistants and Laboratory Animal Caretakers,4,637
+5164,39-1021,*,,Pet groomers and animal care workers,First-Line Supervisors of Personal Service Workers,4,638
+5164,39-2011,*,,Pet groomers and animal care workers,Animal Trainers,4,639
+5164,39-2021,*,,Pet groomers and animal care workers,Nonfarm Animal Caretakers,4,640
+5165,25-3021,,,Driving instructors,Self-Enrichment Education Teachers,4,641
+5169,35-9031,*,,Personal services workers not elsewhere classified,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",4,642
+5169,39-9099,*,,Personal services workers not elsewhere classified,"Personal Care and Service Workers, All Other",4,643
+5169,39-1021,*,,Personal services workers not elsewhere classified,First-Line Supervisors of Personal Service Workers,4,644
+5169,39-9032,*,,Personal services workers not elsewhere classified,Recreation Workers,4,645
+5169,39-9041,*,,Personal services workers not elsewhere classified,Residential Advisors,4,646
+5211,41-9091,,,Stall and market salespersons,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",4,647
+5212,35-3041,*,,Street food salespersons,"Food Servers, Nonrestaurant",4,648
+5212,41-9091,*,,Street food salespersons,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",4,649
+5221,11-1021,,,Shopkeepers,General and Operations Managers,4,650
+5222,41-1011,,,Shop supervisors,First-Line Supervisors of Retail Sales Workers,4,651
+5223,41-2022,*,,Shop sales assistants,Parts Salespersons,4,652
+5223,41-2031,*,,Shop sales assistants,Retail Salespersons,4,653
+5230,41-2011,*,,Cashiers and ticket clerks,Cashiers,4,654
+5230,41-2012,*,,Cashiers and ticket clerks,Gaming Change Persons and Booth Cashiers,4,655
+5241,41-9012,,,Fashion and other models,Models,4,656
+5242,41-9011,,,Sales demonstrators,Demonstrators and Product Promoters,4,657
+5243,41-9091,,,Door to door salespersons,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",4,658
+5244,41-9041,,,Contact centre salespersons,Telemarketers,4,659
+5245,53-1031,*,,Service station attendants,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,660
+5245,53-6031,*,,Service station attendants,Automotive and Watercraft Service Attendants,4,661
+5246,35-3021,*,,Food service counter attendants,"Combined Food Preparation and Serving Workers, Including Fast Food",4,662
+5246,35-3022,*,,Food service counter attendants,"Counter Attendants, Cafeteria, Food Concession, and Coffee Shop",4,663
+5246,35-9011,*,,Food service counter attendants,Dining Room and Cafeteria Attendants and Bartender Helpers,4,664
+5249,41-2021,*,,Sales workers not elsewhere classified,Counter and Rental Clerks,4,665
+5249,41-9099,*,,Sales workers not elsewhere classified,"Sales and Related Workers, All Other",4,666
+5311,39-1021,*,,Child care workers,First-Line Supervisors of Personal Service Workers,4,667
+5311,39-9011,*,,Child care workers,Childcare Workers,4,668
+5312,25-9041,,,Teachers' aides,Teacher Assistants,4,669
+5321,31-1013,*,,Health care assistants,Psychiatric Aides,4,670
+5321,31-1014,*,,Health care assistants,Nursing Assistants,4,671
+5322,31-1011,*,,Home-based personal care workers,Home Health Aides,4,672
+5322,39-1021,*,,Home-based personal care workers,First-Line Supervisors of Personal Service Workers,4,673
+5322,39-9021,*,,Home-based personal care workers,Personal Care Aides,4,674
+5329,31-1015,*,,Personal care workers in health services not elsewhere classified,Orderlies,4,675
+5329,31-2012,*,,Personal care workers in health services not elsewhere classified,Occupational Therapy Aides,4,676
+5329,31-2022,*,,Personal care workers in health services not elsewhere classified,Physical Therapist Aides,4,677
+5329,31-9091,*,,Personal care workers in health services not elsewhere classified,Dental Assistants,4,678
+5329,31-9093,*,,Personal care workers in health services not elsewhere classified,Medical Equipment Preparers,4,679
+5329,31-9095,*,,Personal care workers in health services not elsewhere classified,Pharmacy Aides,4,680
+5329,31-9097,*,,Personal care workers in health services not elsewhere classified,Phlebotomists,4,681
+5329,31-9099,*,,Personal care workers in health services not elsewhere classified,"Healthcare Support Workers, All Other",4,682
+5411,33-1021,*,,Fire-fighters,First-Line Supervisors of Fire Fighting and Prevention Workers,4,683
+5411,33-2011,*,,Fire-fighters,Firefighters,4,684
+5412,33-1012,*,,Police officers,First-Line Supervisors of Police and Detectives,4,685
+5412,33-3051,*,,Police officers,Police and Sheriff's Patrol Officers,4,686
+5412,33-3052,*,,Police officers,Transit and Railroad Police,4,687
+5413,33-1011,*,,Prison guards,First-Line Supervisors of Correctional Officers,4,688
+5413,33-3012,*,,Prison guards,Correctional Officers and Jailers,4,689
+5414,33-1099,*,,Security guards,"First-Line Supervisors of Protective Service Workers, All Other",4,690
+5414,33-9031,*,,Security guards,Gaming Surveillance Officers and Gaming Investigators,4,691
+5414,33-9032,*,,Security guards,Security Guards,4,692
+5414,33-9093,*,,Security guards,Transportation Security Screeners,4,693
+5419,33-1099,*,,Protective services workers not elsewhere classified,"First-Line Supervisors of Protective Service Workers, All Other",4,694
+5419,33-3031,*,,Protective services workers not elsewhere classified,Fish and Game Wardens,4,695
+5419,33-3041,*,,Protective services workers not elsewhere classified,Parking Enforcement Workers,4,696
+5419,33-9011,*,,Protective services workers not elsewhere classified,Animal Control Workers,4,697
+5419,33-9091,*,,Protective services workers not elsewhere classified,Crossing Guards,4,698
+5419,33-9092,*,,Protective services workers not elsewhere classified,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",4,699
+5419,33-9099,*,,Protective services workers not elsewhere classified,"Protective Service Workers, All Other",4,700
+5419,43-5031,*,,Protective services workers not elsewhere classified,"Police, Fire, and Ambulance Dispatchers",4,701
+6111,45-1011,*,,Field crop and vegetable growers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,702
+6111,45-2091,*,,Field crop and vegetable growers,Agricultural Equipment Operators,4,703
+6112,45-1011,*,,Tree and shrub crop growers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,704
+6112,45-2091,*,,Tree and shrub crop growers,Agricultural Equipment Operators,4,705
+6113,37-1012,*,,"Gardeners, horticultural and nursery growers","First-line Supervisor of Landscaping, Lawn Service, and Groundskeeping Workers",4,706
+6113,37-3013,*,,"Gardeners, horticultural and nursery growers",Tree Trimmers and Pruners,4,707
+6113,45-2091,*,,"Gardeners, horticultural and nursery growers",Agricultural Equipment Operators,4,708
+6114,45-1011,*,,Mixed crop growers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,709
+6114,45-2091,*,,Mixed crop growers,Agricultural Equipment Operators,4,710
+6121,45-1011,*,,Livestock and dairy producers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,711
+6121,45-2021,*,,Livestock and dairy producers,Animal Breeders,4,712
+6122,45-1011,*,,Poultry producers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,713
+6122,45-2021,*,,Poultry producers,Animal Breeders,4,714
+6123,45-1011,*,,Apiarists and sericulturists,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,715
+6123,45-2021,*,,Apiarists and sericulturists,Animal Breeders,4,716
+6129,45-1011,*,,Animal producers not elsewhere classified,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,717
+6129,45-2021,*,,Animal producers not elsewhere classified,Animal Breeders,4,718
+6130,45-1011,*,,Mixed crop and animal producers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,719
+6130,45-2021,*,,Mixed crop and animal producers,Animal Breeders,4,720
+6130,45-2091,*,,Mixed crop and animal producers,Agricultural Equipment Operators,4,721
+6210,45-1011,*,,Forestry and related workers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,722
+6210,45-4011,*,,Forestry and related workers,Forest and Conservation Workers,4,723
+6210,45-4021,*,,Forestry and related workers,Fallers,4,724
+6210,45-4022,*,,Forestry and related workers,Logging Equipment Operators,4,725
+6210,45-4023,*,,Forestry and related workers,Log Graders and Scalers,4,726
+6210,45-4029,*,,Forestry and related workers,"Logging Workers, All Other",4,727
+6221,45-1011,*,,Aquaculture workers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,728
+6221,45-2021,*,,Aquaculture workers,Animal Breeders,4,729
+6222,45-1011,*,,Inland and coastal waters fishery workers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,730
+6222,45-3011,*,,Inland and coastal waters fishery workers,Fishers and Related Fishing Workers,4,731
+6223,45-1011,*,,Deep-sea fishery workers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,732
+6223,45-3011,*,,Deep-sea fishery workers,Fishers and Related Fishing Workers,4,733
+6224,45-1011,*,,Hunters and trappers,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",4,734
+6224,45-3021,*,,Hunters and trappers,Hunters and Trappers,4,735
+6310,45-2092,,,Subsistence crop farmers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",4,736
+6320,45-2093,,,Subsistence livestock farmers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",4,737
+6330,45-2092,*,,Subsistence mixed crop and livestock farmers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",4,738
+6330,45-2093,*,,Subsistence mixed crop and livestock farmers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",4,739
+6340,45-3011,*,,"Subsistence fishers, hunters, trappers and gatherers",Fishers and Related Fishing Workers,4,740
+6340,45-3021,*,,"Subsistence fishers, hunters, trappers and gatherers",Hunters and Trappers,4,741
+7111,11-9021,,,House builders,Construction Managers,4,742
+7112,47-2021,*,,Bricklayers and related workers,Brickmasons and Blockmasons,4,743
+7112,49-9045,*,,Bricklayers and related workers,"Refractory Materials Repairers, Except Brickmasons",4,744
+7113,47-2022,*,,"Stonemasons, stone cutters, splitters and carvers",Stonemasons,4,745
+7113,47-4091,*,,"Stonemasons, stone cutters, splitters and carvers",Segmental Pavers,4,746
+7114,47-2051,*,,"Concrete placers, concrete finishers and related workers",Cement Masons and Concrete Finishers,4,747
+7114,47-2053,*,,"Concrete placers, concrete finishers and related workers",Terrazzo Workers and Finishers,4,748
+7114,47-4091,*,,"Concrete placers, concrete finishers and related workers",Segmental Pavers,4,749
+7115,47-2031,,,Carpenters and joiners,Carpenters,4,750
+7119,47-2231,*,,Building frame and related trades workers not elsewhere classified,Solar Photovoltaic Installers,4,751
+7119,47-4031,*,,Building frame and related trades workers not elsewhere classified,Fence Erectors,4,752
+7119,47-4041,*,,Building frame and related trades workers not elsewhere classified,Hazardous Materials Removal Workers,4,753
+7119,47-4099,*,,Building frame and related trades workers not elsewhere classified,"Construction and Related Workers, All Other",4,754
+7119,49-9095,*,,Building frame and related trades workers not elsewhere classified,Manufactured Building and Mobile Home Installers,4,755
+7121,47-2181,,,Roofers,Roofers,4,756
+7122,47-2041,*,,Floor layers and tile setters,Carpet Installers,4,757
+7122,47-2042,*,,Floor layers and tile setters,"Floor Layers, Except Carpet, Wood, and Hard Tiles",4,758
+7122,47-2043,*,,Floor layers and tile setters,Floor Sanders and Finishers,4,759
+7122,47-2044,*,,Floor layers and tile setters,Tile and Marble Setters,4,760
+7123,47-2081,*,,Plasterers,Drywall and Ceiling Tile Installers,4,761
+7123,47-2082,*,,Plasterers,Tapers,4,762
+7123,47-2161,*,,Plasterers,Plasterers and Stucco Masons,4,763
+7124,47-2131,*,,Insulation workers,"Insulation Workers, Floor, Ceiling, and Wall",4,764
+7124,47-2132,*,,Insulation workers,"Insulation Workers, Mechanical",4,765
+7125,47-2121,,,Glaziers,Glaziers,4,766
+7126,47-2151,*,,Plumbers and pipe fitters,Pipelayers,4,767
+7126,47-2152,*,,Plumbers and pipe fitters,"Plumbers, Pipefitters, and Steamfitters",4,768
+7127,49-1011,*,recommended match 8/18/11,Air conditioning and refrigeration mechanics,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,769
+7127,49-9021,*,,Air conditioning and refrigeration mechanics,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",4,770
+7131,47-2141,*,,Painters and related workers,"Painters, Construction and Maintenance",4,771
+7131,47-2142,*,,Painters and related workers,Paperhangers,4,772
+7132,51-9121,*,,Spray painters and varnishers,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",4,773
+7132,51-9122,*,,Spray painters and varnishers,"Painters, Transportation Equipment",4,774
+7133,37-2019,,,Building structure cleaners,"Building Cleaning Workers, All Other",4,775
+7211,51-4071,*,,Metal moulders and coremakers,Foundry Mold and Coremakers,4,776
+7211,51-4072,*,,Metal moulders and coremakers,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",4,777
+7212,51-4121,*,,Welders and flamecutters,"Welders, Cutters, Solderers, and Brazers",4,778
+7212,51-4122,*,,Welders and flamecutters,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",4,779
+7213,47-2011,*,,Sheet-metal workers,Boilermakers,4,780
+7213,47-2211,*,,Sheet-metal workers,Sheet Metal Workers,4,781
+7213,51-4192,*,,Sheet-metal workers,"Layout Workers, Metal and Plastic",4,782
+7214,47-2171,*,,Structural-metal preparers and erectors,Reinforcing Iron and Rebar Workers,4,783
+7214,47-2221,*,,Structural-metal preparers and erectors,Structural Iron and Steel Workers,4,784
+7214,51-2041,*,,Structural-metal preparers and erectors,Structural Metal Fabricators and Fitters,4,785
+7215,49-9096,,,Riggers and cable splicers,Riggers,4,786
+7221,51-4022,*,,"Blacksmiths, hammersmiths and forging press workers","Forging Machine Setters, Operators, and Tenders, Metal and Plastic",4,787
+7221,51-4199,*,,"Blacksmiths, hammersmiths and forging press workers","Metal Workers and Plastic Workers, All Other",4,788
+7222,49-9094,*,,Toolmakers and related workers,Locksmiths and Safe Repairers,4,789
+7222,51-4012,*,,Toolmakers and related workers,"Computer Numerically Controlled Machine Tool Programmers, Metal and Plastic",4,790
+7222,51-4061,*,,Toolmakers and related workers,"Model Makers, Metal and Plastic",4,791
+7222,51-4062,*,,Toolmakers and related workers,"Patternmakers, Metal and Plastic",4,792
+7222,51-4111,*,,Toolmakers and related workers,Tool and Die Makers,4,793
+7222,51-4192,*,,Toolmakers and related workers,"Layout Workers, Metal and Plastic",4,794
+7223,51-4011,*,,Metal working machine tool setters and operators,"Computer-Controlled Machine Tool Operators, Metal and Plastic",4,795
+7223,51-4021,*,,Metal working machine tool setters and operators,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",4,796
+7223,51-4022,*,,Metal working machine tool setters and operators,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",4,797
+7223,51-4023,*,,Metal working machine tool setters and operators,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",4,798
+7223,51-4031,*,,Metal working machine tool setters and operators,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",4,799
+7223,51-4032,*,,Metal working machine tool setters and operators,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,800
+7223,51-4033,*,,Metal working machine tool setters and operators,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,801
+7223,51-4034,*,,Metal working machine tool setters and operators,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,802
+7223,51-4035,*,,Metal working machine tool setters and operators,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",4,803
+7223,51-4041,*,,Metal working machine tool setters and operators,Machinists,4,804
+7223,51-4081,*,,Metal working machine tool setters and operators,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,805
+7223,51-4199,*,,Metal working machine tool setters and operators,"Metal Workers and Plastic Workers, All Other",4,806
+7224,51-4194,*,,"Metal polishers, wheel grinders and tool sharpeners","Tool Grinders, Filers, and Sharpeners",4,807
+7224,51-9022,*,,"Metal polishers, wheel grinders and tool sharpeners","Grinding and Polishing Workers, Hand",4,808
+7231,49-1011,*,recommended match 8/18/11,Motor vehicle mechanics and repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,809
+7231,49-3021,*,,Motor vehicle mechanics and repairers,Automotive Body and Related Repairers,4,810
+7231,49-3022,*,,Motor vehicle mechanics and repairers,Automotive Glass Installers and Repairers,4,811
+7231,49-3023,*,,Motor vehicle mechanics and repairers,Automotive Service Technicians and Mechanics,4,812
+7231,49-3031,*,,Motor vehicle mechanics and repairers,Bus and Truck Mechanics and Diesel Engine Specialists,4,813
+7231,49-3051,*,,Motor vehicle mechanics and repairers,Motorboat Mechanics and Service Technicians,4,814
+7231,49-3052,*,,Motor vehicle mechanics and repairers,Motorcycle Mechanics,4,815
+7231,49-3053,*,,Motor vehicle mechanics and repairers,Outdoor Power Equipment and Other Small Engine Mechanics,4,816
+7231,49-3092,*,,Motor vehicle mechanics and repairers,Recreational Vehicle Service Technicians,4,817
+7231,49-3093,*,,Motor vehicle mechanics and repairers,Tire Repairers and Changers,4,818
+7232,49-1011,*,recommended match 8/18/11,Aircraft engine mechanics and repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,819
+7232,49-3011,*,,Aircraft engine mechanics and repairers,Aircraft Mechanics and Service Technicians,4,820
+7233,49-1011,*,recommended match 8/18/11,Agricultural and industrial machinery mechanics and repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,821
+7233,49-3041,*,,Agricultural and industrial machinery mechanics and repairers,Farm Equipment Mechanics and Service Technicians,4,822
+7233,49-3042,*,,Agricultural and industrial machinery mechanics and repairers,"Mobile Heavy Equipment Mechanics, Except Engines",4,823
+7233,49-3043,*,,Agricultural and industrial machinery mechanics and repairers,Rail Car Repairers,4,824
+7233,49-9041,*,,Agricultural and industrial machinery mechanics and repairers,Industrial Machinery Mechanics,4,825
+7233,49-9043,*,,Agricultural and industrial machinery mechanics and repairers,"Maintenance Workers, Machinery",4,826
+7233,49-9044,*,,Agricultural and industrial machinery mechanics and repairers,Millwrights,4,827
+7233,49-9045,*,,Agricultural and industrial machinery mechanics and repairers,"Refractory Materials Repairers, Except Brickmasons",4,828
+7233,49-9081,*,,Agricultural and industrial machinery mechanics and repairers,Wind Turbine Service Technicians,4,829
+7234,49-1011,*,recommended match 8/18/11,Bicycle and related repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,830
+7234,49-3091,*,,Bicycle and related repairers,Bicycle Repairers,4,831
+7311,49-1011,*,recommended match 8/18/11,Precision-instrument makers and repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,832
+7311,49-9061,*,,Precision-instrument makers and repairers,Camera and Photographic Equipment Repairers,4,833
+7311,49-9062,*,,Precision-instrument makers and repairers,Medical Equipment Repairers,4,834
+7311,49-9064,*,,Precision-instrument makers and repairers,Watch Repairers,4,835
+7311,49-9069,*,,Precision-instrument makers and repairers,"Precision Instrument and Equipment Repairers, All Other",4,836
+7312,49-1011,*,recommended match 8/18/11,Musical instrument makers and tuners,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,837
+7312,49-9063,*,,Musical instrument makers and tuners,Musical Instrument Repairers and Tuners,4,838
+7313,51-9071,,,Jewellery and precious-metal workers,Jewelers and Precious Stone and Metal Workers,4,839
+7314,27-1012,*,,Potters and related workers,Craft Artists,4,840
+7314,51-9195,*,,Potters and related workers,"Molders, Shapers, and Casters, Except Metal and Plastic",4,841
+7315,51-9022,*,,"Glass makers, cutters, grinders and finishers","Grinding and Polishing Workers, Hand",4,842
+7315,51-9031,*,,"Glass makers, cutters, grinders and finishers","Cutters and Trimmers, Hand",4,843
+7315,51-9195,*,,"Glass makers, cutters, grinders and finishers","Molders, Shapers, and Casters, Except Metal and Plastic",4,844
+7316,51-9123,*,,"Sign writers, decorative painters, engravers and etchers","Painting, Coating, and Decorating Workers",4,845
+7316,51-9194,*,,"Sign writers, decorative painters, engravers and etchers",Etchers and Engravers,4,846
+7317,27-1012,*,,"Handicraft workers in wood, basketry and related materials",Craft Artists,4,847
+7317,51-7099,*,,"Handicraft workers in wood, basketry and related materials","Woodworkers, All Other",4,848
+7318,51-6041,,,"Handicraft workers in textile, leather and related materials",Shoe and Leather Workers and Repairers,4,849
+7319,27-1012,,,Handicraft workers not elsewhere classified,Craft Artists,4,850
+7321,43-9031,*,,Pre-press technicians,Desktop Publishers,4,851
+7321,51-5111,*,,Pre-press technicians,Prepress Technicians and Workers,4,852
+7322,51-5112,,,Printers,Printing Press Operators,4,853
+7323,51-5113,,,Print finishing and binding workers,Print Binding and Finishing Workers,4,854
+7411,47-2111,*,,Building and related electricians,Electricians,4,855
+7411,47-2231,*,,Building and related electricians,Solar Photovoltaic Installers,4,856
+7412,47-4021,*,,Electrical mechanics and fitters,Elevator Installers and Repairers,4,857
+7412,49-1011,*,recommended match 8/18/11,Electrical mechanics and fitters,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,858
+7412,49-2092,*,,Electrical mechanics and fitters,"Electric Motor, Power Tool, and Related Repairers",4,859
+7412,49-2093,*,,Electrical mechanics and fitters,"Electrical and Electronics Installers and Repairers, Transportation Equipment",4,860
+7412,49-2094,*,,Electrical mechanics and fitters,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",4,861
+7412,49-2095,*,,Electrical mechanics and fitters,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",4,862
+7412,49-2096,*,,Electrical mechanics and fitters,"Electronic Equipment Installers and Repairers, Motor Vehicles",4,863
+7412,49-2098,*,,Electrical mechanics and fitters,Security and Fire Alarm Systems Installers,4,864
+7412,49-3053,*,,Electrical mechanics and fitters,Outdoor Power Equipment and Other Small Engine Mechanics,4,865
+7412,49-9011,*,,Electrical mechanics and fitters,Mechanical Door Repairers,4,866
+7412,49-9012,*,,Electrical mechanics and fitters,"Control and Valve Installers and Repairers, Except Mechanical Door",4,867
+7412,49-9031,*,,Electrical mechanics and fitters,Home Appliance Repairers,4,868
+7412,49-9097,*,,Electrical mechanics and fitters,Signal and Track Switch Repairers,4,869
+7413,49-1011,*,recommended match 8/18/11,Electrical line installers and repairers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,870
+7413,49-9051,*,,Electrical line installers and repairers,Electrical Power-Line Installers and Repairers,4,871
+7421,49-1011,*,recommended match 8/18/11,Electronics mechanics and servicers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,872
+7421,49-2011,*,,Electronics mechanics and servicers,"Computer, Automated Teller, and Office Machine Repairers",4,873
+7421,49-2091,*,,Electronics mechanics and servicers,Avionics Technicians,4,874
+7421,49-2093,*,,Electronics mechanics and servicers,"Electrical and Electronics Installers and Repairers, Transportation Equipment",4,875
+7421,49-2094,*,,Electronics mechanics and servicers,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",4,876
+7421,49-2095,*,,Electronics mechanics and servicers,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",4,877
+7421,49-2096,*,,Electronics mechanics and servicers,"Electronic Equipment Installers and Repairers, Motor Vehicles",4,878
+7422,49-1011,*,recommended match 8/18/11,Information and communications technology installers and servicers,"First-Line Supervisors of Mechanics, Installers, and Repairers",4,879
+7422,49-2011,*,,Information and communications technology installers and servicers,"Computer, Automated Teller, and Office Machine Repairers",4,880
+7422,49-2021,*,,Information and communications technology installers and servicers,"Radio, Cellular, and Tower Equipment Installers and Repairs",4,881
+7422,49-2022,*,,Information and communications technology installers and servicers,"Telecommunications Equipment Installers and Repairers, Except Line Installers",4,882
+7422,49-2093,*,,Information and communications technology installers and servicers,"Electrical and Electronics Installers and Repairers, Transportation Equipment",4,883
+7422,49-9052,*,,Information and communications technology installers and servicers,Telecommunications Line Installers and Repairers,4,884
+7422,49-2097,*,,Information and communications technology installers and servicers,Electronic Home Entertainment Equipment Installers and Repairers,4,885
+7511,51-3021,*,,"Butchers, fishmongers and related food preparers",Butchers and Meat Cutters,4,886
+7511,51-3022,*,,"Butchers, fishmongers and related food preparers","Meat, Poultry, and Fish Cutters and Trimmers",4,887
+7511,51-3023,*,,"Butchers, fishmongers and related food preparers",Slaughterers and Meat Packers,4,888
+7511,51-3091,*,,"Butchers, fishmongers and related food preparers","Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",4,889
+7512,51-3011,,,"Bakers, pastry-cooks and confectionery makers",Bakers,4,890
+7513,51-3092,*,,Dairy-products makers,Food Batchmakers,4,891
+7513,51-9012,*,,Dairy-products makers,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",4,892
+7514,51-3093,*,,"Fruit, vegetable and related preservers",Food Cooking Machine Operators and Tenders,4,893
+7514,51-3099,*,,"Fruit, vegetable and related preservers","Food Processing Workers, All Other",4,894
+7515,45-2011,*,,Food and beverage tasters and graders,Agricultural Inspectors,4,895
+7515,45-2041,*,,Food and beverage tasters and graders,"Graders and Sorters, Agricultural Products",4,896
+7516,45-2041,*,,Tobacco preparers and tobacco products makers,"Graders and Sorters, Agricultural Products",4,897
+7516,51-9041,*,,Tobacco preparers and tobacco products makers,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",4,898
+7516,51-9195,*,,Tobacco preparers and tobacco products makers,"Molders, Shapers, and Casters, Except Metal and Plastic",4,899
+7521,51-9051,*,,Wood treaters,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",4,900
+7521,51-9191,*,,Wood treaters,Adhesive Bonding Machine Operators and Tenders,4,901
+7522,51-7011,*,,Cabinet-makers and related workers,Cabinetmakers and Bench Carpenters,4,902
+7522,51-7021,*,,Cabinet-makers and related workers,Furniture Finishers,4,903
+7522,51-7031,*,,Cabinet-makers and related workers,"Model Makers, Wood",4,904
+7522,51-7032,*,,Cabinet-makers and related workers,"Patternmakers, Wood",4,905
+7523,51-7042,,,Woodworking-machine tool setters and operators,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",4,906
+7531,51-6052,,,"Tailors, dressmakers, furriers and hatters","Tailors, Dressmakers, and Custom Sewers",4,907
+7532,51-6062,*,,Garment and related pattern-makers and cutters,"Textile Cutting Machine Setters, Operators, and Tenders",4,908
+7532,51-6092,*,,Garment and related pattern-makers and cutters,Fabric and Apparel Patternmakers,4,909
+7532,51-9031,*,,Garment and related pattern-makers and cutters,"Cutters and Trimmers, Hand",4,910
+7533,49-9093,*,,"Sewing, embroidery and related workers","Fabric Menders, Except Garment",4,911
+7533,51-6041,*,,"Sewing, embroidery and related workers",Shoe and Leather Workers and Repairers,4,912
+7533,51-6051,*,,"Sewing, embroidery and related workers","Sewers, Hand",4,913
+7534,51-6093,,,Upholsterers and related workers,Upholsterers,4,914
+7535,45-2041,*,,"Pelt dressers, tanners and fellmongers","Graders and Sorters, Agricultural Products",4,915
+7535,51-6099,*,,"Pelt dressers, tanners and fellmongers","Textile, Apparel, and Furnishings Workers, All Other",4,916
+7536,51-6041,,,Shoemakers and related workers,Shoe and Leather Workers and Repairers,4,917
+7541,49-9092,,,Underwater divers,Commercial Divers,4,918
+7542,47-5031,,,Shotfirers and blasters,"Explosives Workers, Ordnance Handling Experts, and Blasters",4,919
+7543,51-9061,,,Product graders and testers (excluding foods and beverages),"Inspectors, Testers, Sorters, Samplers, and Weighers",4,920
+7544,37-1012,*,supervisors classified with the workers supervised,Fumigators and other pest and weed controllers,"First-line Supervisor of Landscaping, Lawn Service, and Groundskeeping Workers",4,921
+7544,37-2021,*,,Fumigators and other pest and weed controllers,Pest Control Workers,4,922
+7544,37-3012,*,,Fumigators and other pest and weed controllers,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",4,923
+7549,27-1023,*,,Craft and related workers not elsewhere classified,Floral Designers,4,924
+7549,51-9083,*,,Craft and related workers not elsewhere classified,Ophthalmic Laboratory Technicians,4,925
+8111,47-5021,*,,Miners and quarriers,"Earth Drillers, Except Oil and Gas",4,926
+8111,47-5041,*,,Miners and quarriers,Continuous Mining Machine Operators,4,927
+8111,47-5042,*,,Miners and quarriers,Mine Cutting and Channeling Machine Operators,4,928
+8111,47-5049,*,,Miners and quarriers,"Mining Machine Operators, All Other",4,929
+8111,47-5051,*,,Miners and quarriers,"Rock Splitters, Quarry",4,930
+8111,47-5061,*,,Miners and quarriers,"Roof Bolters, Mining",4,931
+8111,53-7032,*,,Miners and quarriers,Excavating and Loading Machine and Dragline Operators,4,932
+8111,53-7033,*,,Miners and quarriers,"Loading Machine Operators, Underground Mining",4,933
+8112,51-9021,*,,Mineral and stone processing plant operators,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",4,934
+8112,51-9192,*,,Mineral and stone processing plant operators,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",4,935
+8113,47-5011,*,,Well drillers and borers and related workers,"Derrick Operators, Oil and Gas",4,936
+8113,47-5012,*,,Well drillers and borers and related workers,"Rotary Drill Operators, Oil and Gas",4,937
+8113,47-5013,*,,Well drillers and borers and related workers,"Service Unit Operators, Oil, Gas, and Mining",4,938
+8113,47-5021,*,,Well drillers and borers and related workers,"Earth Drillers, Except Oil and Gas",4,939
+8113,47-5071,*,,Well drillers and borers and related workers,"Roustabouts, Oil and Gas",4,940
+8113,53-7073,*,,Well drillers and borers and related workers,Wellhead Pumpers,4,941
+8114,51-8099,*,,"Cement, stone and other mineral products machine operators","Plant and System Operators, All Other",4,942
+8114,51-9021,*,,"Cement, stone and other mineral products machine operators","Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",4,943
+8114,51-9023,*,,"Cement, stone and other mineral products machine operators","Mixing and Blending Machine Setters, Operators, and Tenders",4,944
+8114,51-9032,*,,"Cement, stone and other mineral products machine operators","Cutting and Slicing Machine Setters, Operators, and Tenders",4,945
+8121,51-4021,*,,Metal processing plant operators,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",4,946
+8121,51-4023,*,,Metal processing plant operators,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",4,947
+8121,51-4051,*,,Metal processing plant operators,Metal-Refining Furnace Operators and Tenders,4,948
+8121,51-4052,*,,Metal processing plant operators,"Pourers and Casters, Metal",4,949
+8121,51-4191,*,,Metal processing plant operators,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",4,950
+8122,51-4193,*,,"Metal finishing, plating and coating machine operators","Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",4,951
+8122,51-9121,*,,"Metal finishing, plating and coating machine operators","Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",4,952
+8122,51-9192,*,,"Metal finishing, plating and coating machine operators","Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",4,953
+8131,51-9011,*,,Chemical products plant and machine operators,Chemical Equipment Operators and Tenders,4,954
+8131,51-9012,*,,Chemical products plant and machine operators,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",4,955
+8131,51-9195,*,,Chemical products plant and machine operators,"Molders, Shapers, and Casters, Except Metal and Plastic",4,956
+8132,51-9151,,,Photographic products machine operators,Photographic Process Workers and Processing Machine Operators,4,957
+8141,51-9021,*,,Rubber products machine operators,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",4,958
+8141,51-9041,*,,Rubber products machine operators,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",4,959
+8141,51-9051,*,,Rubber products machine operators,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",4,960
+8141,51-9195,*,,Rubber products machine operators,"Molders, Shapers, and Casters, Except Metal and Plastic",4,961
+8141,51-9197,*,,Rubber products machine operators,Tire Builders,4,962
+8142,51-2091,*,,Plastic products machine operators,Fiberglass Laminators and Fabricators,4,963
+8142,51-4021,*,,Plastic products machine operators,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",4,964
+8142,51-4022,*,,Plastic products machine operators,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",4,965
+8142,51-4023,*,,Plastic products machine operators,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",4,966
+8142,51-4031,*,,Plastic products machine operators,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",4,967
+8142,51-4032,*,,Plastic products machine operators,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,968
+8142,51-4033,*,,Plastic products machine operators,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,969
+8142,51-4034,*,,Plastic products machine operators,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",4,970
+8142,51-4035,*,,Plastic products machine operators,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",4,971
+8142,51-4072,*,,Plastic products machine operators,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",4,972
+8142,51-4191,*,,Plastic products machine operators,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",4,973
+8142,51-4193,*,,Plastic products machine operators,"Plating and Coating Machine Setters, Operators, and Tenders, Metal and Plastic",4,974
+8142,51-4199,*,,Plastic products machine operators,"Metal Workers and Plastic Workers, All Other",4,975
+8143,51-9191,*,,Paper products machine operators,Adhesive Bonding Machine Operators and Tenders,4,976
+8143,51-9196,*,,Paper products machine operators,"Paper Goods Machine Setters, Operators, and Tenders",4,977
+8151,51-6064,,,"Fibre preparing, spinning and winding machine operators","Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",4,978
+8152,51-6063,,,Weaving and knitting machine operators,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",4,979
+8153,51-6031,,,Sewing machine operators,Sewing Machine Operators,4,980
+8154,51-6061,,,"Bleaching, dyeing and fabric cleaning machine operators",Textile Bleaching and Dyeing Machine Operators and Tenders,4,981
+8155,51-6099,,,Fur and leather preparing machine operators,"Textile, Apparel, and Furnishings Workers, All Other",4,982
+8156,51-6042,,,Shoemaking and related machine operators,Shoe Machine Operators and Tenders,4,983
+8157,51-6011,,,Laundry machine operators,Laundry and Dry-Cleaning Workers,4,984
+8159,51-6099,,,"Textile, fur and leather products machine operators not elsewhere classified","Textile, Apparel, and Furnishings Workers, All Other",4,985
+8160,51-3091,*,,Food and related products machine operators,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",4,986
+8160,51-3092,*,,Food and related products machine operators,Food Batchmakers,4,987
+8160,51-3093,*,,Food and related products machine operators,Food Cooking Machine Operators and Tenders,4,988
+8160,51-3099,*,,Food and related products machine operators,"Food Processing Workers, All Other",4,989
+8160,51-9041,*,,Food and related products machine operators,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",4,990
+8160,51-9193,*,,Food and related products machine operators,Cooling and Freezing Equipment Operators and Tenders,4,991
+8171,51-9192,*,,Pulp and papermaking plant operators,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",4,992
+8171,51-9196,*,,Pulp and papermaking plant operators,"Paper Goods Machine Setters, Operators, and Tenders",4,993
+8172,51-7041,,,Wood processing plant operators,"Sawing Machine Setters, Operators, and Tenders, Wood",4,994
+8181,51-6091,*,,Glass and ceramics plant operators,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",4,995
+8181,51-9021,*,,Glass and ceramics plant operators,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",4,996
+8181,51-9023,*,,Glass and ceramics plant operators,"Mixing and Blending Machine Setters, Operators, and Tenders",4,997
+8181,51-9041,*,,Glass and ceramics plant operators,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",4,998
+8181,51-9051,*,,Glass and ceramics plant operators,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",4,999
+8181,51-9195,*,,Glass and ceramics plant operators,"Molders, Shapers, and Casters, Except Metal and Plastic",4,1000
+8182,51-8021,,,Steam engine and boiler operators,Stationary Engineers and Boiler Operators,4,1001
+8183,51-9111,,,"Packing, bottling and labelling machine operators",Packaging and Filling Machine Operators and Tenders,4,1002
+8189,51-9141,*,,Stationary plant and machine operators not elsewhere classified,Semiconductor Processors,4,1003
+8189,51-9191,*,,Stationary plant and machine operators not elsewhere classified,Adhesive Bonding Machine Operators and Tenders,4,1004
+8189,51-9193,*,,Stationary plant and machine operators not elsewhere classified,Cooling and Freezing Equipment Operators and Tenders,4,1005
+8189,53-7011,*,,Stationary plant and machine operators not elsewhere classified,Conveyor Operators and Tenders,4,1006
+8211,51-2011,*,,Mechanical machinery assemblers,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",4,1007
+8211,51-2031,*,,Mechanical machinery assemblers,Engine and Other Machine Assemblers,4,1008
+8212,51-2021,*,,Electrical and electronic equipment assemblers,"Coil Winders, Tapers, and Finishers",4,1009
+8212,51-2022,*,,Electrical and electronic equipment assemblers,Electrical and Electronic Equipment Assemblers,4,1010
+8212,51-2023,*,,Electrical and electronic equipment assemblers,Electromechanical Equipment Assemblers,4,1011
+8212,51-2093,*,,Electrical and electronic equipment assemblers,Timing Device Assemblers and Adjusters,4,1012
+8212,51-9194,*,,Electrical and electronic equipment assemblers,Etchers and Engravers,4,1013
+8219,51-2092,*,,Assemblers not elsewhere classified,Team Assemblers,4,1014
+8219,51-2099,*,,Assemblers not elsewhere classified,"Assemblers and Fabricators, All Other",4,1015
+8311,53-1031,*,,Locomotive engine drivers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1016
+8311,53-4011,*,,Locomotive engine drivers,Locomotive Engineers,4,1017
+8311,53-4012,*,,Locomotive engine drivers,Locomotive Firers,4,1018
+8311,53-4013,*,,Locomotive engine drivers,"Rail Yard Engineers, Dinkey Operators, and Hostlers",4,1019
+8311,53-4041,*,,Locomotive engine drivers,Subway and Streetcar Operators,4,1020
+8311,53-7111,*,,Locomotive engine drivers,Mine Shuttle Car Operators,4,1021
+8312,53-1031,*,,"Railway brake, signal and switch operators",First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1022
+8312,53-4021,*,,"Railway brake, signal and switch operators","Railroad Brake, Signal, and Switch Operators",4,1023
+8312,53-4031,*,,"Railway brake, signal and switch operators",Railroad Conductors and Yardmasters,4,1024
+8312,53-4099,*,,"Railway brake, signal and switch operators","Rail Transportation Workers, All Other",4,1025
+8321,43-5021,*,,Motorcycle drivers,Couriers and Messengers,4,1026
+8321,53-1031,*,,Motorcycle drivers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1027
+8321,53-3099,*,,Motorcycle drivers,"Motor Vehicle Operators, All Other",4,1028
+8322,53-1031,*,,"Car, taxi and van drivers",First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1029
+8322,53-3011,*,,"Car, taxi and van drivers","Ambulance Drivers and Attendants, Except Emergency Medical Technicians",4,1030
+8322,53-3031,*,,"Car, taxi and van drivers",Driver/Sales Workers,4,1031
+8322,53-3033,*,,"Car, taxi and van drivers",Light Truck or Delivery Services Drivers,4,1032
+8322,53-3041,*,,"Car, taxi and van drivers",Taxi Drivers and Chauffeurs,4,1033
+8331,53-1031,*,,Bus and tram drivers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1034
+8331,53-3021,*,,Bus and tram drivers,"Bus Drivers, Transit and Intercity",4,1035
+8331,53-3022,*,,Bus and tram drivers,"Bus Drivers, School or Special Client",4,1036
+8331,53-4041,*,,Bus and tram drivers,Subway and Streetcar Operators,4,1037
+8332,53-1031,*,,Heavy truck and lorry drivers,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1038
+8332,53-3032,*,,Heavy truck and lorry drivers,Heavy and Tractor-Trailer Truck Drivers,4,1039
+8341,45-2091,*,,Mobile farm and forestry plant operators,Agricultural Equipment Operators,4,1040
+8341,45-4022,*,,Mobile farm and forestry plant operators,Logging Equipment Operators,4,1041
+8342,47-2071,*,,Earthmoving and related plant operators,"Paving, Surfacing, and Tamping Equipment Operators",4,1042
+8342,47-2072,*,,Earthmoving and related plant operators,Pile-Driver Operators,4,1043
+8342,47-2073,*,,Earthmoving and related plant operators,Operating Engineers and Other Construction Equipment Operators,4,1044
+8342,53-7031,*,,Earthmoving and related plant operators,Dredge Operators,4,1045
+8342,53-7032,*,,Earthmoving and related plant operators,Excavating and Loading Machine and Dragline Operators,4,1046
+8343,39-3091,*,,"Crane, hoist and related plant operators",Amusement and Recreation Attendants,4,1047
+8343,53-1031,*,,"Crane, hoist and related plant operators",First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1048
+8343,53-6011,*,,"Crane, hoist and related plant operators",Bridge and Lock Tenders,4,1049
+8343,53-7021,*,,"Crane, hoist and related plant operators",Crane and Tower Operators,4,1050
+8343,53-7041,*,,"Crane, hoist and related plant operators",Hoist and Winch Operators,4,1051
+8344,53-1031,*,,Lifting truck operators,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1052
+8344,53-7051,*,,Lifting truck operators,Industrial Truck and Tractor Operators,4,1053
+8350,53-5011,*,,Ships' deck crews and related workers,Sailors and Marine Oilers,4,1054
+8350,53-5022,*,,Ships' deck crews and related workers,Motorboat Operators,4,1055
+9111,37-2012,,,Domestic cleaners and helpers,Maids and Housekeeping Cleaners,4,1056
+9112,37-2011,*,,"Cleaners and helpers in offices, hotels and other establishments","Janitors and Cleaners, Except Maids and Housekeeping Cleaners",4,1057
+9112,37-2012,*,,"Cleaners and helpers in offices, hotels and other establishments",Maids and Housekeeping Cleaners,4,1058
+9112,53-7061,*,,"Cleaners and helpers in offices, hotels and other establishments",Cleaners of Vehicles and Equipment,4,1059
+9121,51-6021,,,Hand launderers and pressers,"Pressers, Textile, Garment, and Related Materials",4,1060
+9122,53-7061,,,Vehicle cleaners,Cleaners of Vehicles and Equipment,4,1061
+9123,37-2011,,,Window cleaners,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",4,1062
+9129,37-2019,*,,Other cleaning workers,"Building Cleaning Workers, All Other",4,1063
+9129,47-4071,*,,Other cleaning workers,Septic Tank Servicers and Sewer Pipe Cleaners,4,1064
+9211,45-2092,*,,Crop farm labourers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",4,1065
+9211,45-2099,*,,Crop farm labourers,"Agricultural Workers, All Other",4,1066
+9212,45-2093,*,,Livestock farm labourers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",4,1067
+9212,45-2099,*,,Livestock farm labourers,"Agricultural Workers, All Other",4,1068
+9213,45-2092,*,,Mixed crop and livestock farm labourers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",4,1069
+9213,45-2093,*,,Mixed crop and livestock farm labourers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",4,1070
+9213,45-2099,*,,Mixed crop and livestock farm labourers,"Agricultural Workers, All Other",4,1071
+9214,37-3011,*,,Garden and horticultural labourers,Landscaping and Groundskeeping Workers,4,1072
+9214,37-3019,*,,Garden and horticultural labourers,"Grounds Maintenance Workers, All Other",4,1073
+9214,45-2092,*,,Garden and horticultural labourers,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",4,1074
+9215,45-4011,*,,Forestry labourers,Forest and Conservation Workers,4,1075
+9215,45-4029,*,,Forestry labourers,"Logging Workers, All Other",4,1076
+9216,45-2093,*,,Fishery and aquaculture labourers,"Farmworkers, Farm, Ranch, and Aquacultural Animals",4,1077
+9216,45-3011,*,,Fishery and aquaculture labourers,Fishers and Related Fishing Workers,4,1078
+9311,47-5081,*,,Mining and quarrying labourers,Helpers--Extraction Workers,4,1079
+9311,47-5099,*,,Mining and quarrying labourers,"Extraction Workers, All Other",4,1080
+9312,47-3019,*,,Civil engineering labourers,"Helpers, Construction Trades, All Other",4,1081
+9312,47-4051,*,,Civil engineering labourers,Highway Maintenance Workers,4,1082
+9312,47-4061,*,,Civil engineering labourers,Rail-Track Laying and Maintenance Equipment Operators,4,1083
+9313,47-2061,*,,Building construction labourers,Construction Laborers,4,1084
+9313,47-3011,*,,Building construction labourers,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",4,1085
+9313,47-3012,*,,Building construction labourers,Helpers--Carpenters,4,1086
+9313,47-3013,*,,Building construction labourers,Helpers--Electricians,4,1087
+9313,47-3014,*,,Building construction labourers,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",4,1088
+9313,47-3015,*,,Building construction labourers,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",4,1089
+9313,47-3016,*,,Building construction labourers,Helpers--Roofers,4,1090
+9313,47-3019,*,,Building construction labourers,"Helpers, Construction Trades, All Other",4,1091
+9321,53-7064,,,Hand packers,"Packers and Packagers, Hand",4,1092
+9329,51-9198,*,,Manufacturing labourers not elsewhere classified,Helpers--Production Workers,4,1093
+9329,51-9199,*,,Manufacturing labourers not elsewhere classified,"Production Workers, All Other",4,1094
+9329,53-7062,*,,Manufacturing labourers not elsewhere classified,"Laborers and Freight, Stock, and Material Movers, Hand",4,1095
+9329,53-7063,*,,Manufacturing labourers not elsewhere classified,Machine Feeders and Offbearers,4,1096
+9331,43-5021,*,,Hand and pedal vehicle drivers,Couriers and Messengers,4,1097
+9331,53-6099,*,,Hand and pedal vehicle drivers,"Transportation Workers, All Other",4,1098
+9331,53-7199,*,,Hand and pedal vehicle drivers,"Material Moving Workers, All Other",4,1099
+9332,53-6099,*,,Drivers of animal-drawn vehicles and machinery,"Transportation Workers, All Other",4,1100
+9332,53-7199,*,,Drivers of animal-drawn vehicles and machinery,"Material Moving Workers, All Other",4,1101
+9333,53-1011,*,,Freight handlers,Aircraft Cargo Handling Supervisors,4,1102
+9333,53-1021,*,recommended match 8/18/11,Freight handlers,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",4,1103
+9333,53-7062,*,,Freight handlers,"Laborers and Freight, Stock, and Material Movers, Hand",4,1104
+9333,53-7121,*,,Freight handlers,"Tank Car, Truck, and Ship Loaders",4,1105
+9334,43-5081,,,Shelf fillers,Stock Clerks and Order Fillers,4,1106
+9411,35-2011,*,,Fast food preparers,"Cooks, Fast Food",4,1107
+9411,35-2015,*,,Fast food preparers,"Cooks, Short Order",4,1108
+9412,35-2021,*,,Kitchen helpers,Food Preparation Workers,4,1109
+9412,35-9011,*,,Kitchen helpers,Dining Room and Cafeteria Attendants and Bartender Helpers,4,1110
+9412,35-9021,*,,Kitchen helpers,Dishwashers,4,1111
+9412,35-9099,*,,Kitchen helpers,"Food Preparation and Serving Related Workers, All Other",4,1112
+9510,39-9099,,,Street and related service workers,"Personal Care and Service Workers, All Other",4,1113
+9520,41-9091,,,Street vendors (excluding food),"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",4,1114
+9611,53-1031,*,,Garbage and recycling collectors,First-Line Supervisors of Transportation and Material-Moving Machine and Vehicle Operators,4,1115
+9611,53-7081,*,,Garbage and recycling collectors,Refuse and Recyclable Material Collectors,4,1116
+9612,53-7081,,,Refuse sorters,Refuse and Recyclable Material Collectors,4,1117
+9613,37-3019,,,Sweepers and related labourers,"Grounds Maintenance Workers, All Other",4,1118
+9621,39-6011,*,,"Messengers, package deliverers and luggage porters",Baggage Porters and Bellhops,4,1119
+9621,43-5021,*,,"Messengers, package deliverers and luggage porters",Couriers and Messengers,4,1120
+9622,37-3019,*,,Odd job persons,"Grounds Maintenance Workers, All Other",4,1121
+9622,49-9071,*,,Odd job persons,"Maintenance and Repair Workers, General",4,1122
+9622,49-9098,*,,Odd job persons,"Helpers--Installation, Maintenance, and Repair Workers",4,1123
+9622,49-9099,*,,Odd job persons,"Installation, Maintenance, and Repair Workers, All Other",4,1124
+9623,43-5041,*,,Meter readers and vending-machine collectors,"Meter Readers, Utilities",4,1125
+9623,49-9091,*,,Meter readers and vending-machine collectors,"Coin, Vending, and Amusement Machine Servicers and Repairers",4,1126
+9624,53-7062,,,Water and firewood collectors,"Laborers and Freight, Stock, and Material Movers, Hand",4,1127
+9629,39-3021,*,,Elementary workers not elsewhere classified,Motion Picture Projectionists,4,1128
+9629,39-3031,*,,Elementary workers not elsewhere classified,"Ushers, Lobby Attendants, and Ticket Takers",4,1129
+9629,39-3091,*,,Elementary workers not elsewhere classified,Amusement and Recreation Attendants,4,1130
+9629,39-3093,*,,Elementary workers not elsewhere classified,"Locker Room, Coatroom, and Dressing Room Attendants",4,1131
+9629,53-6021,*,,Elementary workers not elsewhere classified,Parking Lot Attendants,4,1132
